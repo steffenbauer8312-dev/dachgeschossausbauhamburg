@@ -1,0 +1,268 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Zwischensparrendämmung Hamburg – Die klassische Dämmmethode';
+const pageDescription = 'Zwischensparrendämmung in Hamburg: Dämmung zwischen den Sparren. Mineralwolle oder Holzfaser. Das Dach bleibt intakt.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Zwischensparrendämmung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/daemmung/zwischensparren/',
+}));
+
+const costRows = [
+  { position: 'Zwischensparrendämmung Mineralwolle', einheit: 'm²', vonPreis: 60, bisPreis: 100 },
+  { position: 'Zwischensparrendämmung Holzfaser', einheit: 'm²', vonPreis: 80, bisPreis: 120 },
+  { position: 'Dampfbremse', einheit: 'm²', vonPreis: 15, bisPreis: 25 },
+  { position: 'Untersparrendämmung (Zusatz)', einheit: 'm²', vonPreis: 30, bisPreis: 50 },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/daemmung/zwischensparren/"
+  currentPath="/leistungen/daemmung/zwischensparren/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dämmung', url: 'https://dachgeschossausbauhamburg.de/leistungen/daemmung/' },
+    { name: 'Zwischensparrendämmung', url: 'https://dachgeschossausbauhamburg.de/leistungen/daemmung/zwischensparren/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Leistungen</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Zwischensparrendämmung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Die haeufigste Dämmmethode in Hamburg. Dämmung zwischen den Sparren bei intaktem Dach.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Dach bleibt intakt
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              GEG-konform
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              60-120 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Zwischensparrendämmung" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- METHODIK -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Methodik"
+          heading="So funktioniert die Zwischensparrendämmung"
+          subheading="Die Dämmmatten werden zwischen die bestehenden Sparren eingebaut."
+        />
+        <div class="mt-8 space-y-6">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dämmung zwischen den Sparren</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Flexible Dämmmatten werden stoßfrei zwischen die Sparren eingebaut. Die Sparren bleiben sichtbar oder werden mit Gipskarton verkleidet.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dampfbremse ist Pflicht</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">In Hamburgs feuchtem Klima ist die Dampfbremse besonders wichtig. Sie verhindert, dass Raumfeuchtigkeit in die Dämmung eindringt.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Untersparrendämmung als Ergänzung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Bei geringer Sparrenhöhe (unter 16 cm) empfehlen wir eine zusätzliche Untersparrendämmung. So werden die GEG-Vorgaben erreicht.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- MATERIALIEN -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Materialien"
+          heading="Welches Dämmmaterial ist das richtige?"
+          subheading="Zwei bewährte Materialien fuer Hamburger Dächer."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-3xl font-bold text-primary/20 block mb-3">Mineralwolle</span>
+            <h3 class="font-bold text-text-primary mb-2">Glas- oder Steinwolle</h3>
+            <p class="text-sm text-text-secondary leading-relaxed mb-4">Der Klassiker. preiswert, gute Dämmwerte, einfach zu verarbeiten. Wärmeleitfähigkeit: 0.035-0.040 W/(mK).</p>
+            <ul class="text-sm text-text-secondary space-y-1">
+              <li>60-100 €/m²</li>
+              <li>Leicht einzubauen</li>
+              <li>Recycelbar</li>
+            </ul>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-3xl font-bold text-primary/20 block mb-3">Holzfaser</span>
+            <h3 class="font-bold text-text-primary mb-2">Holzfaserplatten</h3>
+            <p class="text-sm text-text-secondary leading-relaxed mb-4">Der ökologische Favorit. Besseres Raumklima, höherer Preis. Wärmeleitfähigkeit: 0.038-0.045 W/(mK).</p>
+            <ul class="text-sm text-text-secondary space-y-1">
+              <li>80-120 €/m²</li>
+              <li>Feuchteregulierend</li>
+              <li>Besonders fuer Altbauten</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezial"
+          heading="Ideal fuer Hamburger Gründerzeitbauten"
+          subheading="Die Zwischensparrendämmung passt zu vielen Hamburger Altbauten."
+        />
+        <div class="mt-8 p-6 bg-surface rounded-xl border border-border">
+          <p class="text-text-secondary text-sm leading-relaxed mb-4">
+            In Eppendorf, Altona, Winterhude und Eimsbuettel stehen viele Gründerzeitgebäude mit intakten Dächern. Die Zwischensparrendämmung ist hier die perfekte Lösung: Das Dach muss nicht abgedeckt werden, die Dämmung erfolgt von innen.
+          </p>
+          <p class="text-text-secondary text-sm leading-relaxed">
+            Die Sparrenhöhe alter Gründerzeithäuser beträgt häufig nur 10-12 cm. Mit einer Untersparrendämmung erreichen wir trotzdem die GEG-Vorgaben. Das ist in Hamburg oft die kostengünstigste Lösung.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet Zwischensparrendämmung in Hamburg?"
+          subheading="Richtwerte fuer den Großraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Zwischensparrendämmung Hamburg" />
+        </div>
+        <p class="text-sm text-text-secondary mt-4">
+          Sie möchten ein Angebot?
+          <a href="#kontakt-formular" class="text-primary font-semibold hover:underline ml-2">Kostenlose Beratung anfragen</a>
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LINKS -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Weiterführende Informationen"
+          heading="Das könnte Sie auch interessieren"
+          subheading=""
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/daemmung/dachdaemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Übersicht Dachdämmung</h3>
+            <p class="text-sm text-text-secondary">Alle Dämmmethoden im Vergleich.</p>
+          </a>
+          <a href="/leistungen/daemmung/aufsparrendaemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Aufsparrendämmung</h3>
+            <p class="text-sm text-text-secondary">Die effektivste Methode.</p>
+          </a>
+          <a href="/leistungen/daemmung/dachboden-daemmen/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachboden dämmen</h3>
+            <p class="text-sm text-text-secondary">Wenn der Dachboden leer steht.</p>
+          </a>
+          <a href="/leistungen/dachausbau/dachbodenausbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachbodenausbau</h3>
+            <p class="text-sm text-text-secondary">Mehr Wohnraum schaffen.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="FAQ"
+          heading="Häufige Fragen zur Zwischensparrendämmung"
+          subheading=""
+        />
+        <div class="mt-8 space-y-4">
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Reicht eine Zwischensparrendämmung fuer die GEG 2024?</summary>
+            <p class="text-text-secondary text-sm mt-3">Mit 18-20 cm Mineralwolle und einer Dampfbremse erreicht die Zwischensparrendämmung die GEG-Anforderungen. Bei geringerer Sparrenhöhe empfehlen wir eine Untersparrendämmung.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Wird mein Dachboden durch die Dämmung kälter?</summary>
+            <p class="text-text-secondary text-sm mt-3">Nein, die Dämmung wird auf der warmen Seite angebracht. Der Dachboden bleibt kalt, aber die Dämmung schützt vor Wärmeverlust durch das Dach.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Kann ich die Dämmung selbst einbauen?</summary>
+            <p class="text-text-secondary text-sm mt-3">Theoretisch ja, aber wir empfehlen die Fachfirma. Die Dampfbremse muss luftdicht verklebt werden. Fehler führen zu Feuchteschäden.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Ist die Zwischensparrendämmung förderfähig?</summary>
+            <p class="text-text-secondary text-sm mt-3">Ja, KfW 261 und BAFA fördern die Maßnahme. Wir übernehmen die Antragstellung fuer Sie.</p>
+          </details>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Zwischensparrendämmung planen</h2>
+          <p class="text-white/70 mb-8">Wir beraten Sie unverbindlich und erstellen ein massgeschneidertes Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

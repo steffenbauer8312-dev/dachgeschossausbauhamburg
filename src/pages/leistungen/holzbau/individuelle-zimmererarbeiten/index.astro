@@ -1,0 +1,260 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Individuelle Zimmererarbeiten Hamburg – Massarbeit vom Profi';
+const pageDescription = 'Individuelle Zimmererarbeiten in Hamburg: Massarbeit für ungewöhnliche Situationen. Historische Reparaturen, Sonderdächer, Specialanschlüsse.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Individuelle Zimmererarbeiten Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/holzbau/individuelle-zimmererarbeiten/',
+}));
+
+const costRows = [
+  { position: 'Individuelle Zimmererarbeiten', einheit: 'Stunde', vonPreis: 60, bisPreis: 150 },
+  { position: 'Komplexe Anschlüsse', einheit: 'pauschal', vonPreis: 300, bisPreis: 1000 },
+  { position: 'Historische Reparaturen', einheit: 'pauschal', vonPreis: 500, bisPreis: 3000 },
+  { position: 'Sonderanfertigungen', einheit: 'nach Aufwand', vonPreis: 0, bisPreis: 0 },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/holzbau/individuelle-zimmererarbeiten/"
+  currentPath="/leistungen/holzbau/individuelle-zimmererarbeiten/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Holzbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/holzbau/' },
+    { name: 'Individuelle Zimmererarbeiten', url: 'https://dachgeschossausbauhamburg.de/leistungen/holzbau/individuelle-zimmererarbeiten/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Leistungen</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Individuelle Zimmererarbeiten in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Wenn Standardlösungen nicht passen. Sonderanfertigungen, historische Reparaturen, besondere Dachformen.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Massarbeit
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Historie
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              60-150 €/Stunde
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Individuelle Zimmererarbeiten" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- EINSATZ -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Einsatzbereiche"
+          heading="Wann individuelle Zimmererarbeiten?"
+          subheading="Wenn Standardlösungen nicht ausreichen."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Historische Gebäude</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Alte Dachstühle brauchen behutsame Reparatur. Wir arbeiten nach traditionellen Zimmertechniken.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Sondere Dachformen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Gauben, Turmdächer, Kegeldächer. Diese erfordern individuelle Lösungen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Komplexe Anschlüsse</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Wo verschiedene Gewerke aufeinandertreffen, braucht es Sonderlösungen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Sturmschäden</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Wenn es schnell gehen muss, reparieren wir auch kurzfristig.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungen"
+          heading="Was wir individuell machen"
+          subheading="Unsere besonderen Leistungen im Überblick."
+        />
+        <div class="mt-8 space-y-6">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Historische Balken reparieren</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Statt zu ersetzen, verstärken wir alte Balken. Mit Balkenschuhen, Aufdoppelungen oder Vergussmörtel.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Sonderverbindungen</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Zapfen, Blattungen, Kerven. Traditionelle Holzverbindungen für besondere Situationen.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Gauben und天窗</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Gauben in besonderen Grössen und Formen. Auch für den Denkmalschutz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezial"
+          heading="Hamburger Altbauten brauchen Erfahrung"
+          subheading="Viele historische Dachstühle in der Hansestadt."
+        />
+        <div class="mt-8 p-6 bg-surface rounded-xl border border-border">
+          <p class="text-text-secondary text-sm leading-relaxed mb-4">
+            Hamburg hat viele denkmalgeschützte Gebäude. Die Dachstühle stammen oft aus dem 19. Jahrhundert. Diese zu reparieren erfordert Erfahrung und Fingerspitzengefühl.
+          </p>
+          <p class="text-text-secondary text-sm leading-relaxed">
+            Wir arbeiten regelmäßig an historischen Gebäuden in Eppendorf, Harvestehude und der Altstadt. Die Zusammenarbeit mit dem Denkmalschutzamt ist für uns selbstverständlich.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet individuelle Zimmererarbeit?"
+          subheading="Richtwerte fuer den Großraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Individuelle Zimmererarbeiten Hamburg" />
+        </div>
+        <p class="text-sm text-text-secondary mt-4">
+          Sie haben eine besondere Situation?
+          <a href="#kontakt-formular" class="text-primary font-semibold hover:underline ml-2">Kostenlose Beratung anfragen</a>
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LINKS -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Weiterführende Informationen"
+          heading="Das könnte Sie auch interessieren"
+          subheading=""
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/dachstuhl/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachstuhl</h3>
+            <p class="text-sm text-text-secondary">Tragwerksarbeiten.</p>
+          </a>
+          <a href="/leistungen/holzbau/ingenieurholzbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Ingenieurholzbau</h3>
+            <p class="text-sm text-text-secondary">Für grössere Projekte.</p>
+          </a>
+          <a href="/leistungen/instandsetzung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Instandsetzung</h3>
+            <p class="text-sm text-text-secondary">Reparatur und Wartung.</p>
+          </a>
+          <a href="/leistungen/balkone/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Balkone</h3>
+            <p class="text-sm text-text-secondary">Holzbalkone und more.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="FAQ"
+          heading="Häufige Fragen zu individuellen Zimmererarbeiten"
+          subheading=""
+        />
+        <div class="mt-8 space-y-4">
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Wann lohnt sich eine Einzelanfertigung?</summary>
+            <p class="text-text-secondary text-sm mt-3">Wenn Standardbauteile nicht passen oder besondere ästhetische Anforderungen bestehen. Auch bei historischen Gebäuden ist Individualarbeit oft nötig.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Können Sie auch kleine Reparaturen machen?</summary>
+            <p class="text-text-secondary text-sm mt-3">Ja, wir machen auch kleine Reparaturen. Ein einzelner Balken, eine Anschlussreparatur. Wir berechnen nach Aufwand.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Arbeiten Sie auch für Denkmalschutz?</summary>
+            <p class="text-text-secondary text-sm mt-3">Ja, wir haben Erfahrung mit dem Denkmalschutzamt Hamburg. Die Zusammenarbeit ist für uns selbstverständlich.</p>
+          </details>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Individuelle Lösung gesucht?</h2>
+          <p class="text-white/70 mb-8">Wir finden eine Lösung für Ihre besondere Situation.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

@@ -1,0 +1,250 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import FaqAccordion from '@/components/content/FaqAccordion.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachstuhlverstärkung in Hamburg – Tragfähigkeit erhöhen für DG-Ausbau';
+const pageDescription = 'Dachstuhlverstärkung in Hamburg: 80 bis 250 Euro/m². Zusatzbalken, Gerbergelenke, Stahlverstärkung. Für DG-Umubau und Solar in Eppendorf, Eimsbüttel.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachstuhlverstärkung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachstuhl/dachstuhlverstärkung/',
+}));
+
+const faqs = [
+  {
+    question: 'Wann brauche ich eine Dachstuhlverstärkung?',
+    answer: 'Eine Verstärkung ist nötig, wenn der Dachstuhl für neue Lasten nicht ausreicht. Typische Gründe: DG-Ausbau, Solaranlagen, Änderung der Nutzung, Schneelast-Erhöhung.',
+  },
+  {
+    question: 'Welche Methoden gibt es für die Dachstuhlverstärkung?',
+    answer: 'Drei gängige Methoden: Zusatzbalken parallel zu bestehenden Sparren. Gerbergelenke zur Lastumlagerung. Stahlbleche oder -profile zur Querschnittsverstärkung. Die Wahl hängt vom Zustand und der Ursache ab.',
+  },
+  {
+    question: 'Was kostet eine Dachstuhlverstärkung in Hamburg?',
+    answer: 'Die Kosten liegen zwischen 80 und 250 Euro pro Quadratmeter. Zusatzbalken: 80–150 Euro/m². Gerbergelenke: 120–200 Euro/m². Stahlverstärkung: 150–250 Euro/m². Dazu kommt die Statik-Berechnung mit 1.500 bis 3.000 Euro.',
+  },
+  {
+    question: 'Ist eine Genehmigung für die Verstärkung nötig?',
+    answer: 'Ja. Bei statisch relevanten Eingriffen braucht es einen Nachweis nach HBauO. Ein Tragwerksplaner muss die Berechnung erstellen. Wir kümmern uns um die komplette Planung und Abstimmung.',
+  },
+  {
+    question: 'Wie lange dauert die Verstärkung eines Dachstuhls?',
+    answer: 'Die Verstärkungsarbeiten dauern ein bis zwei Wochen. Die Vorplanung mit Statik und Genehmigung nimmt zusätzlich drei bis sechs Wochen in Anspruch.',
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachstuhl/dachstuhlverstärkung/"
+  currentPath="/leistungen/dachstuhl/dachstuhlverstärkung/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachstuhl', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/' },
+    { name: 'Dachstuhlverstärkung', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/dachstuhlverstärkung/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Dachstuhlverstärkung</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachstuhlverstärkung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Wenn der bestehende Dachstuhl für neue Lasten nicht ausreicht,
+            verstärken wir ihn. Ohne kompletten Neuaufbau. Mit Zusatzbalken,
+            Gerbergelenken oder Stahlprofilen. In Hamburg vor DG-Ausbau
+            und Solarinstallation die häufigste Massnahme.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              80–250 Euro/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Ohne Vollneuaufbau
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Statik-Nachweis
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachstuhlverstärkung" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- METHODEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Verstärkungsmethoden"
+        heading="Drei Wege zu mehr Tragfähigkeit"
+        subheading="Je nach Zustand und Ursache wählen wir die passende Methode."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <span class="text-2xl font-bold text-primary/30 block mb-3">01</span>
+          <h3 class="font-bold text-text-primary mb-2">Zusatzbalken</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Neue Balken werden parallel zu den bestehenden Sparren angebracht. Die Last wird auf beide verteilt. Die einfachste und wirtschaftlichste Methode.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <span class="text-2xl font-bold text-primary/30 block mb-3">02</span>
+          <h3 class="font-bold text-text-primary mb-2">Gerbergelenke</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Gerbergelenke entlasten die Sparren im Bereich des Firstes. Sie leiten die Lasten um und reduzieren die Biegemomente. Für ältere Dachstühle ideal.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <span class="text-2xl font-bold text-primary/30 block mb-3">03</span>
+          <h3 class="font-bold text-text-primary mb-2">Stahlverstärkung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Stahlbleche oder -profile werden an die Holzbalken angeschlossen. Die Kombination Holz-Stahl bietet hohe Festigkeit bei geringem Platzbedarf.</p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG RULES -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Dachstuhlverstärkung vor dem DG-Ausbau"
+          subheading="In Eppendorf und Eimsbüttel ist die Verstärkung oft der erste Schritt."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Bevor ein Dachgeschoss in Eppendorf oder Eimsbüttel ausgebaut wird,
+            muss der Dachstuhl oft verstärkt werden. Die Gründerzeit-Dachstühle
+            wurden für niedrige Lasten gebaut. Eine DG-Nutzung bringt Dämmung,
+            Trockenbau und Möbel.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Auch Solaranlagen setzen dem Dach zu. Die Module wiegen mehr als
+            erwartet. Die Lastverteilung auf dem Dachstuhl verändert sich.
+            Wir prüfen die Tragfähigkeit und verstärken bei Bedarf.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Die Hamburger Bauordnung (HBauO 2026) verlangt bei statischen
+            Eingriffen einen Nachweis. Wir arbeiten mit erfahrenen
+            Tragwerksplanern zusammen, die Hamburger Altbauten kennen.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet die Dachstuhlverstärkung in Hamburg?"
+          subheading="Richtwerte für den Hamburger Markt. Die Kosten hängen von der Methode ab."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Zusatzbalken</p>
+              <p class="text-xs text-text-secondary mt-1">Parallele Verstärkung der Sparren</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">80–150 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Gerbergelenke</p>
+              <p class="text-xs text-text-secondary mt-1">Entlastung im Firstbereich</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">120–200 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Stahlverstärkung</p>
+              <p class="text-xs text-text-secondary mt-1">Holz-Stahl-Kombination für hohe Lasten</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">150–250 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Statik-Nachweis</p>
+              <p class="text-xs text-text-secondary mt-1">Tragwerksplanung nach HBauO</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">1.500–3.000 Euro</span>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <FaqAccordion faqs={faqs} headingLevel="h2" />
+      </div>
+    </Container>
+  </section>
+
+  <!-- VERWANDTE LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/dachstuhlsanierung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlsanierung</p>
+          <p class="text-xs text-text-secondary mt-1">Alte Dachstühle restaurieren</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlbau</p>
+          <p class="text-xs text-text-secondary mt-1">Neue Dachstühle</p>
+        </a>
+        <a href="/leistungen/dachausbau/dachanhebung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachanhebung</p>
+          <p class="text-xs text-text-secondary mt-1">Mehr Stehhöhe schaffen</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Holzrahmenbau</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dachstuhl auf Tragfähigkeit prüfen</h2>
+          <p class="text-white/70 mb-8">Sie planen einen DG-Ausbau oder eine Solaranlage? Wir prüfen die Statik und erstellen Ihnen ein Angebot für die Verstärkung.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

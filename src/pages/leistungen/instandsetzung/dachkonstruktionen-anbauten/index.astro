@@ -1,0 +1,222 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachkonstruktionen für Anbauten Hamburg – Erweiterungen vom Fachbetrieb';
+const pageDescription = 'Dachkonstruktionen für Anbauten in Hamburg: Erweiterungen in Erhaltungssatzungsgebieten, 1500-4000 €/m².';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachkonstruktionen für Anbauten Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/instandsetzung/dachkonstruktionen-anbauten/',
+}));
+
+const costRows = [
+  { position: 'Dachkonstruktion einfach', einheit: 'm²', vonPreis: 1500, bisPreis: 2500 },
+  { position: 'Dachkonstruktion aufwendig', einheit: 'm²', vonPreis: 2500, bisPreis: 4000 },
+  { position: 'Statik und Planung', einheit: 'pauschal', vonPreis: 2000, bisPreis: 5000 },
+  { position: 'Anschluss an Bestandsdach', einheit: 'pauschal', vonPreis: 1000, bisPreis: 3000 },
+  { position: 'Dachabdichtung', einheit: 'm²', vonPreis: 80, bisPreis: 150 },
+];
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/instandsetzung/dachkonstruktionen-anbauten/"
+  currentPath="/leistungen/instandsetzung/dachkonstruktionen-anbauten/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Instandsetzung', url: 'https://dachgeschossausbauhamburg.de/leistungen/instandsetzung/' },
+    { name: 'Dachkonstruktionen für Anbauten', url: 'https://dachgeschossausbauhamburg.de/leistungen/instandsetzung/dachkonstruktionen-anbauten/' },
+  ]))} />
+
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Instandsetzung</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachkonstruktionen für Anbauten in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Wir erstellen Dachkonstruktionen für Anbauten in Hamburg. Wenn Sie
+            Ihr Haus erweitern möchten, sorgen wir für das passende Dach.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Erweiterungen
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              1500-4000 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachkonstruktionen für Anbauten Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungsumfang"
+          heading="Was umfasst der Bau von Dachkonstruktionen für Anbauten?"
+          subheading="Dächer für Erweiterungen professionell erstellen."
+        />
+        <div class="space-y-6 mt-8">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 4h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Planung und Statik</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wir planen die Dachkonstruktion für Ihren Anbau. Ein Tragwerksplaner wird einbezogen.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Holzkonstruktion</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die Dachkonstruktion wird aus Holz erstellt. Wir verwenden hochwertiges Holz für Langlebigkeit.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Anschluss und Abdichtung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Der Anschluss an das Bestandsdach wird fachgerecht hergestellt. Die Abdichtung sorgt für Dichtheit.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kosten Dachkonstruktionen für Anbauten in Hamburg?"
+          subheading="Richtwerte für den Grossraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Dachkonstruktionen für Anbauten Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Erhaltungssatzungsgebiete"
+          heading="Anbauten in Hamburger Erhaltungssatzungsgebieten"
+          subheading="In diesen Gebieten sind Anbauten besonders gefragt."
+        />
+        <div class="mt-8 p-6 bg-surface rounded-xl border border-border">
+          <p class="text-sm text-text-secondary leading-relaxed">
+            In Erhaltungssatzungsgebieten sind Anbauten oft die einzige Möglichkeit,
+            Wohnraum zu schaffen. Die Gestaltung muss sich an die Umgebung anpassen.
+            Wir kennen die Anforderungen und setzen sie fachgerecht um.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungen"
+          heading="Weitere Instandsetzungsarbeiten in Hamburg"
+          subheading="Wir bieten alle Instandsetzungsarbeiten an."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/holzbau/anbau-holzbauweise/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Anbau Holzbauweise</h3>
+            <p class="text-sm text-text-secondary">Anbauten in Holz.</p>
+          </a>
+          <a href="/leistungen/holzbau/ingenieurholzbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Ingenieurholzbau</h3>
+            <p class="text-sm text-text-secondary">Sonderkonstruktionen in Holz.</p>
+          </a>
+          <a href="/leistungen/instandsetzung/dachsanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachsanierung</h3>
+            <p class="text-sm text-text-secondary">Dächer erneuern.</p>
+          </a>
+          <a href="/leistungen/dachstuhl/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachstuhl</h3>
+            <p class="text-sm text-text-secondary">Dachstuhlarbeiten.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Haeufige Fragen"
+          heading="Haeufige Fragen zu Dachkonstruktionen für Anbauten"
+          subheading="Antworten auf die wichtigsten Fragen."
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wann brauche ich eine eigene Dachkonstruktion?</h3>
+            <p class="text-sm text-text-secondary">Wenn Sie einen Anbau erstellen, der nicht unter das bestehende Dach passt. Wir planen die passende Lösung.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Was kostet die Dachkonstruktion?</h3>
+            <p class="text-sm text-text-secondary">Die Kosten liegen zwischen 1500 und 4000 €/m² je nach Komplexität und Anschlüssen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wie lange dauert der Bau?</h3>
+            <p class="text-sm text-text-secondary">Dies hängt vom Umfang ab. Typischerweise dauert der Bau 2-6 Wochen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Brauche ich eine Genehmigung?</h3>
+            <p class="text-sm text-text-secondary">Für Anbauten ist in der Regel eine Baugenehmigung erforderlich. Wir beraten Sie und übernehmen die Antragstellung.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Kann ich das Dach als Terrasse nutzen?</h3>
+            <p class="text-sm text-text-secondary">Ja, ein Flachdach kann als Dachterrasse gestaltet werden. Wir beraten Sie zu den Möglichkeiten.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Jetzt unverbindliches Angebot anfordern</h2>
+          <p class="text-white/70 mb-8">Erzählen Sie uns von Ihrem Anbauprojekt – wir melden uns innerhalb von 24 Stunden.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

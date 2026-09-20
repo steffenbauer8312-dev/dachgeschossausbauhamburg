@@ -1,0 +1,220 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachausbau in Hamburg – Dachboden ausbauen, Wohnraum gewinnen';
+const pageDescription = 'Dachausbau in Hamburg: Dachbodenausbau, Dachanhebung, Gaubenbau, Dachfenster. 800 bis 2.500 Euro/m². §62 HBauO, Stellplatzpflicht, Denkmalschutz beachten.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachausbau Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachausbau/',
+}));
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachausbau/"
+  currentPath="/leistungen/dachausbau/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachausbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachausbau/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Dachausbau</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachausbau in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Aus Ihrem ungenutzten Dachboden entsteht neuer Wohnraum. Wir koordinieren
+            alle Schritte: von der Genehmigung nach HBauO bis zum fertigen Bodenbelag.
+            Alles aus einer Hand, mit einem festen Ansprechpartner.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              800–2.500 €/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              §62 HBauO
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              4–12 Wochen
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachausbau" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Dachausbau-Leistungen"
+        heading="Sechs Wege zu mehr Raum unterm Dach"
+        subheading="Jedes Projekt ist anders. Diese Leistungen bilden das Spektrum ab."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <a href="/leistungen/dachausbau/dachbodenausbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachbodenausbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der klassische DG-Ausbau: Dämmung, Trockenbau, Elektrik, Böden. Wir machen aus dem Speicher eine vollwertige Wohnung. In Hamburg besonders in Eppendorf und Eimsbüttel beliebt.</p>
+        </a>
+        <a href="/leistungen/dachausbau/dachanhebung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachanhebung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Das gesamte Dach wird angehoben, um mehr Stehhöhe zu schaffen. Eine Massnahme für Gebäude, bei denen der Kniestock zu niedrig ist. Statisch anspruchsvoll, aber sehr wirksam.</p>
+        </a>
+        <a href="/leistungen/dachausbau/gaubenbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Gaubenbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Schleppgauben, Fledermausgauben, Trapezgauben. Wir bauen Gauben in alle gängigen Hamburger Dachformen ein. 8.000 bis 25.000 Euro je nach Typ und Grösse.</p>
+        </a>
+        <a href="/leistungen/dachausbau/dachfenstereinbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachfenstereinbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Velux-Fenster und Dachflächenfenster einbauen. In Hamburg oft der erste Schritt zum DG-Ausbau. Wir kümmern uns um den fachgerechten Anschluss und die Dämmung.</p>
+        </a>
+        <a href="/leistungen/dachausbau/dachbalkonbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachbalkonbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Ein Balkon im Dachgeschoss ist in Hamburger Dichtbebauung eine Seltenheit, aber machbar. Wir prüfen die Statik und die Genehmigungsfähigkeit für Ihr Projekt.</p>
+        </a>
+        <a href="/leistungen/dachausbau/dachterrassenbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachterrassenbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Flachdächer oder flachgeneigte Dächer eignen sich für Dachterrassen. Wir bauen die Konstruktion, die Abdichtung und den Bodenbelag fachgerecht ein.</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG RULES -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburger Regeln"
+          heading="Was Sie in Hamburg beachten müssen"
+          subheading="Drei Hamburger Besonderheiten beeinflussen jeden Dachausbau."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">§62 HBauO: Verfahrensfreiheit prüfen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Nach §62 Hamburger Bauordnung sind DG-Ausbauten ohne äussere Veränderung verfahrensfrei. Das heisst: keine Baugenehmigung nötig, nur eine Anzeige. Sobald eine Gaube, ein Balkon oder eine Nutzungsänderung dazukommt, wird es genehmigungspflichtig. Wir prüfen das für Sie.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Stellplatzpflicht in Hamburg</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">In dichtbesiedelten Hamburger Quartieren gilt vielerorts eine Stellplatzpflicht. Wenn aus dem Dachgeschoss eine neue Wohnung entsteht, kann die Stadt einen Stellplatznachweis fordern. Wir klären das im Vorfeld und schlagen Lösungsmöglichkeiten vor.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Denkmalschutz in Eppendorf, Eimsbüttel, Altona</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Weite Teile von Eppendorf, Eimsbüttel und Altona-Altstadt stehen unter Denkmalschutz oder Erhaltungssatzung. Aussenänderungen an Dach und Fassade brauchen dann eine Genehmigung der Denkmalschutzbehörde. Wir kennen die Regeln und übernehmen die Abstimmung.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet der Dachausbau in Hamburg?"
+          subheading="Richtwerte für den Hamburger Markt. Die tatsächlichen Kosten hängen von Zustand und Ausstattung ab."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Dachbodenausbau Komplett</p>
+              <p class="text-xs text-text-secondary mt-1">Dämmung, Trockenbau, Elektrik, Böden</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">800–2.500 €/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Dachanhebung</p>
+              <p class="text-xs text-text-secondary mt-1">Komplexe Statik, hoher Aufwand</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">2.000–4.500 €/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Gaubenbau</p>
+              <p class="text-xs text-text-secondary mt-1">Schleppgaube, Fledermausgaube, Trapezgaube</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">8.000–25.000 €</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Dachfenster (Velux)</p>
+              <p class="text-xs text-text-secondary mt-1">Einbau inkl. Dämmung und Anschluss</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">800–2.500 €/Stück</span>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- OTHER CATEGORIES -->
+  <section class="py-16">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhl</p>
+          <p class="text-xs text-text-secondary mt-1">Dachstuhlarbeiten</p>
+        </a>
+        <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dämmung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachdämmung</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Holzrahmenbau</p>
+        </a>
+        <a href="/leistungen/fassade/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Fassade</p>
+          <p class="text-xs text-text-secondary mt-1">Holzfassaden</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dachausbau planen</h2>
+          <p class="text-white/70 mb-8">Erzählen Sie uns von Ihrem Dachboden. Wir prüfen die Möglichkeiten und erstellen Ihnen ein unverbindliches Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

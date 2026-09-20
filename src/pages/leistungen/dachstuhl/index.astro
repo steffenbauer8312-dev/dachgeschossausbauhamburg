@@ -1,0 +1,216 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachstuhl-Arbeiten in Hamburg – Dachstuhlbau, Sanierung und Verstärkung';
+const pageDescription = 'Dachstuhlarbeiten in Hamburg: Dachstuhlbau, Dachstuhlsanierung, Dachstuhlverstärkung. 150 bis 400 Euro pro Quadratmeter. Hamburger Fachbetrieb mit HBauO-Kompetenz.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachstuhl-Arbeiten Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachstuhl/',
+}));
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachstuhl/"
+  currentPath="/leistungen/dachstuhl/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachstuhl', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Dachstuhl</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachstuhl-Arbeiten in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Der Dachstuhl trägt das gesamte Dach. Wir bauen, sanieren und verstärken
+            Dachstühle in Hamburgs Altbauquartieren. Saubere Arbeit, klare Kosten,
+            von einem Ansprechpartner.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              150–400 Euro/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              HBauO-konform
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Festpreis-Angebot
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachstuhl" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- DIENSTLEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Dachstuhl-Leistungen"
+        heading="Dachstuhl-Arbeiten: Was wir für Sie tun"
+        subheading="Sieben Kernleistungen rund um den Dachstuhl in Hamburg."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <a href="/leistungen/dachstuhl/dachstuhlbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachstuhlbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Neuer Dachstuhl für Neubau oder Erweiterung. Wir planen die Konstruktion und bauen sie fachgerecht ein. In Hamburg oft bei Aufstockungen oder Anbauten nötig.</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlsanierung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachstuhlsanierung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Alte Dachstühle in Hamburgs Gründerzeitbauten sind oft über 100 Jahre alt. Wir sanieren sie behutsam und statisch nachgewiesen. Kosten: 150 bis 400 Euro/m².</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlverstärkung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachstuhlverstärkung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Wenn der Dachstuhl für neue Lasten nicht ausreicht, verstärken wir ihn mit Zusatzbalken, Blechen oder Gerbergelenken. Ohne Vollneuaufbau.</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlreparatur/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachstuhlreparatur</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Gebrochene Balken, poröses Holz oder Pilzbefall: Wir reparieren Schäden am Dachstuhl punktuell und dauerhaft. Für Hamburger Altbauten ein häufiger Einsatzfall.</p>
+        </a>
+        <a href="/leistungen/dachstuhl/kniestockerhoehung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Kniestockerhöhung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Mehr Stehhöhe im Dachgeschoss durch Anheben des Kniestocks. In Eppendorf und Eimsbüttel eine beliebte Massnahme vor dem DG-Ausbau. Kosten: 80 bis 200 Euro/lfdm.</p>
+        </a>
+        <a href="/leistungen/dachstuhl/sparren-austauschen/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Sparren austauschen</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Einzelne Sparren, die zu stark geschädigt sind, ersetzen wir durch neues Konstruktionsholz. Der Eingriff in die Gesamtstruktur bleibt minimal.</p>
+        </a>
+        <a href="/leistungen/dachstuhl/pfetten-erneuern/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Pfetten erneuern</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Pfetten tragen die Sparren. Sind sie geschädigt, erneuern wir sie teilweise oder vollständig. Oft zusammen mit einer Dachstuhlsanierung in Hamburg fällig.</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG-SPECIFIC -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Dachstühle in Hamburger Altbauten"
+          subheading="Hamburgs Dachstühle haben typische Probleme, die wir kennen."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Die meisten Hamburger Satteldächer stammen aus der Gründerzeit (1870 bis 1914).
+            In Vierteln wie Eppendorf, Eimsbüttel, Altona-Altstadt und Harvestehude
+            prägen diese Dachstühle das Stadtbild. Sie sind handwerklich hochwertig gebaut,
+            aber nach über 100 Jahren oft an der Grenze ihrer Belastbarkeit.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Das Hamburger Klima setzt den Dachstühlen zu. Wind, Regen und die Nähe zur
+            Elbe bringen Feuchtigkeit in das Holz. Pilz- und Insektenbefall sind keine
+            Seltenheit. Die Hamburger Bauordnung (HBauO 2026) verlangt bei Eingriffen in
+            die Statik einen Nachweis durch einen Tragwerksplaner.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            In Erhaltungssatzungsgebieten, die es in Eppendorf, Eimsbüttel und weiten
+            Teilen von Altona gibt, gelten zusätzliche Auflagen für sichtbare Dachänderungen.
+            Wir kennen die Vorschriften und planen entsprechend.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- WARUM SACHVERSTÄNDIGER -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Vorgehen"
+          heading="So arbeiten wir am Dachstuhl"
+          subheading="Drei Schritte von der Diagnose bis zur fertigen Arbeit."
+          align="left"
+        />
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-2xl font-bold text-primary/30 block mb-3">01</span>
+            <h3 class="font-bold text-text-primary mb-2">Begutachtung</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Wir inspizieren den Dachstuhl vor Ort, prüfen das Holz und erstellen einen Zustandsbericht. Davon hängt die gesamte Kostenplanung ab.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-2xl font-bold text-primary/30 block mb-3">02</span>
+            <h3 class="font-bold text-text-primary mb-2">Statik und Planung</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Ein Tragwerksplaner berechnet die nötigen Massnahmen. Wir erstellen ein detailliertes Angebot mit allen Positionen. Sie wissen vorher, was es kostet.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-2xl font-bold text-primary/30 block mb-3">03</span>
+            <h3 class="font-bold text-text-primary mb-2">Ausführung</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Wir führen die Arbeiten am Dachstuhl aus. Sauber, zügig, mit Festpreisgarantie. Nach Abschluss erhalten Sie eine Dokumentation der durchgeführten Massnahmen.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- OTHER CATEGORIES -->
+  <section class="py-16">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachausbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachausbau</p>
+          <p class="text-xs text-text-secondary mt-1">Dachboden ausbauen</p>
+        </a>
+        <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dämmung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachdämmung</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Holzrahmenbau</p>
+        </a>
+        <a href="/leistungen/instandsetzung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Instandsetzung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachsanierung</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dachstuhl prüfen lassen</h2>
+          <p class="text-white/70 mb-8">Ist Ihr Dachstuhl noch fit für den DG-Ausbau? Wir schauen uns das an und erstellen Ihnen ein faires Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Kostenlose Begutachtung anfragen</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

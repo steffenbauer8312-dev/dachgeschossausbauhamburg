@@ -4,11 +4,14 @@ import Logo from '@/components/ui/Logo.astro';
 
 const { currentPath = '/' } = Astro.props;
 const desktopNav = [
-  { label: 'Leistungen', href: '/leistungen/' },
-  { label: 'Kosten', href: '/kosten/' },
-  { label: 'Ratgeber', href: '/ratgeber/' },
   { label: 'Förderrechner', href: '/foerderrechner/' },
-  { label: 'FAQ', href: '/faq' },
+  { label: 'Dachstuhl', href: '/leistungen/dachstuhl/' },
+  { label: 'Dachausbau', href: '/leistungen/dachausbau/' },
+  { label: 'Dämmung', href: '/leistungen/daemmung/' },
+  { label: 'Holzbau', href: '/leistungen/holzbau/' },
+  { label: 'Fassade', href: '/leistungen/fassade/' },
+  { label: 'Balkone', href: '/leistungen/balkone/' },
+  { label: 'Instandsetzung', href: '/leistungen/instandsetzung/' },
 ];
 ---
 <header class="sticky top-0 z-30 bg-surface/95 backdrop-blur border-b border-border">

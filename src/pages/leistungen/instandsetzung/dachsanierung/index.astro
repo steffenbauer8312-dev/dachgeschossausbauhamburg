@@ -1,0 +1,230 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachsanierung Hamburg – Komplette Dacherneuerung vom Fachbetrieb';
+const pageDescription = 'Dachsanierung in Hamburg: Dächer in Wandsbek, Hamburg-Nord erneuern, §62 HBauO, 80-250 €/m².';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachsanierung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/instandsetzung/dachsanierung/',
+}));
+
+const costRows = [
+  { position: 'Dachhaut erneuern (Ziegel)', einheit: 'm²', vonPreis: 80, bisPreis: 150 },
+  { position: 'Dachhaut erneuern (Schiefer)', einheit: 'm²', vonPreis: 150, bisPreis: 250 },
+  { position: 'Dämmung ergänzen', einheit: 'm²', vonPreis: 60, bisPreis: 120 },
+  { position: 'Dachstuhl ausbessern', einheit: 'pauschal', vonPreis: 2000, bisPreis: 8000 },
+  { position: 'Gauben erstellen', einheit: 'Stück', vonPreis: 5000, bisPreis: 15000 },
+];
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/instandsetzung/dachsanierung/"
+  currentPath="/leistungen/instandsetzung/dachsanierung/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Instandsetzung', url: 'https://dachgeschossausbauhamburg.de/leistungen/instandsetzung/' },
+    { name: 'Dachsanierung', url: 'https://dachgeschossausbauhamburg.de/leistungen/instandsetzung/dachsanierung/' },
+  ]))} />
+
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Instandsetzung</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachsanierung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Wir sanieren Ihr Dach in Hamburg. Viele Dächer aus den 1950er bis 1970er
+            Jahren brauchen eine Erneuerung. Wir führen die Arbeiten fachgerecht aus.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              §62 HBauO
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              80-250 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachsanierung Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungsumfang"
+          heading="Was umfasst die Dachsanierung?"
+          subheading="Komplette Dacherneuerung für Ihr Zuhause in Hamburg."
+        />
+        <div class="space-y-6 mt-8">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 4h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Bestandsaufnahme</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wir begutachten den Zustand des Daches und der Dachstuhlkonstruktion. Alle Schäden werden erfasst.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dachhaut erneuern</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die Dacheindeckung wird komplett erneuert. Wir verwenden Ziegel, Schiefer oder Metalldach je nach Wunsch und Vorschrift.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dämmung ergänzen</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Bei der Sanierung kann die Dämmung verbessert werden. Wir beraten zu GEG-konformen Lösungen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet die Dachsanierung in Hamburg?"
+          subheading="Richtwerte für den Grossraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Dachsanierung Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburger Dächer"
+          heading="Dächer in Hamburg"
+          subheading="Viele Dächer in diesen Stadtteilen brauchen eine Sanierung."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Wandsbek</h3>
+            <p class="text-sm text-text-secondary">viele Dächer aus den 1960er Jahren</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Hamburg-Nord</h3>
+            <p class="text-sm text-text-secondary">Altbauten mit Sanierungsbedarf</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Eimsbuettel</h3>
+            <p class="text-sm text-text-secondary">gründerzeitliche Dächer</p>
+          </div>
+        </div>
+        <p class="text-sm text-text-secondary mt-6">Nach §62 HBauO sind viele Dachsanierungen verfahrensfrei. Wir kennen die aktuellen Vorschriften.</p>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungen"
+          heading="Weitere Instandsetzungsarbeiten in Hamburg"
+          subheading="Wir bieten alle Instandsetzungsarbeiten an."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/instandsetzung/dachueberstand/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachüberstand</h3>
+            <p class="text-sm text-text-secondary">Dachüberstand erneuern.</p>
+          </a>
+          <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dämmung</h3>
+            <p class="text-sm text-text-secondary">Dachdämmung verbessern.</p>
+          </a>
+          <a href="/leistungen/instandsetzung/holzbalkendecke-sanieren/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Holzbalkendecke sanieren</h3>
+            <p class="text-sm text-text-secondary">Decken instand setzen.</p>
+          </a>
+          <a href="/leistungen/dachstuhl/dachstuhlsanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachstuhlsanierung</h3>
+            <p class="text-sm text-text-secondary">Dachstuhl erneuern.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Haeufige Fragen"
+          heading="Haeufige Fragen zur Dachsanierung"
+          subheading="Antworten auf die wichtigsten Fragen."
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wann sollte man ein Dach sanieren?</h3>
+            <p class="text-sm text-text-secondary">Wenn die Dacheindeckung undicht ist, Moose und Algen wachsen oder die Dämmung nicht mehr ausreicht. Wir beraten Sie gerne.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Was kostet eine Komplettsanierung?</h3>
+            <p class="text-sm text-text-secondary">Die Kosten liegen zwischen 80 und 250 €/m² je nach Umfang und Materialwahl.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Darf ich mein Dach selbst sanieren?</h3>
+            <p class="text-sm text-text-secondary">Kleine Ausbesserungen sind möglich. Für eine complete Sanierung empfehlen wir einen Fachbetrieb.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Kann ich eine Förderung erhalten?</h3>
+            <p class="text-sm text-text-secondary">Ja, für energetische Sanierungen gibt es KfW-Förderung. Wir beraten Sie zu den aktuellen Programmen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wie lange dauert eine Sanierung?</h3>
+            <p class="text-sm text-text-secondary">Eine Dachsanierung dauert je nach Grösse 1-4 Wochen. Wir planen transparent und effizient.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Jetzt unverbindliches Angebot anfordern</h2>
+          <p class="text-white/70 mb-8">Erzählen Sie uns von Ihrem Dach – wir melden uns innerhalb von 24 Stunden.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

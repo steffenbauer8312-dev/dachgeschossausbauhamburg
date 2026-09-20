@@ -1,0 +1,243 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import FaqAccordion from '@/components/content/FaqAccordion.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachstuhlsanierung in Hamburg – Altbaudächer restaurieren';
+const pageDescription = 'Dachstuhlsanierung in Hamburg: 150 bis 400 Euro/m². Gründerzeit-Dachstühle in Eppendorf, Eimsbüttel, Altona fachgerecht restaurieren. HBauO §77.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachstuhlsanierung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachstuhl/dachstuhlsanierung/',
+}));
+
+const faqs = [
+  {
+    question: 'Wann ist eine Dachstuhlsanierung nötig?',
+    answer: 'Eine Sanierung ist nötig, wenn der Dachstuhl über 100 Jahre alt ist und Schäden aufweist. Typische Anzeichen: verformte Balken, Risse, Pilz- oder Insektenbefall, Feuchtigkeitsschäden.',
+  },
+  {
+    question: 'Was kostet eine Dachstuhlsanierung in Hamburg?',
+    answer: 'Die Kosten liegen zwischen 150 und 400 Euro pro Quadratmeter. Der Preis hängt vom Zustand und Umfang ab. Einfache Reparaturen starten bei 150 Euro/m². Eine komplette Sanierung mit Holzschutz und Verstärkung kann bis 400 Euro/m² kosten.',
+  },
+  {
+    question: 'Welche Schäden kommen bei Hamburger Altbaudachstühlen häufig vor?',
+    answer: 'Durch das maritime Klima Hamburgs ist Feuchtigkeit das grösste Problem. Die Nähe zur Elbe beschleunigt Korrosion und Pilzbefall. In Eppendorf und Eimsbüttel sind oft三楼龄 über 100 Jahre alte Balken mit Eichenholzbock oder Hausbock befallen.',
+  },
+  {
+    question: 'Muss ich für eine Dachstuhlsanierung eine Genehmigung einholen?',
+    answer: 'Bei statisch relevanten Eingriffen ist ein Nachweis nach HBauO §77 nötig. Ein Tragwerksplaner muss die Massnahmen bestätigen. Wir kümmern uns um die gesamte Abstimmung mit der Baubehörde.',
+  },
+  {
+    question: 'Wie lange dauert eine Dachstuhlsanierung?',
+    answer: 'Die Sanierung eines typischen Hamburger Gründerzeitdaches dauert zwei bis vier Wochen. Die Vorplanung mit Gutachten und Statik nimmt zusätzlich vier bis sechs Wochen in Anspruch.',
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachstuhl/dachstuhlsanierung/"
+  currentPath="/leistungen/dachstuhl/dachstuhlsanierung/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachstuhl', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/' },
+    { name: 'Dachstuhlsanierung', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/dachstuhlsanierung/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Dachstuhlsanierung</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachstuhlsanierung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Hamburger Altbaudachstühle sind oft über 100 Jahre alt.
+            Wir sanieren sie behutsam und statisch nachgewiesen.
+            So bleibt die Bausubstanz erhalten und das Dach wird wieder fit.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              150–400 Euro/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Gründerzeit-Spezialisten
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              HBauO §77
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachstuhlsanierung" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- TYPISCHE PROBLEME -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Typische Probleme"
+        heading="Was passiert mit Hamburgs alten Dachstühlen?"
+        subheading="Über 100 Jahre Altbauten brauchen regelmässige Pflege."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Feuchtigkeit und Elbe</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Hamburgs Lage an der Elbe bringt hohe Luftfeuchtigkeit. Das Holz der Dachstühle nimmt Feuchtigkeit auf. Pilzbefall und Fäule sind die Folge. Die Nässe dringt oft über undichte Dachziegel ein.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Insektenbefall</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der Eichenholzbock und der Hausbock sind in Hamburger Altbauten verbreitet. Sie zerstören das Holz von innen. Ein Befall bleibt oft lange unbemerkt.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Überlastung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Gründerzeit-Dachstühle wurden für niedrigere Lasten gebaut. Neue Dämmungen, Solaranlagen und Schneelasten können die Grenzen überschreiten.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Fehlende Wartung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Viele Dachstühle wurden jahrzehntelang nicht gewartet. Kleine Schäden werden nicht erkannt und wachsen sich zu grossen Problemen aus.</p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG RULES -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Dachstuhlsanierung in Eppendorf, Eimsbüttel, Altona"
+          subheading="Drei Viertel der Hamburger Altbauten stammen aus der Gründerzeit."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Die meisten Hamburger Satteldächer stammen aus der Gründerzeit (1870 bis 1914).
+            In Eppendorf, Eimsbüttel, Altona-Altstadt und Harvestehude prägen diese
+            Dachstühle das Stadtbild. Sie sind handwerklich hochwertig gebaut, aber
+            nach über 100 Jahren oft an der Grenze ihrer Belastbarkeit.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Die Hamburger Bauordnung (HBauO 2026) verlangt bei Eingriffen in die Statik
+            einen Nachweis nach §77. Das bedeutet: Ein Tragwerksplaner muss die Sanierung
+            bestätigen. Wir arbeiten mit erfahrenen Ingenieuren zusammen, die Hamburger
+            Altbauten kennen.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            In Erhaltungssatzungsgebieten gelten额外e Auflagen. Aussenänderungen
+            am Dach brauchen Genehmigung. Wir kennen die Regeln für jedes Quartier.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet die Dachstuhlsanierung in Hamburg?"
+          subheading="Richtwerte für den Hamburger Markt. Die Kosten hängen vom Zustand ab."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Teilsanierung</p>
+              <p class="text-xs text-text-secondary mt-1">Gezielte Reparaturen,局部er Holzschutz</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">150–250 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Vollsanierung</p>
+              <p class="text-xs text-text-secondary mt-1">Komplette Erneuerung der geschädigten Bereiche</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">250–400 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Holzschutzbehandlung</p>
+              <p class="text-xs text-text-secondary mt-1">Professionelle Bekämpfung von Pilz und Insekten</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">30–80 Euro/m²</span>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <FaqAccordion faqs={faqs} headingLevel="h2" />
+      </div>
+    </Container>
+  </section>
+
+  <!-- VERWANDTE LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/dachstuhlbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlbau</p>
+          <p class="text-xs text-text-secondary mt-1">Neue Dachstühle</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlverstärkung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlverstärkung</p>
+          <p class="text-xs text-text-secondary mt-1">Tragfähigkeit erhöhen</p>
+        </a>
+        <a href="/leistungen/dachstuhl/dachstuhlreparatur/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlreparatur</p>
+          <p class="text-xs text-text-secondary mt-1">Gezielte Reparaturen</p>
+        </a>
+        <a href="/leistungen/instandsetzung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Instandsetzung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachsanierung</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dachstuhl prüfen lassen</h2>
+          <p class="text-white/70 mb-8">Ist Ihr Altbau-Dachstuhl noch fit? Wir schauen uns das an und erstellen Ihnen ein faires Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

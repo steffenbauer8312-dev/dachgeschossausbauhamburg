@@ -1,0 +1,239 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Holzständerbau Hamburg – Der Standard für Holzanbauten';
+const pageDescription = 'Holzständerbau in Hamburg: Die Standardbauweise für Anbauten und Erweiterungen. 1000-2000 €/m².';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Holzständerbau Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/holzbau/holzstaenderbau/',
+}));
+
+const costRows = [
+  { position: 'Holzständerbau Anbau', einheit: 'm²', vonPreis: 1000, bisPreis: 2000 },
+  { position: 'Planung und Statik', einheit: 'pauschal', vonPreis: 2000, bisPreis: 4000 },
+  { position: 'Fundament', einheit: 'm²', vonPreis: 150, bisPreis: 300 },
+  { position: 'Ausbau und Haustechnik', einheit: 'm²', vonPreis: 500, bisPreis: 1000 },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/holzbau/holzstaenderbau/"
+  currentPath="/leistungen/holzbau/holzstaenderbau/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Holzbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/holzbau/' },
+    { name: 'Holzständerbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/holzbau/holzstaenderbau/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Leistungen</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Holzständerbau in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Die Standardbauweise für Holzanbauten in Hamburg. Bewährt, flexibel, wirtschaftlich.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Bewährt
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Flexibel
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              1000-2000 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Holzständerbau" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- METHODIK -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Methodik"
+          heading="Was ist Holzständerbau?"
+          subheading="Die Ständerkonstruktion als tragendes Gerüst."
+        />
+        <div class="mt-8 space-y-6">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Vertikale Ständer</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Holzständer werden im Abstand von 60-80 cm aufgestellt. Sie tragen die Lasten ab. Die Stärke beträgt 10-12 cm.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Beplankung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die Ständer werden beidseitig beplankt. Gipskarton innen, Holzwerkstoffplatten außen. Dazwischen Dämmung.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dämmung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die Hohlräume werden mit Mineralwolle oder Holzfaser ausgefullt. U-Werte von 0.15-0.20 W/m²K sind erreichbar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- EINSATZ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Einsatzbereiche"
+          heading="Typische Anwendungen des Holzständerbaus"
+          subheading="Wofür sich diese Bauweise in Hamburg eignet."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Anbauten</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Zimmervergrösserungen, Küchen, Bäder. Der Holzständerbau passt sich an jedes bestehende Gebäude an.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Aufstockungen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Eine weitere Etage aufsetzen. Das geringe Gewicht belastet die bestehende Statik kaum.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wohnraumerweiterung</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Mehr Wohnraum schaffen ohne umzuziehen. Der Holzständerbau macht es möglich.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Hamburg-Dichte</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Die Bauweise eignet sich besonders für Hamburger dichte Bebauung. Wenig Platz, wenig Lärm, schnelle Fertigstellung.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet Holzständerbau in Hamburg?"
+          subheading="Richtwerte fuer den Großraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Holzständerbau Hamburg" />
+        </div>
+        <p class="text-sm text-text-secondary mt-4">
+          Sie möchten ein Angebot?
+          <a href="#kontakt-formular" class="text-primary font-semibold hover:underline ml-2">Kostenlose Beratung anfragen</a>
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LINKS -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Weiterführende Informationen"
+          heading="Das könnte Sie auch interessieren"
+          subheading=""
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/holzbau/holzrahmenbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Holzrahmenbau</h3>
+            <p class="text-sm text-text-secondary">Die verwandte Bauweise.</p>
+          </a>
+          <a href="/leistungen/holzbau/ingenieurholzbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Ingenieurholzbau</h3>
+            <p class="text-sm text-text-secondary">Für grössere Projekte.</p>
+          </a>
+          <a href="/leistungen/holzbau/wohnraumerweiterung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Wohnraumerweiterung</h3>
+            <p class="text-sm text-text-secondary">Mehr Raum schaffen.</p>
+          </a>
+          <a href="/leistungen/dachausbau/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachausbau</h3>
+            <p class="text-sm text-text-secondary">Alle Dachleistungen.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="FAQ"
+          heading="Häufige Fragen zum Holzständerbau"
+          subheading=""
+        />
+        <div class="mt-8 space-y-4">
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Unterschied Holzrahmenbau und Holzständerbau?</summary>
+            <p class="text-text-secondary text-sm mt-3">Beide sind ähnlich. Der Holzrahmenbau verwendet dünnere Querschnitte und Blechverbinder. Der Holzständerbau arbeitet mit stärkeren Kanthölzern. Für grössere Lasten bevorzugen wir Holzständerbau.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Wie lange dauert der Bau?</summary>
+            <p class="text-text-secondary text-sm mt-3">Ein typischer Anbau dauert 6-12 Wochen. Die Vorfertigung im Werk spart Zeit auf der Baustelle.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Brauche ich eine Genehmigung?</summary>
+            <p class="text-text-secondary text-sm mt-3">Für Anbauten und Aufstockungen ist in Hamburg eine Baugenehmigung nötig. Wir kümmern uns um die Planung und das Genehmigungsverfahren.</p>
+          </details>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Holzständerbau planen</h2>
+          <p class="text-white/70 mb-8">Wir beraten Sie unverbindlich und erstellen ein Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

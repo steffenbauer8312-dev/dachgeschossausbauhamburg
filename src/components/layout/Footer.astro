@@ -40,6 +40,104 @@ const rechtliches = [
 ];
 ---
 <footer class="bg-primary text-white/80 mt-24">
+  <!-- Services Accordion -->
+  <div class="max-w-content mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-0">
+    <div class="bg-surface rounded-xl border border-border overflow-hidden">
+      <!-- Accordion button row -->
+      <button id="services-accordion-toggle" class="w-full flex items-center justify-between p-5 text-left hover:bg-bg transition-colors">
+        <span class="font-semibold text-text-primary">Alle Leistungen</span>
+        <svg id="services-chevron" class="w-5 h-5 text-text-secondary transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+        </svg>
+      </button>
+      <!-- Accordion content -->
+      <div id="services-accordion-content" class="hidden border-t border-border">
+        <div class="p-5 grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Column 1: Dachstuhl -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Dachstuhl</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/dachstuhl/dachstuhlbau/" class="text-text-secondary hover:text-primary transition-colors">Dachstuhlbau</a></li>
+              <li><a href="/leistungen/dachstuhl/dachstuhlsanierung/" class="text-text-secondary hover:text-primary transition-colors">Dachstuhlsanierung</a></li>
+              <li><a href="/leistungen/dachstuhl/dachstuhlverstärkung/" class="text-text-secondary hover:text-primary transition-colors">Dachstuhlverstärkung</a></li>
+              <li><a href="/leistungen/dachstuhl/dachstuhlreparatur/" class="text-text-secondary hover:text-primary transition-colors">Dachstuhlreparatur</a></li>
+              <li><a href="/leistungen/dachstuhl/kniestockerhöhung/" class="text-text-secondary hover:text-primary transition-colors">Kniestockerhöhung</a></li>
+              <li><a href="/leistungen/dachstuhl/sparren-austauschen/" class="text-text-secondary hover:text-primary transition-colors">Sparren austauschen</a></li>
+              <li><a href="/leistungen/dachstuhl/pfetten-erneuern/" class="text-text-secondary hover:text-primary transition-colors">Pfetten erneuern</a></li>
+            </ul>
+          </div>
+          <!-- Column 2: Dachausbau -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Dachausbau</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/dachausbau/dachbodenausbau/" class="text-text-secondary hover:text-primary transition-colors">Dachbodenausbau</a></li>
+              <li><a href="/leistungen/dachausbau/dachanhebung/" class="text-text-secondary hover:text-primary transition-colors">Dachanhebung</a></li>
+              <li><a href="/leistungen/dachausbau/gaubenbau/" class="text-text-secondary hover:text-primary transition-colors">Gaubenbau</a></li>
+              <li><a href="/leistungen/dachausbau/dachfenstereinbau/" class="text-text-secondary hover:text-primary transition-colors">Dachfenstereinbau</a></li>
+              <li><a href="/leistungen/dachausbau/dachbalkonbau/" class="text-text-secondary hover:text-primary transition-colors">Dachbalkonbau</a></li>
+              <li><a href="/leistungen/dachausbau/dachterrassenbau/" class="text-text-secondary hover:text-primary transition-colors">Dachterrassenbau</a></li>
+            </ul>
+          </div>
+          <!-- Column 3: Dämmung -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Dachdämmung</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/daemmung/dachdaemmung/" class="text-text-secondary hover:text-primary transition-colors">Dachdämmung</a></li>
+              <li><a href="/leistungen/daemmung/aufsparrendaemmung/" class="text-text-secondary hover:text-primary transition-colors">Aufsparrendämmung</a></li>
+              <li><a href="/leistungen/daemmung/zwischensparren/" class="text-text-secondary hover:text-primary transition-colors">Zwischensparrendämmung</a></li>
+              <li><a href="/leistungen/daemmung/dachboden-daemmen/" class="text-text-secondary hover:text-primary transition-colors">Dachboden dämmen</a></li>
+              <li><a href="/leistungen/daemmung/energetische-sanierung/" class="text-text-secondary hover:text-primary transition-colors">Energetische Sanierung</a></li>
+            </ul>
+          </div>
+          <!-- Column 4: Holzbau -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Holzbau</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/holzbau/holzrahmenbau/" class="text-text-secondary hover:text-primary transition-colors">Holzrahmenbau</a></li>
+              <li><a href="/leistungen/holzbau/holzstaenderbau/" class="text-text-secondary hover:text-primary transition-colors">Holzständerbau</a></li>
+              <li><a href="/leistungen/holzbau/ingenieurholzbau/" class="text-text-secondary hover:text-primary transition-colors">Ingenieurholzbau</a></li>
+              <li><a href="/leistungen/holzbau/anbau-holzbauweise/" class="text-text-secondary hover:text-primary transition-colors">Anbau in Holzbauweise</a></li>
+              <li><a href="/leistungen/holzbau/wohnraumerweiterung/" class="text-text-secondary hover:text-primary transition-colors">Wohnraumerweiterung</a></li>
+              <li><a href="/leistungen/holzbau/individuelle-zimmererarbeiten/" class="text-text-secondary hover:text-primary transition-colors">Individuelle Zimmererarbeiten</a></li>
+            </ul>
+          </div>
+          <!-- Column 5: Fassade -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Fassade</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/fassade/holzfassadenbau/" class="text-text-secondary hover:text-primary transition-colors">Holzfassadenbau</a></li>
+              <li><a href="/leistungen/fassade/holzfassadensanierung/" class="text-text-secondary hover:text-primary transition-colors">Holzfassadensanierung</a></li>
+              <li><a href="/leistungen/fassade/fachwerksanierung/" class="text-text-secondary hover:text-primary transition-colors">Fachwerksanierung</a></li>
+              <li><a href="/leistungen/fassade/holzschäden/" class="text-text-secondary hover:text-primary transition-colors">Holzschäden reparieren</a></li>
+            </ul>
+          </div>
+          <!-- Column 6: Balkone -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Balkone & Überdachungen</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/balkone/balkonbau-holz/" class="text-text-secondary hover:text-primary transition-colors">Balkonbau aus Holz</a></li>
+              <li><a href="/leistungen/balkone/terrassenueberdachung/" class="text-text-secondary hover:text-primary transition-colors">Terrassenüberdachung</a></li>
+              <li><a href="/leistungen/balkone/vordachbau/" class="text-text-secondary hover:text-primary transition-colors">Vordachbau</a></li>
+              <li><a href="/leistungen/balkone/carportbau/" class="text-text-secondary hover:text-primary transition-colors">Carportbau</a></li>
+              <li><a href="/leistungen/balkone/holzgaragenbau/" class="text-text-secondary hover:text-primary transition-colors">Holzgaragenbau</a></li>
+            </ul>
+          </div>
+          <!-- Column 7: Instandsetzung -->
+          <div>
+            <p class="font-semibold text-text-primary text-sm mb-3">Instandsetzung</p>
+            <ul class="space-y-1.5 text-sm">
+              <li><a href="/leistungen/instandsetzung/dachsanierung/" class="text-text-secondary hover:text-primary transition-colors">Dachsanierung</a></li>
+              <li><a href="/leistungen/instandsetzung/dachueberstand/" class="text-text-secondary hover:text-primary transition-colors">Dachüberstand erneuern</a></li>
+              <li><a href="/leistungen/instandsetzung/holzbalkendecke-sanieren/" class="text-text-secondary hover:text-primary transition-colors">Holzbalkendecke sanieren</a></li>
+              <li><a href="/leistungen/instandsetzung/holzbalkendecke-verstaerken/" class="text-text-secondary hover:text-primary transition-colors">Holzbalkendecke verstärken</a></li>
+              <li><a href="/leistungen/instandsetzung/dachkonstruktionen-anbauten/" class="text-text-secondary hover:text-primary transition-colors">Dachkonstruktionen Anbauten</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="max-w-content mx-auto px-4 sm:px-6 lg:px-8 py-16">
     <div class="grid grid-cols-2 md:grid-cols-5 gap-10">
 
@@ -121,3 +219,16 @@ const rechtliches = [
     </div>
   </div>
 </footer>
+
+<script>
+  const toggle = document.getElementById('services-accordion-toggle');
+  const content = document.getElementById('services-accordion-content');
+  const chevron = document.getElementById('services-chevron');
+  if (toggle && content && chevron) {
+    toggle.addEventListener('click', () => {
+      const isOpen = !content.classList.contains('hidden');
+      content.classList.toggle('hidden');
+      chevron.style.transform = isOpen ? '' : 'rotate(180deg)';
+    });
+  }
+</script>

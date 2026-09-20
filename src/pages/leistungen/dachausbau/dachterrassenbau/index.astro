@@ -1,0 +1,245 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachterrassenbau Hamburg – Roof Terraces auf Flachdächern';
+const pageDescription = 'Dachterrassenbau in Hamburg: 800-200 Euro/m2. Für Flachdächer der 60er/70er Jahre in Wandsbek und Hamburg-Nord. Kombination aus Holzrahmen und Abdichtung.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachterrassenbau Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachausbau/dachterrassenbau/',
+}));
+
+const faqs = [
+  {
+    question: 'Was kostet der Bau einer Dachterrasse in Hamburg?',
+    answer: 'Die Kosten liegen zwischen 800 und 200 Euro/m2. Der niedrigere Wert gilt für einfache Konstruktionen. Der höhere für aufwendige Terrassen mit Stufen und Geländer.',
+  },
+  {
+    question: 'Welche Dächer eignen sich für eine Dachterrasse?',
+    answer: 'Flachdächer oder leicht geneigte Dächer eignen sich. In Hamburg sind das oft Flachdächer der 60er und 70er Jahre in Wandsbek und Hamburg-Nord.',
+  },
+  {
+    question: 'Ist eine Dachterrasse genehmigungspflichtig?',
+    answer: 'Ja. Die Nutzung eines Flachdachs als Terrasse gilt als Nutzungsänderung. Wir kümmern uns um die Genehmigung nach HBauO.',
+  },
+  {
+    question: 'Wie wird die Abdichtung sichergestellt?',
+    answer: 'Unter der Terrasse wird eine hochwertige Abdichtungsbahn verlegt. Diese muss vor mechanischer Beschädigung geschützt werden. Wir setzen Schutzplatten ein.',
+  },
+  {
+    question: 'Welcher Bodenbelag ist geeignet?',
+    answer: 'Witterungsbeständige Materialien wie WPC oder Keramikplatten auf Stelzen. Holzterrassen sind ebenfalls möglich. Wir beraten zur besten Lösung.',
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachausbau/dachterrassenbau/"
+  currentPath="/leistungen/dachausbau/dachterrassenbau/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachausbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachausbau/' },
+    { name: 'Dachterrassenbau', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachausbau/dachterrassenbau/' },
+  ]))} />
+  <JsonLdSchema schema={JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) })} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Dachterrassenbau</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachterrassenbau in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Eine Terrasse auf dem Flachdach schafft Aussenraum in der Stadt.
+            Wir bauen sie fachgerecht ein. Für Häuser in Hamburg-Nord und Wandsbek.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              800–200 €/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Flachdächer
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              2–4 Wochen
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachterrassenbau" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CONTENT -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistung"
+          heading="Was beim Dachterrassenbau passiert"
+          subheading="Abdichtung, Konstruktion und Belag müssen stimmen."
+          align="left"
+        />
+        <div class="space-y-6 mt-8">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Zustand des Flachdachs prüfen</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wir prüfen die bestehende Abdichtung und Statik. Bei Bedarf wird die Ebene repariert oder erneuert. Das ist die Basis für die Terrasse.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2 2m-10 0l2-2m14 14l2 2m-10 0l2-2"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Abdichtung und Schutzlage</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Eine neue Abdichtungsbahn wird aufgetragen. Darüber kommen Schutzplatten. So wird die Abdichtung nicht beschädigt.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 4h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Unterkonstruktion aus Holz</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die Unterkonstruktion besteht aus Holzrahmen. Diese werden auf Stelzen oder Klotzen aufgesetzt. So entsteht ein gleichmässiger Untergrund.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Bodenbelag verlegen</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">WPC-Dielen oder Keramikplatten werden verlegt. Wir beraten zum Material. Der Belag ist witterungsbeständig und rutschfest.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Geländer und Absturzsicherung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Das Geländer entspricht der Hamburger Bauordnung. Wir installieren es fachgerecht. So ist die Terrasse sicher nutzbar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG CONTEXT -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburger Besonderheiten"
+          heading="Dachterrassen in Wandsbek und Hamburg-Nord"
+          subheading="Hamburgs Flachdächer aus den 60er und 70er Jahren bieten Potenzial."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Flachdächer der Nachkriegszeit</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">In Wandsbek und Hamburg-Nord gibt es viele Flachdächer aus den 60er und 70er Jahren. Diese eignen sich gut für eine Dachterrasse.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Nutzungsänderung genehmigen lassen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Die Nutzung eines Flachdachs als Terrasse ist eine Nutzungsänderung. Wir kümmern uns um die Genehmigung nach HBauO.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Abdichtung ist zentral</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Hamburgs Regenwasser muss sicher abgeleitet werden. Die Abdichtung ist daher der wichtigste Teil. Wir setzen hochwertige Bahnen ein.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- INTERNAL LINKS -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachausbau/dachbalkonbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachbalkonbau</p>
+          <p class="text-xs text-text-secondary mt-1">Balkon</p>
+        </a>
+        <a href="/leistungen/dachausbau/gaubenbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Gaubenbau</p>
+          <p class="text-xs text-text-secondary mt-1">Licht</p>
+        </a>
+        <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dämmung</p>
+          <p class="text-xs text-text-secondary mt-1">GEG</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Konstruktion</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Fragen und Antworten"
+          heading="Häufige Fragen zum Dachterrassenbau"
+          subheading="Was Hamburger Hausbesitzer über Dachterrassen wissen möchten."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          {faqs.map(faq => (
+            <div class="bg-surface rounded-xl p-6 border border-border">
+              <h3 class="font-bold text-text-primary mb-2">{faq.question}</h3>
+              <p class="text-sm text-text-secondary leading-relaxed">{faq.answer}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dachterrasse auf Ihrem Flachdach planen</h2>
+          <p class="text-white/70 mb-8">Beschreiben Sie Ihr Dach und die gewünschte Grösse. Wir melden uns mit einem konkreten Vorschlag.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

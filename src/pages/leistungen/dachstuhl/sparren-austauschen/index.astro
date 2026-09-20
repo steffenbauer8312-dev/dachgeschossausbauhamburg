@@ -1,0 +1,240 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import FaqAccordion from '@/components/content/FaqAccordion.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Sparren austauschen in Hamburg – Einzelne Sparren erneuern';
+const pageDescription = 'Sparren austauschen in Hamburg: 60 bis 180 Euro/m². Einzelne Sparren ersetzen, die zu stark beschädigt sind. Minimaler Eingriff in die Gesamtstruktur.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Sparren austauschen Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/dachstuhl/sparren-austauschen/',
+}));
+
+const faqs = [
+  {
+    question: 'Wann müssen Sparren ausgetauscht werden?',
+    answer: 'Sparren müssen ausgetauscht werden, wenn sie zu stark beschädigt sind für eine Reparatur. Das gilt bei massivem Pilzbefall, starkem Insektenfraß oder wenn der Sparren gebrochen oder verformt ist.',
+  },
+  {
+    question: 'Kann man einzelne Sparren austauschen, ohne das ganze Dach zu öffnen?',
+    answer: 'Ja. Wir können einzelne Sparren austauschen, indem wir die Ziegel im betroffenen Bereich entfernen. Der Eingriff in die Gesamtstruktur bleibt minimal. Die umliegenden Sparren bleiben unberührt.',
+  },
+  {
+    question: 'Was kostet der Austausch eines Sparrens in Hamburg?',
+    answer: 'Die Kosten liegen zwischen 60 und 180 Euro pro Quadratmeter ersetzter Fläche. Bei einem typischen Sparren (4 Meter lang, 8 Zentimeter breit) sind das etwa 200 bis 600 Euro pro Stück.',
+  },
+  {
+    question: 'Muss die Statik neu berechnet werden?',
+    answer: 'Bei einzelnen Sparren ist oft keine neue Statik nötig, wenn die Lastverteilung gleich bleibt. Bei mehreren Austauschungen oder Änderungen der Sparrenabstände schon. Wir prüfen das im Einzelfall.',
+  },
+  {
+    question: 'Wie lange dauert der Austausch eines Sparrens?',
+    answer: 'Der Austausch eines einzelnen Sparrens dauert einen Tag. Bei mehreren Sparren oder aufwendigen Anschlüssen kann es zwei bis drei Tage dauern.',
+  },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/dachstuhl/sparren-austauschen/"
+  currentPath="/leistungen/dachstuhl/sparren-austauschen/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dachstuhl', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/' },
+    { name: 'Sparren austauschen', url: 'https://dachgeschossausbauhamburg.de/leistungen/dachstuhl/sparren-austauschen/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Sparren austauschen</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Sparren austauschen in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Einzelne Sparren, die zu stark beschädigt sind, ersetzen wir
+            durch neues Konstruktionsholz. Der Eingriff in die Gesamtstruktur
+            bleibt minimal. So wird der Dachstuhl erhalten, ohne dass ein
+            kompletter Neuaufbau nötig ist.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              60–180 Euro/m²
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Minimaler Eingriff
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Schnelle Ausführung
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Sparren austauschen" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- VORTEILE -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Vorteile"
+        heading="Warum Sparren austauschen statt komplett neu bauen?"
+        subheading="Der gezielte Austausch ist wirtschaftlicher und schneller."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Erhalten statt abreissen</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der bestehende Dachstuhl bleibt erhalten. Nur die geschädigten Sparren werden ersetzt. Das spart Material und Kosten.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Schnelle Ausführung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der Austausch weniger Sparren dauert nur einen Tag. Die Bauzeit ist deutlich kürzer als bei einem kompletten Neuaufbau.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Geringe Belastung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Wir entfernen nur die Ziegel im betroffenen Bereich. Die umliegende Struktur wird nicht beeinträchtigt.</p>
+        </div>
+        <div class="bg-surface rounded-xl p-6 border border-border">
+          <h3 class="font-bold text-text-primary mb-2">Kostengünstig</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der Austausch einzelner Sparren kostet einen Bruchteil eines kompletten Neuaufbaus. Die Kosten liegen bei 60 bis 180 Euro pro Quadratmeter.</p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG CONTEXT -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Sparren in Hamburger Altbauten"
+          subheading="Die Gründerzeit-Dachstühle haben typische Probleme."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Hamburger Gründerzeit-Dachstühle haben typischerweise Sparren
+            aus Nadelholz oder Eiche. Nach über 100 Jahren sind einige
+            Sparren beschädigt durch Feuchtigkeit, Pilz oder Insekten.
+            Nicht alle müssen ausgetauscht werden.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Wir begutachten jeden Sparren einzeln. Wenn ein Sparren noch
+            repariert werden kann, empfehlen wir das. Wenn nicht, tauschen
+            wir ihn aus. So werden unnötige Kosten vermieden.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Das maritime Klima Hamburgs beschleunigt Schäden an Sparren.
+            Die Nähe zur Elbe und die häufigen Niederschläge setzen dem
+            Holz zu. Regelmässige Kontrollen sind deshalb wichtig.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet der Sparren-Austausch in Hamburg?"
+          subheading="Richtwerte für den Hamburger Markt. Die Kosten hängen von der Anzahl ab."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Sparren austauschen</p>
+              <p class="text-xs text-text-secondary mt-1">Einzelne Sparren, inklusive Anschlüsse</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">60–180 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Ziegel entfernen und neu decken</p>
+              <p class="text-xs text-text-secondary mt-1">Lokale Öffnung und Wiederherstellung</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">30–80 Euro/m²</span>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border flex justify-between items-start gap-4">
+            <div>
+              <p class="font-semibold text-text-primary text-sm">Holzschutzbehandlung</p>
+              <p class="text-xs text-text-secondary mt-1">Schutz der umliegenden Sparren</p>
+            </div>
+            <span class="text-primary font-semibold text-sm whitespace-nowrap">20–50 Euro/m²</span>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <FaqAccordion faqs={faqs} headingLevel="h2" />
+      </div>
+    </Container>
+  </section>
+
+  <!-- VERWANDTE LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/dachstuhlsanierung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhlsanierung</p>
+          <p class="text-xs text-text-secondary mt-1">Komplette Sanierung</p>
+        </a>
+        <a href="/leistungen/dachstuhl/pfetten-erneuern/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Pfetten erneuern</p>
+          <p class="text-xs text-text-secondary mt-1">Purlins ersetzen</p>
+        </a>
+        <a href="/leistungen/instandsetzung/holzbalkendecke-sanieren/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbalkendecke</p>
+          <p class="text-xs text-text-secondary mt-1">Decke sanieren</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Sparren prüfen lassen</h2>
+          <p class="text-white/70 mb-8">Sie haben einen geschädigten Sparren entdeckt? Wir schauen uns das an und beraten Sie zum Austausch.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

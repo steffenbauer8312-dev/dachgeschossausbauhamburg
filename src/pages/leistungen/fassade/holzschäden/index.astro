@@ -1,0 +1,222 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Holzschäden am Dach reparieren Hamburg – Feuchtigkeitsschäden, Pilz, Insekten';
+const pageDescription = 'Holzschäden am Dach und Fassade in Hamburg reparieren: Feuchtigkeitsschäden, Pilzfraß, Insektenbefall, 50-200 €/m².';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Holzschäden reparieren Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/fassade/holzschäden/',
+}));
+
+const costRows = [
+  { position: 'Einzelne Hölzer ausbessern', einheit: 'm²', vonPreis: 50, bisPreis: 120 },
+  { position: 'Grosse Schäden beheben', einheit: 'm²', vonPreis: 120, bisPreis: 200 },
+  { position: 'Holzschutz auftragen', einheit: 'm²', vonPreis: 20, bisPreis: 40 },
+  { position: 'Feuchtigkeitsursache beseitigen', einheit: 'pauschal', vonPreis: 300, bisPreis: 800 },
+  { position: 'Insektenbekämpfung', einheit: 'pauschal', vonPreis: 500, bisPreis: 1500 },
+];
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/fassade/holzschäden/"
+  currentPath="/leistungen/fassade/holzschäden/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Fassade', url: 'https://dachgeschossausbauhamburg.de/leistungen/fassade/' },
+    { name: 'Holzschäden', url: 'https://dachgeschossausbauhamburg.de/leistungen/fassade/holzschäden/' },
+  ]))} />
+
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Fassade</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Holzschäden am Dach reparieren in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Wir reparieren Holzschäden an Ihrem Dach und Ihrer Fassade.
+            Feuchtigkeit, Pilz und Insekten setzen dem Holz in Hamburg zu.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Feuchtigkeitsanalyse
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              50-200 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Holzschäden reparieren Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Schadensarten"
+          heading="Welche Holzschäden reparieren wir?"
+          subheading="Alle Schäden an Holz am Dach und an der Fassade."
+        />
+        <div class="space-y-6 mt-8">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 4h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Feuchtigkeitsschäden</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Dashamburger Klima ist feucht. Wasser dringt in das Holz ein und verursacht Schimmel und Fäule. Wir finden die Ursache und beheben sie.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Pilzschäden</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Holzzerstörende Pilze wie Echte Hausschwamm und Kellerschwamm können massive Schäden verursachen. Wir bekämpfen sie fachgerecht.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Insektenbefall</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Holzwürmer und andere Insekten können Hölzer von innen aushöhlen. Wir bekämpfen den Befall und reparieren die Schäden.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet die Holzschadenreparatur in Hamburg?"
+          subheading="Richtwerte fuer den Grossraum Hamburg."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Holzschäden Hamburg" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburger Klima"
+          heading="Hamburg setzt Holz zu"
+          subheading="Das maritime Klima beschleunigt Holzschäden."
+        />
+        <div class="mt-8 p-6 bg-surface rounded-xl border border-border">
+          <p class="text-sm text-text-secondary leading-relaxed">
+            Regen, Salzluft und hohe Luftfeuchtigkeit setzen dem Holz in Hamburg stark zu.
+            Die meisten Schäden entstehen an Dachüberständen, Fenstersimsen und Fassadenbereichen,
+            die dem Regen direkt ausgesetzt sind. Eine rechtzeitige Reparatur verhindert grössere Schäden.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungen"
+          heading="Weitere Arbeiten in Hamburg"
+          subheading="Wir bieten alle Holzarbeiten an."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/fassade/fachwerksanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Fachwerksanierung</h3>
+            <p class="text-sm text-text-secondary">Fachwerk restaurieren.</p>
+          </a>
+          <a href="/leistungen/fassade/holzfassadensanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Holzfassadensanierung</h3>
+            <p class="text-sm text-text-secondary">Holzfassaden instand setzen.</p>
+          </a>
+          <a href="/leistungen/instandsetzung/dachsanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachsanierung</h3>
+            <p class="text-sm text-text-secondary">Dächer komplett erneuern.</p>
+          </a>
+          <a href="/leistungen/dachstuhl/dachstuhlreparatur/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary/50 transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachstuhlreparatur</h3>
+            <p class="text-sm text-text-secondary">Dachstuhl reparieren.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Haeufige Fragen"
+          heading="Haeufige Fragen zu Holzschäden"
+          subheading="Antworten auf die wichtigsten Fragen."
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wie erkenne ich Holtschäden?</h3>
+            <p class="text-sm text-text-secondary">Verfärbungen, weiche Stellen, Mulm und kleine Löcher sind typische Anzeichen. Bei Zweifeln helfen wir gerne bei der Begutachtung.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Ist Hausschwamm gefaehrlich?</h3>
+            <p class="text-sm text-text-secondary">Ja, der Echte Hausschwamm ist meldepflichtig und zerstört Holz massiv. Er muss sofort bekämpft werden.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wer trägt die Kosten?</h3>
+            <p class="text-sm text-text-secondary">Bei Eigenheimen zahlt der Eigentümer. Bei Mietshäusern kann eine Anpassung der Nebenkosten geprüft werden.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Kann ich vorbeugen?</h3>
+            <p class="text-sm text-text-secondary">Regelmässige Kontrolle und Pflege helfen. Wir bieten auch Wartungsverträge für Holzbauten an.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wie schnell muss ich handeln?</h3>
+            <p class="text-sm text-text-secondary">Je früher, desto besser. Kleine Schäden sind schnell und günstig behoben. Grössere Schäden können die Statik beeinträchtigen.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Jetzt unverbindliches Angebot anfordern</h2>
+          <p class="text-white/70 mb-8">Erzählen Sie uns von den Schäden – wir melden uns innerhalb von 24 Stunden.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

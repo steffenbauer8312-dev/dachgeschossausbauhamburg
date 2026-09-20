@@ -1,0 +1,205 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Holzfassaden in Hamburg – Holzfassadenbau und Sanierung';
+const pageDescription = 'Holzfassaden in Hamburg: Holzfassadenbau, Holzfassadensanierung, Fachwerksanierung. Für Hamburger Altbauten in Eppendorf, Eimsbüttel, Altona. Denkmalschutz beachten.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Holzfassaden Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/fassade/',
+}));
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/fassade/"
+  currentPath="/leistungen/fassade/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Fassade', url: 'https://dachgeschossausbauhamburg.de/leistungen/fassade/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Fassade</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Holzfassaden in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Holzfassaden geben Hamburgs Altbauten ein Gesicht. Wir bauen neue Holzfassaden
+            und sanieren bestehende. In Eppendorf, Eimsbüttel und Altona, wo das
+            Stadtbild zählt.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              HDSchG-konform
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Langlebig
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Pflegeleicht
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Holzfassade" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Fassaden-Leistungen"
+        heading="Vier Fassaden-Leistungen"
+        subheading="Vom Neubau bis zur Reparatur von Holzschäden."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <a href="/leistungen/fassade/holzfassadenbau/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Holzfassadenbau</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Neue Holzverkleidungen für Altbauten und Neubauten. Wir wählen das richtige Holz und die richtige Konstruktion für die Hamburger Witterung. Von der Lattung bis zur fertigen Fassade.</p>
+        </a>
+        <a href="/leistungen/fassade/holzfassadensanierung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Holzfassadensanierung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Alte Holzfassaden in Hamburg sind oft verwittert oder beschädigt. Wir sanieren sie fachgerecht, ersetzen schadhafte Bereiche und behandeln das Holz neu. Das spart gegenüber einem kompletten Neubau.</p>
+        </a>
+        <a href="/leistungen/fassade/fachwerksanierung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Fachwerksanierung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Fachwerkhäuser in Hamburgs Altbauquartieren brauchen specialized Pflege. Wir sanieren das Fachwerk, ersetzen geschädigte Hölzer und stellen die Statik wieder her. In Eppendorf und Eimsbüttel finden sich viele dieser Häuser.</p>
+        </a>
+        <a href="/leistungen/fassade/holzschäden/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Holzschäden reparieren</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Feuchtigkeit, Insekten oder Pilze beschädigen das Holz an Dach und Fassade. Wir reparieren Schäden punktuell und beheben die Ursache. So wird das Haus wieder dicht und stabil.</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG FACHWERK -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Fachwerkhäuser in Hamburg"
+          subheading="Hamburg hat viele Fachwerkhäuser. Der Denkmalschutz erfordert especializada Kenntnisse."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Hamburgs älteste Fachwerkhäuser stehen in den Innenstadtquartieren und in den
+            Randgebieten. Besonders viele finden sich in Eppendorf, Eimsbüttel,
+            Altona-Altstadt und in den Dorfkernen von Bergedorf und Harburg.
+            Diese Häuser stehen oft unter Denkmalschutz.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Das Hamburgische Denkmalschutzgesetz (HDSchG) schützt diese Bausubstanz.
+            Aussenänderungen, auch am Holz, brauchen eine Genehmigung der
+            Denkmalschutzbehörde. Wir kennen die Auflagen und setzen die
+            Sanierungen so um, dass both der Denkmalschutz and die Statik stimmen.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Das Hamburger Klima setzt Fachwerkhäusern besonders zu. Die Nähe zur Elbe,
+            der häufige Regen und die salzhaltige Luft beschleunigen den Verfall des Holzes.
+            Regelmässige Wartung und fachgerechte Reparatur sind daher besonders wichtig.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HOLZWAHL -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Material"
+          heading="Das richtige Holz für Hamburgs Fassaden"
+          subheading="Nicht jedes Holz eignet sich für Hamburgs Klima."
+          align="left"
+        />
+        <div class="mt-8 space-y-4">
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Lärche</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Das beliebteste Holz für Hamburger Holzfassaden. Lärche ist von Natur aus widerstandsfähig gegen Feuchtigkeit und Fäule. Sie hält 25 bis 40 Jahre, wenn sie regelmässig gepflegt wird.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Eiche</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Das härteste heimische Holz. Eiche ist extrem langlebig, aber auch teurer. Sie eignet sich besonders für Fachwerksanierungen, wo historische Authentizität gefragt ist.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Thermoholz</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Durch Hitze behandeltes Holz, das besonders formstabil und resistent gegen Feuchtigkeit ist. Es vergraut gleichmässig und braucht weniger Pflege als unbehandeltes Holz.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-5 border border-border">
+            <h3 class="font-bold text-text-primary mb-1">Douglasie</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Ein heimisches Holz mit guten statischen Eigenschaften. Douglasie eignet sich für sichtbare Tragkonstruktionen und Lattungen. Sie ist festigkeitsklassi zertifiziert und bietet ein gutes Preis-Leistungs-Verhältnis.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- OTHER CATEGORIES -->
+  <section class="py-16">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhl</p>
+          <p class="text-xs text-text-secondary mt-1">Dachstuhlarbeiten</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Holzrahmenbau</p>
+        </a>
+        <a href="/leistungen/balkone/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Balkone</p>
+          <p class="text-xs text-text-secondary mt-1">Balkonbau</p>
+        </a>
+        <a href="/leistungen/instandsetzung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Instandsetzung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachsanierung</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Holzfassade planen</h2>
+          <p class="text-white/70 mb-8">Sie möchten Ihre Fassade erneuern oder sanieren lassen? Wir beraten Sie zum Material und erstellen Ihnen ein Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

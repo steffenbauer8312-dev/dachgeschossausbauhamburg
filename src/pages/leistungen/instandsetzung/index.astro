@@ -1,0 +1,207 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Dachinstandsetzung in Hamburg – Dachsanierung, Holzbalkendecke, Anbauten';
+const pageDescription = 'Dachinstandsetzung in Hamburg: Dachsanierung, Dachüberstand erneuern, Holzbalkendecke sanieren und verstärken. Für Hamburger Altbauten, maritimes Klima.';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Dachinstandsetzung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/instandsetzung/',
+}));
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/instandsetzung/"
+  currentPath="/leistungen/instandsetzung/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Instandsetzung', url: 'https://dachgeschossausbauhamburg.de/leistungen/instandsetzung/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Instandsetzung</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Dachinstandsetzung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Hamburgs Altbauten brauchen regelmässige Pflege. Wir setzen Dächer
+            instand, sanieren Holzbalkendecken und verstärken Dachkonstruktionen.
+            Für die Wartung und Reparatur in Hamburgs feuchtem Klima.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Altbauspezialisten
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              HBauO-konform
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Festpreis
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Dachinstandsetzung" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LEISTUNGEN -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <SectionHeader
+        badge="Instandsetzung-Leistungen"
+        heading="Fünf Instandsetzungs-Leistungen"
+        subheading="Vom kleinen Schaden bis zur grossen Dachsanierung."
+        align="left"
+      />
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+        <a href="/leistungen/instandsetzung/dachsanierung/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachsanierung</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Eine vollständige Dachsanierung umfasst Dacheindeckung, Lattung, Dämmung und Anschlüsse. Wenn das Dach alt und undicht ist, bringen wir es wieder auf Vordermann. Für Hamburger Altbauten ein häufiger Fall.</p>
+        </a>
+        <a href="/leistungen/instandsetzung/dachueberstand/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachüberstand erneuern</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Der Dachüberstand schützt die Fassade vor Regen. Wenn er verrottet ist, erneuern wir ihn. In Hamburg, wo es oft regnet, eine wichtige Wartungsmassnahme.</p>
+        </a>
+        <a href="/leistungen/instandsetzung/holzbalkendecke-sanieren/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Holzbalkendecke sanieren</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Holzbalkendecken in Hamburger Altbauten sind oft über 100 Jahre alt. Wir sanieren sie, ersetzen beschädigte Balken und stellen die Tragfähigkeit wieder her. Ohne den Boden aufzureissen, wenn möglich.</p>
+        </a>
+        <a href="/leistungen/instandsetzung/holzbalkendecke-verstaerken/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Holzbalkendecke verstärken</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Wenn eine Holzbalkendecke für neue Lasten nicht ausreicht, verstärken wir sie. Mit Zusatzbalken, Stahlprofilen oder Gerbergelenken. Für Aufstockungen und DG-Ausbauten oft nötig.</p>
+        </a>
+        <a href="/leistungen/instandsetzung/dachkonstruktionen-anbauten/" class="bg-surface rounded-xl p-6 border border-border hover:border-primary transition-colors group">
+          <h3 class="font-bold text-text-primary group-hover:text-primary mb-2">Dachkonstruktionen für Anbauten</h3>
+          <p class="text-sm text-text-secondary leading-relaxed">Anbauten brauchen eine eigene Dachkonstruktion, die an das Bestandsdach anschliesst. Wir planen und bauen den Anschluss, so dass alles dicht und statisch korrekt ist.</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG ALTBauten -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezifik"
+          heading="Hamburger Altbauten und ihre typischen Probleme"
+          subheading="Hamburgs maritime Lage beschleunigt den Verfall von Dachkonstruktionen."
+          align="left"
+        />
+        <div class="mt-8 space-y-6">
+          <p class="text-text-secondary leading-relaxed">
+            Hamburgs Altbauten stehen unter dem Einfluss der Elbe und der Nordsee.
+            Wind, Regen und salzhaltige Luft setzen den Dächern zu. Die Holzbalken
+            in den Dachstühlen und Decken nehmen Feuchtigkeit auf, faulen oder werden
+            von Insekten befallen. Pilze können sich ausbreiten, wenn die Feuchtigkeit
+            nicht rechtzeitig bekämpft wird.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Viele Hamburger Altbauten stammen aus der Gründerzeit (1870 bis 1914).
+            Die Dachstühle dieser Gebäude sind mit der Zeit unter Dimensioniert worden.
+            Die Anforderungen an Wärmedämmung und Statik haben sich geändert.
+            Eine Instandsetzung muss beide Aspekte berücksichtigen.
+          </p>
+          <p class="text-text-secondary leading-relaxed">
+            Die Hamburger Bauordnung (HBauO 2026) verlangt bei Eingriffen in die
+            Statik den Nachweis durch einen Tragwerksplaner. Das gilt auch für
+            punktuelle Instandsetzungen, wenn sie die Standsicherheit betreffen.
+            Wir arbeiten mit erfahrenen Statikern zusammen.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- WARUM INSTANDSETZUNG -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Wartung"
+          heading="Regelmässige Wartung spart Geld"
+          subheading="Drei Gründe, das Dach instand zu halten."
+          align="left"
+        />
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Schaden begrenzen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Wenn ein Schaden früh erkannt wird, ist er klein. Regelmässige Kontrollen verhindern, dass aus einer undichten Stelle ein grosser Schaden wird.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Wert erhalten</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Ein gepflegtes Dach erhält den Wert der Immobilie. Bei einem Verkauf ist ein neues Dach ein Verkaufsargument.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <h3 class="font-bold text-text-primary mb-2">Förderung nutzen</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Die KfW und das BAFA fördern Instandsetzungen, wenn sie energetisch verbessern. Wir helfen bei der Antragstellung.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- OTHER CATEGORIES -->
+  <section class="py-16">
+    <Container>
+      <SectionHeader
+        badge="Weitere Leistungen"
+        heading="Das könnte Sie auch interessieren"
+        align="left"
+      />
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+        <a href="/leistungen/dachstuhl/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachstuhl</p>
+          <p class="text-xs text-text-secondary mt-1">Dachstuhlarbeiten</p>
+        </a>
+        <a href="/leistungen/dachausbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dachausbau</p>
+          <p class="text-xs text-text-secondary mt-1">Dachboden ausbauen</p>
+        </a>
+        <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Dämmung</p>
+          <p class="text-xs text-text-secondary mt-1">Dachdämmung</p>
+        </a>
+        <a href="/leistungen/holzbau/" class="bg-surface rounded-xl p-4 border border-border hover:border-primary transition-colors group text-center">
+          <p class="font-semibold text-text-primary group-hover:text-primary text-sm">Holzbau</p>
+          <p class="text-xs text-text-secondary mt-1">Holzrahmenbau</p>
+        </a>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Dach instand setzen lassen</h2>
+          <p class="text-white/70 mb-8">Ihr Dach ist undicht oder alt? Wir schauen es uns an und erstellen Ihnen ein faires Angebot für die Instandsetzung.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>

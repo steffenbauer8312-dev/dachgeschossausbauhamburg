@@ -1,0 +1,276 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import SectionHeader from '@/components/ui/SectionHeader.astro';
+import CostTable from '@/components/content/CostTable.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/schema';
+
+const pageTitle = 'Energetische Dachsanierung Hamburg – Komplettpaket';
+const pageDescription = 'Energetische Dachsanierung in Hamburg: Komplette Erneuerung der Dachdämmung. KfW 261 (15%), BAFA (15-20%), §35c EStG (20%).';
+
+const serviceSchemaStr = JSON.stringify(generateServiceSchema({
+  name: 'Energetische Dachsanierung Hamburg',
+  description: pageDescription,
+  slug: '/leistungen/daemmung/energetische-sanierung/',
+}));
+
+const costRows = [
+  { position: 'Energetische Gesamtsanierung', einheit: 'm²', vonPreis: 80, bisPreis: 200 },
+  { position: 'KfW 261 Zuschuss', einheit: 'bis 15%', vonPreis: 0, bisPreis: 0 },
+  { position: 'BAFA Förderung', einheit: '15-20%', vonPreis: 0, bisPreis: 0 },
+  { position: '§35c EStG Steuerabzug', einheit: '20%', vonPreis: 0, bisPreis: 0 },
+];
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  canonical="/leistungen/daemmung/energetische-sanierung/"
+  currentPath="/leistungen/daemmung/energetische-sanierung/"
+>
+  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
+  <JsonLdSchema schema={serviceSchemaStr} />
+  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
+    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
+    { name: 'Leistungen', url: 'https://dachgeschossausbauhamburg.de/leistungen/' },
+    { name: 'Dämmung', url: 'https://dachgeschossausbauhamburg.de/leistungen/daemmung/' },
+    { name: 'Energetische Sanierung', url: 'https://dachgeschossausbauhamburg.de/leistungen/daemmung/energetische-sanierung/' },
+  ]))} />
+
+  <!-- HERO -->
+  <section class="bg-primary py-16 lg:py-20">
+    <Container>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block text-sm font-medium text-white/60 mb-4">Leistungen</span>
+          <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
+            Energetische Dachsanierung in Hamburg
+          </h1>
+          <p class="text-xl text-white/70 mb-8 leading-relaxed">
+            Die Komplettsanierung des Daches. Alle Foerdermittel ausgeschöpft. §35c EStG, KfW 261, BAFA.
+          </p>
+          <div class="flex flex-wrap gap-4 text-sm text-white/60">
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              KfW 261
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              BAFA
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              §35c EStG
+            </span>
+            <span class="flex items-center gap-2">
+              <svg class="w-4 h-4 text-secondary" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              80-200 €/m²
+            </span>
+          </div>
+        </div>
+        <div>
+          <LeadGenForm service="Energetische Dachsanierung" />
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- UMFANG -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Leistungsumfang"
+          heading="Was umfasst die energetische Sanierung?"
+          subheading="Alles aus einer Hand. Wir koordinieren alle Gewerke."
+        />
+        <div class="space-y-6 mt-8">
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Bestandsaufnahme und Planung</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wir prüfen den aktuellen Zustand des Daches. Die Dämmung, die Dampfbremse und die Dachhaut werden begutachtet.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dämmung erneuern</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Die alte Dämmung wird entfernt. Neue Dämmung nach GEG-Standard eingebaut. Aufsparren- oder Zwischensparrendämmung je nach Bedarf.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Dachhaut erneuern</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wenn nötig, wird die Dacheindeckung erneuert. Das verlängert die Lebensdauer des Daches um Jahrzehnte.</p>
+            </div>
+          </div>
+          <div class="flex gap-4">
+            <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center flex-shrink-0 mt-1">
+              <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6.168-3.094A9.953 9.953 0 0112 2.944a9.953 9.953 0 01-8.168 5.062 9.953 9.953 0 01-5.168-1.094"/></svg>
+            </div>
+            <div>
+              <h3 class="font-bold text-text-primary mb-1">Abnahme und Dokumentation</h3>
+              <p class="text-text-secondary text-sm leading-relaxed">Wir dokumentieren die Maßnahme. Die Abnahme erfolgt gemeinsam mit Ihnen. Alle Nachweise werden erstellt.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FOERDERUNG -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Förderung"
+          heading="Fördermittel clever kombinieren"
+          subheading="Drei Wege, die Sanierung zu finanzieren."
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8">
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-3xl font-bold text-primary/20 block mb-3">KfW 261</span>
+            <h3 class="font-bold text-text-primary mb-2">Bis zu 15% Zuschuss</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Die KfW fördert die Sanierung mit einem Zuschuss von bis zu 15% der Kosten. Wir übernehmen die Antragstellung.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-3xl font-bold text-primary/20 block mb-3">BAFA</span>
+            <h3 class="font-bold text-text-primary mb-2">15-20% der Kosten</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Die BAFA fördert Einzelmaßnahmen. Die Dachsanierung gehört zu den förderfähigen Maßnahmen.</p>
+          </div>
+          <div class="bg-surface rounded-xl p-6 border border-border">
+            <span class="text-3xl font-bold text-primary/20 block mb-3">§35c EStG</span>
+            <h3 class="font-bold text-text-primary mb-2">20% Steuerabzug</h3>
+            <p class="text-sm text-text-secondary leading-relaxed">Handwerkerleistungen können von der Steuer abgesetzt werden. 20% der Kosten mindern die Einkommensteuer.</p>
+          </div>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- HAMBURG -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Hamburg-Spezial"
+          heading="Hamburger Altbauten profitieren besonders"
+          subheading="Viele Häuser aus den 1950er bis 1970er Jahren sind sanierungsbedürftig."
+        />
+        <div class="mt-8 p-6 bg-surface rounded-xl border border-border">
+          <p class="text-text-secondary text-sm leading-relaxed mb-4">
+            In Hamburg stehen viele Gebäude aus der Nachkriegszeit. Diese Dächer entsprechen nicht mehr dem heutigen Standard. Eine energetische Sanierung lohnt sich hier besonders.
+          </p>
+          <p class="text-text-secondary text-sm leading-relaxed">
+            Wir sanieren regelmäßig Dächer in Hamburg-Altbaugebieten. Die Kombination aus KfW- und BAFA-Förderung macht die Sanierung erschwinglich. In vielen Fällen bleiben nur 50-60% der Kosten netto.
+          </p>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- KOSTEN -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Kosten Hamburg 2025/2026"
+          heading="Was kostet energetische Dachsanierung in Hamburg?"
+          subheading="Richtwerte inklusive aller Massnahmen."
+        />
+        <div class="mt-8">
+          <CostTable rows={costRows} title="Kostenübersicht Energetische Dachsanierung Hamburg" />
+        </div>
+        <p class="text-sm text-text-secondary mt-4">
+          Sie möchten ein Angebot?
+          <a href="#kontakt-formular" class="text-primary font-semibold hover:underline ml-2">Kostenlose Beratung anfragen</a>
+        </p>
+      </div>
+    </Container>
+  </section>
+
+  <!-- LINKS -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="Weiterführende Informationen"
+          heading="Das könnte Sie auch interessieren"
+          subheading=""
+        />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <a href="/leistungen/daemmung/dachdaemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Übersicht Dachdämmung</h3>
+            <p class="text-sm text-text-secondary">Alle Dämmmethoden.</p>
+          </a>
+          <a href="/leistungen/daemmung/aufsparrendaemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Aufsparrendämmung</h3>
+            <p class="text-sm text-text-secondary">Die effektivste Methode.</p>
+          </a>
+          <a href="/leistungen/instandsetzung/dachsanierung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dachsanierung</h3>
+            <p class="text-sm text-text-secondary">Reparatur und Instandsetzung.</p>
+          </a>
+          <a href="/leistungen/daemmung/" class="bg-surface rounded-xl p-5 border border-border hover:border-primary transition-colors">
+            <h3 class="font-bold text-text-primary mb-1">Dämmung Übersicht</h3>
+            <p class="text-sm text-text-secondary">Alle Dämmleistungen.</p>
+          </a>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16">
+    <Container>
+      <div class="max-w-3xl">
+        <SectionHeader
+          badge="FAQ"
+          heading="Häufige Fragen zur energetischen Sanierung"
+          subheading=""
+        />
+        <div class="mt-8 space-y-4">
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Wann lohnt sich eine energetische Sanierung?</summary>
+            <p class="text-text-secondary text-sm mt-3">Wenn das Dach schlecht gedämmt ist und die Heizkosten hoch sind. Auch bei ohnehin fälligen Reparaturen lohnt sich die Sanierung.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Kann ich alle drei Förderungen gleichzeitig nutzen?</summary>
+            <p class="text-text-secondary text-sm mt-3">KfW und BAFA können kombiniert werden. Der §35c EStG ist zusätzlich möglich. Wir beraten Sie zur optimalen Kombination.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Wie lange dauert eine energetische Sanierung?</summary>
+            <p class="text-text-secondary text-sm mt-3">Je nach Umfang 2-6 Wochen. Die Förderanträge werden vor Baubeginn gestellt. Die Bauzeit beginnt nach Bewilligung.</p>
+          </details>
+          <details class="bg-surface rounded-xl border border-border p-5">
+            <summary class="font-bold text-text-primary cursor-pointer">Lohnt sich die Sanierung auch ohne Förderung?</summary>
+            <p class="text-text-secondary text-sm mt-3">Ja, die Energieeinsparung amortisiert die Kosten in 10-15 Jahren. Dazu kommt der Wohnkomfortgewinn.</p>
+          </details>
+        </div>
+      </div>
+    </Container>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-bg">
+    <Container>
+      <div class="max-w-3xl mx-auto content-area">
+        <div class="bg-primary rounded-2xl p-8 lg:p-10 text-center">
+          <h2 class="text-2xl lg:text-3xl font-bold text-white mb-4">Energetische Sanierung planen</h2>
+          <p class="text-white/70 mb-8">Wir beraten Sie unverbindlich und erstellen ein massgeschneidertes Angebot.</p>
+          <a href="#kontakt-formular" class="cta-primary text-base bg-secondary text-primary hover:bg-secondary/90">Zum Kontaktformular</a>
+        </div>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>
