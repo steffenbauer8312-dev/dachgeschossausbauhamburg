@@ -29,587 +29,1297 @@
     {
       "source": "/faq/bringt-ein-dg-ausbau-wirklich-etwas-fr-den-immobilienwert/",
       "destination": "/fuer-investoren/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/bringt-ein-dg-ausbau-wirklich-etwas-fr-den-immobilienwert",
+      "destination": "/fuer-investoren/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wann-lohnt-sich-ein-dg-ausbau-finanziell/",
       "destination": "/fuer-investoren/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wann-lohnt-sich-ein-dg-ausbau-finanziell",
+      "destination": "/fuer-investoren/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-wirkt-sich-ein-dg-ausbau-auf-meine-nebenkosten-aus/",
       "destination": "/fuer-investoren/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-wirkt-sich-ein-dg-ausbau-auf-meine-nebenkosten-aus",
+      "destination": "/fuer-investoren/",
+      "statusCode": 301
     },
     {
       "source": "/faq/brauche-ich-fr-einen-dachgeschossausbau-in-hamburg-eine-genehmigung/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/brauche-ich-fr-einen-dachgeschossausbau-in-hamburg-eine-genehmigung",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/fllt-die-stellplatzpflicht-in-hamburg-beim-dg-ausbau-weg/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/fllt-die-stellplatzpflicht-in-hamburg-beim-dg-ausbau-weg",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/bebauungsplan/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/bebauungsplan",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/bestandsschutz/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/bestandsschutz",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/erhaltungssatzung/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/erhaltungssatzung",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/stellplatzpflicht/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/stellplatzpflicht",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/news/hamburg-erhaltungssatzung-aktualisierung/",
       "destination": "/genehmigung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/hamburg-erhaltungssatzung-aktualisierung",
+      "destination": "/genehmigung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/einfamilienhaus/",
       "destination": "/glossar/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/einfamilienhaus",
+      "destination": "/glossar/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/mehrfamilienhaus/",
       "destination": "/glossar/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/mehrfamilienhaus",
+      "destination": "/glossar/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-ist-die-digitale-baugenehmigung-hamburg/",
       "destination": "/glossar/digitaler-bauantrag/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-ist-die-digitale-baugenehmigung-hamburg",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-funktioniert-die-digitale-baugenehmigung-in-der-praxis/",
       "destination": "/glossar/digitaler-bauantrag/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-funktioniert-die-digitale-baugenehmigung-in-der-praxis",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "statusCode": 301
     },
     {
       "source": "/news/digitaler-bauantrag-hamburg-praxistest/",
       "destination": "/glossar/digitaler-bauantrag/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/digitaler-bauantrag-hamburg-praxistest",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "statusCode": 301
     },
     {
       "source": "/ratgeber/digitaler-bauantrag/",
       "destination": "/glossar/digitaler-bauantrag/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/digitaler-bauantrag",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-versteht-man-unter-dem-abweichungstatbestand-69-hbauo/",
       "destination": "/glossar/hbauo/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-versteht-man-unter-dem-abweichungstatbestand-69-hbauo",
+      "destination": "/glossar/hbauo/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-unterscheidet-sich-die-hbauo-2026-von-der-alten-fassung/",
       "destination": "/glossar/hbauo/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-unterscheidet-sich-die-hbauo-2026-von-der-alten-fassung",
+      "destination": "/glossar/hbauo/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/69-hbauo/",
       "destination": "/glossar/hbauo/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/69-hbauo",
+      "destination": "/glossar/hbauo/",
+      "statusCode": 301
     },
     {
       "source": "/news/hbauo-2026-erste-erfahrungen/",
       "destination": "/glossar/hbauo/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/hbauo-2026-erste-erfahrungen",
+      "destination": "/glossar/hbauo/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-kostet-ein-bad-im-dachgeschoss/",
       "destination": "/kosten/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-kostet-ein-bad-im-dachgeschoss",
+      "destination": "/kosten/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-kostet-ein-dachgeschossausbau-in-hamburg/",
       "destination": "/kosten/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-kostet-ein-dachgeschossausbau-in-hamburg",
+      "destination": "/kosten/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-ist-der-unterschied-zwischen-dg-ausbau-und-aufstockung/",
       "destination": "/leistungen/dachaufstockung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-ist-der-unterschied-zwischen-dg-ausbau-und-aufstockung",
+      "destination": "/leistungen/dachaufstockung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/sind-dachgeschossfenster-von-velux-oder-roto-besser/",
       "destination": "/leistungen/dachausbau/dachfenstereinbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/sind-dachgeschossfenster-von-velux-oder-roto-besser",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-kostet-ein-dachfenster-einbau-in-hamburg/",
       "destination": "/leistungen/dachausbau/dachfenstereinbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-kostet-ein-dachfenster-einbau-in-hamburg",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/dachflaechenfenster/",
       "destination": "/leistungen/dachausbau/dachfenstereinbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/dachflaechenfenster",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "statusCode": 301
     },
     {
       "source": "/news/velux-vs-roto-2026-vergleich/",
       "destination": "/leistungen/dachausbau/dachfenstereinbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/velux-vs-roto-2026-vergleich",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wann-ist-eine-dachgaube-in-hamburg-genehmigungspflichtig/",
       "destination": "/leistungen/dachgauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wann-ist-eine-dachgaube-in-hamburg-genehmigungspflichtig",
+      "destination": "/leistungen/dachgauben/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-kostet-eine-fledermausgaube-in-hamburg/",
       "destination": "/leistungen/dachgauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-kostet-eine-fledermausgaube-in-hamburg",
+      "destination": "/leistungen/dachgauben/",
+      "statusCode": 301
     },
     {
       "source": "/faq/kann-ich-ein-dachgeschoss-selbst-ausbauen/",
       "destination": "/leistungen/dachgeschossausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/kann-ich-ein-dachgeschoss-selbst-ausbauen",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/kann-ich-ein-dg-im-mehrfamilienhaus-ausbauen-lassen/",
       "destination": "/leistungen/dachgeschossausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/kann-ich-ein-dg-im-mehrfamilienhaus-ausbauen-lassen",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/muss-ich-einen-aufzug-einbauen-wenn-ich-mein-dachgeschoss-ausbaue/",
       "destination": "/leistungen/dachgeschossausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/muss-ich-einen-aufzug-einbauen-wenn-ich-mein-dachgeschoss-ausbaue",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/weg/",
       "destination": "/leistungen/dachgeschossausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/weg",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/kann-ich-ein-dachgeschoss-ohne-statiker-ausbauen/",
       "destination": "/leistungen/dachstuhl/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/kann-ich-ein-dachgeschoss-ohne-statiker-ausbauen",
+      "destination": "/leistungen/dachstuhl/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-passiert-wenn-die-statik-meines-daches-nicht-ausreicht/",
       "destination": "/leistungen/dachstuhl/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-passiert-wenn-die-statik-meines-daches-nicht-ausreicht",
+      "destination": "/leistungen/dachstuhl/",
+      "statusCode": 301
     },
     {
       "source": "/news/statik-altbauten-hamburg-faq/",
       "destination": "/leistungen/dachstuhl/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/statik-altbauten-hamburg-faq",
+      "destination": "/leistungen/dachstuhl/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/sparrenverstaerkung/",
-      "destination": "/leistungen/dachstuhl/dachstuhlverstärkung/",
-      "permanent": true
+      "destination": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/sparrenverstaerkung",
+      "destination": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-ist-besser-aufsparren-oder-zwischensparrendmmung/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-ist-besser-aufsparren-oder-zwischensparrendmmung",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/welche-dmmung-ist-im-hamburger-dachgeschoss-pflicht/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/welche-dmmung-ist-im-hamburger-dachgeschoss-pflicht",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-wird-die-feuchtigkeit-im-dachgeschoss-vermieden/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-wird-die-feuchtigkeit-im-dachgeschoss-vermieden",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/dampfbremse/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/dampfbremse",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/geg/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/geg",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/u-wert/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/u-wert",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/aufsparrendaemmung/",
       "destination": "/leistungen/daemmung/aufsparrendaemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/aufsparrendaemmung",
+      "destination": "/leistungen/daemmung/aufsparrendaemmung/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/zwischensparrendaemmung/",
       "destination": "/leistungen/daemmung/zwischensparren/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/zwischensparrendaemmung",
+      "destination": "/leistungen/daemmung/zwischensparren/",
+      "statusCode": 301
     },
     {
       "source": "/faq/brauche-ich-eine-neue-heizung-fr-mein-dachgeschoss/",
       "destination": "/leistungen/innenausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/brauche-ich-eine-neue-heizung-fr-mein-dachgeschoss",
+      "destination": "/leistungen/innenausbau/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-kostet-eine-dachsanierung-in-hamburg/",
       "destination": "/leistungen/instandsetzung/dachsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-kostet-eine-dachsanierung-in-hamburg",
+      "destination": "/leistungen/instandsetzung/dachsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-lange-dauert-ein-dachgeschossausbau-in-hamburg/",
       "destination": "/prozess/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-lange-dauert-ein-dachgeschossausbau-in-hamburg",
+      "destination": "/prozess/",
+      "statusCode": 301
     },
     {
       "source": "/news/",
       "destination": "/ratgeber/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news",
+      "destination": "/ratgeber/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-passiert-wenn-mein-dachgeschoss-den-brandschutz-anforderungen-nicht-gengt/",
       "destination": "/ratgeber/brandschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-passiert-wenn-mein-dachgeschoss-den-brandschutz-anforderungen-nicht-gengt",
+      "destination": "/ratgeber/brandschutz/",
+      "statusCode": 301
     },
     {
       "source": "/faq/dachsanierung-oder-dachgeschossausbau-was-ist-besser/",
       "destination": "/ratgeber/dachsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/dachsanierung-oder-dachgeschossausbau-was-ist-besser",
+      "destination": "/ratgeber/dachsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wann-lohnt-sich-eine-dachsanierung-in-hamburg/",
       "destination": "/ratgeber/dachsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wann-lohnt-sich-eine-dachsanierung-in-hamburg",
+      "destination": "/ratgeber/dachsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/faq/gibt-es-in-hamburg-besondere-regelungen-fr-den-denkmalschutz/",
       "destination": "/ratgeber/denkmalschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/gibt-es-in-hamburg-besondere-regelungen-fr-den-denkmalschutz",
+      "destination": "/ratgeber/denkmalschutz/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/denkmalpflege/",
       "destination": "/ratgeber/denkmalschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/denkmalpflege",
+      "destination": "/ratgeber/denkmalschutz/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/denkmalschutz/",
       "destination": "/ratgeber/denkmalschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/denkmalschutz",
+      "destination": "/ratgeber/denkmalschutz/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/hdschg/",
       "destination": "/ratgeber/denkmalschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/hdschg",
+      "destination": "/ratgeber/denkmalschutz/",
+      "statusCode": 301
     },
     {
       "source": "/faq/kann-ich-frdermittel-und-steuerabzug-gleichzeitig-nutzen/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/kann-ich-frdermittel-und-steuerabzug-gleichzeitig-nutzen",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/faq/welche-frdermittel-gibt-es-fr-dachgeschossausbau-in-hamburg/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/welche-frdermittel-gibt-es-fr-dachgeschossausbau-in-hamburg",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/faq/welche-frdermittel-gibt-es-fr-dachsanierung-in-hamburg/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/welche-frdermittel-gibt-es-fr-dachsanierung-in-hamburg",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/bafa/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/bafa",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/estg-35c/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/estg-35c",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/isfp/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/isfp",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/kfw-261/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/kfw-261",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/wpb/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/wpb",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/news/bafa-einzelmassnahmen-zwischenstand-2026/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/bafa-einzelmassnahmen-zwischenstand-2026",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/news/kfw-261-foerderung-2026-aktuelle-zinsaetze/",
       "destination": "/ratgeber/foerdermittel/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/kfw-261-foerderung-2026-aktuelle-zinsaetze",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
     },
     {
       "source": "/faq/welche-gauben-eignen-sich-fr-hamburger-dcher/",
       "destination": "/ratgeber/gauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/welche-gauben-eignen-sich-fr-hamburger-dcher",
+      "destination": "/ratgeber/gauben/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/fledermausgaube/",
       "destination": "/ratgeber/gauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/fledermausgaube",
+      "destination": "/ratgeber/gauben/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/schleppgaube/",
       "destination": "/ratgeber/gauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/schleppgaube",
+      "destination": "/ratgeber/gauben/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/trapezgaube/",
       "destination": "/ratgeber/gauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/trapezgaube",
+      "destination": "/ratgeber/gauben/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-schtzt-eine-dg-dmmung-vor-sommerlicher-hitze/",
       "destination": "/ratgeber/hitzeschutz/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-schtzt-eine-dg-dmmung-vor-sommerlicher-hitze",
+      "destination": "/ratgeber/hitzeschutz/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-ist-ein-kniestock-und-spielt-er-beim-dg-ausbau-eine-rolle/",
       "destination": "/ratgeber/kniestock/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-ist-ein-kniestock-und-spielt-er-beim-dg-ausbau-eine-rolle",
+      "destination": "/ratgeber/kniestock/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-hoch-muss-die-raumhhe-im-dachgeschoss-sein/",
       "destination": "/ratgeber/kniestock/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-hoch-muss-die-raumhhe-im-dachgeschoss-sein",
+      "destination": "/ratgeber/kniestock/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/kniestock/",
       "destination": "/ratgeber/kniestock/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/kniestock",
+      "destination": "/ratgeber/kniestock/",
+      "statusCode": 301
     },
     {
       "source": "/glossar/lichte-raumhoehe/",
       "destination": "/ratgeber/kniestock/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/lichte-raumhoehe",
+      "destination": "/ratgeber/kniestock/",
+      "statusCode": 301
     },
     {
       "source": "/faq/darf-ich-als-mieter-ein-dachgeschoss-ausbauen-lassen/",
       "destination": "/ratgeber/vermieter/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/darf-ich-als-mieter-ein-dachgeschoss-ausbauen-lassen",
+      "destination": "/ratgeber/vermieter/",
+      "statusCode": 301
     },
     {
       "source": "/faq/kann-ich-mein-dachgeschoss-als-vermieter-ausbauen-und-die-miete-erhhen/",
       "destination": "/ratgeber/vermieter/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/kann-ich-mein-dachgeschoss-als-vermieter-ausbauen-und-die-miete-erhhen",
+      "destination": "/ratgeber/vermieter/",
+      "statusCode": 301
     },
     {
       "source": "/news/hamburg-mietenspiegel-2026-erschienen/",
       "destination": "/ratgeber/vermieter/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/news/hamburg-mietenspiegel-2026-erschienen",
+      "destination": "/ratgeber/vermieter/",
+      "statusCode": 301
     },
     {
       "source": "/faq/warum-ist-hamburg-besonders-geeignet-fr-dg-ausbau/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/warum-ist-hamburg-besonders-geeignet-fr-dg-ausbau",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/faq/welche-hamburger-stadtteile-sind-besonders-beliebt-fr-dg-ausbau/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/welche-hamburger-stadtteile-sind-besonders-beliebt-fr-dg-ausbau",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/faq/was-ist-der-vorteil-eines-generalunternehmers-beim-dg-ausbau/",
       "destination": "/ueber-uns/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/was-ist-der-vorteil-eines-generalunternehmers-beim-dg-ausbau",
+      "destination": "/ueber-uns/",
+      "statusCode": 301
     },
     {
       "source": "/faq/wie-finde-ich-einen-guten-dachgeschoss-ausbauer-in-hamburg/",
       "destination": "/ueber-uns/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-finde-ich-einen-guten-dachgeschoss-ausbauer-in-hamburg",
+      "destination": "/ueber-uns/",
+      "statusCode": 301
     },
     {
       "source": "/studie/",
       "destination": "/kosten/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/studie",
+      "destination": "/kosten/",
+      "statusCode": 301
     },
     {
       "source": "/vergleich/",
       "destination": "/leistungen/dachaufstockung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/vergleich",
+      "destination": "/leistungen/dachaufstockung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/dachausbau/gaubenbau/",
       "destination": "/leistungen/dachgauben/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/gaubenbau",
+      "destination": "/leistungen/dachgauben/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/dachausbau/",
       "destination": "/leistungen/dachgeschossausbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/dachstuhl/dachstuhlreparatur/",
       "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/dachstuhlreparatur",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/dachstuhl/pfetten-erneuern/",
       "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/pfetten-erneuern",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/dachstuhl/sparren-austauschen/",
       "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/sparren-austauschen",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/daemmung/dachdaemmung/",
       "destination": "/leistungen/daemmung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung/dachdaemmung",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/fassade/holzschäden/",
       "destination": "/leistungen/fassade/holzfassadensanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/holzsch%C3%A4den/",
+      "destination": "/leistungen/fassade/holzfassadensanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/holzschäden",
+      "destination": "/leistungen/fassade/holzfassadensanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/holzsch%C3%A4den",
+      "destination": "/leistungen/fassade/holzfassadensanierung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/holzbau/wohnraumerweiterung/",
       "destination": "/leistungen/holzbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/wohnraumerweiterung",
+      "destination": "/leistungen/holzbau/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/instandsetzung/dachkonstruktionen-anbauten/",
       "destination": "/leistungen/holzbau/anbau-holzbauweise/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung/dachkonstruktionen-anbauten",
+      "destination": "/leistungen/holzbau/anbau-holzbauweise/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/holzbau/holzstaenderbau/",
       "destination": "/leistungen/holzbau/holzrahmenbau/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/holzstaenderbau",
+      "destination": "/leistungen/holzbau/holzrahmenbau/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/daemmung/energetische-sanierung/",
       "destination": "/leistungen/instandsetzung/dachsanierung/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung/energetische-sanierung",
+      "destination": "/leistungen/instandsetzung/dachsanierung/",
+      "statusCode": 301
     },
     {
       "source": "/leistungen/instandsetzung/holzbalkendecke-verstaerken/",
       "destination": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung/holzbalkendecke-verstaerken",
+      "destination": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
+      "statusCode": 301
     },
     {
       "source": "/ebook/",
       "destination": "/materialien/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/ebook",
+      "destination": "/materialien/",
+      "statusCode": 301
     },
     {
       "source": "/ratgeber/prozess/",
       "destination": "/materialien/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/prozess",
+      "destination": "/materialien/",
+      "statusCode": 301
     },
     {
       "source": "/referenzen/",
       "destination": "/projekte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/referenzen",
+      "destination": "/projekte/",
+      "statusCode": 301
     },
     {
       "source": "/partner/",
       "destination": "/prozess/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/partner",
+      "destination": "/prozess/",
+      "statusCode": 301
     },
     {
       "source": "/mietatlas/",
       "destination": "/ratgeber/vermieter/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/mietatlas",
+      "destination": "/ratgeber/vermieter/",
+      "statusCode": 301
     },
     {
       "source": "/atlas/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/atlas",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/altona/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/altona",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/bergedorf/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/bergedorf",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/eimsbuettel/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/eimsbuettel",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/hamburg-mitte/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/hamburg-mitte",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/hamburg-nord/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/hamburg-nord",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/harburg/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/harburg",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/bezirke/wandsbek/",
       "destination": "/bezirke/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/bezirke/wandsbek",
+      "destination": "/bezirke/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/altona/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/altona",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/bergedorf/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/bergedorf",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/eimsbuettel/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/eimsbuettel",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/eppendorf/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/eppendorf",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/harburg/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/harburg",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/vergleich/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/vergleich",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/standorte/winterhude/",
       "destination": "/standorte/",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/winterhude",
+      "destination": "/standorte/",
+      "statusCode": 301
     },
     {
       "source": "/sitemap-presse.xml",
       "destination": "/sitemap-index.xml",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/datenschutz",
+      "destination": "/datenschutz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq/",
+      "statusCode": 301
+    },
+    {
+      "source": "/genehmigung",
+      "destination": "/genehmigung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/kontakt",
+      "destination": "/kontakt/",
+      "statusCode": 301
+    },
+    {
+      "source": "/kosten",
+      "destination": "/kosten/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen",
+      "destination": "/leistungen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachaufstockung",
+      "destination": "/leistungen/dachaufstockung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachgauben",
+      "destination": "/leistungen/dachgauben/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachgeschossausbau",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung",
+      "destination": "/leistungen/daemmung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/innenausbau",
+      "destination": "/leistungen/innenausbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/prozess",
+      "destination": "/prozess/",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/kosten/",
+      "destination": "/rechner/#kosten",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/kosten",
+      "destination": "/rechner/#kosten",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/kniestock/",
+      "destination": "/rechner/#kniestock",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/kniestock",
+      "destination": "/rechner/#kniestock",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/miete/",
+      "destination": "/rechner/#miete",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/miete",
+      "destination": "/rechner/#miete",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/rendite/",
+      "destination": "/rechner/#rendite",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/rendite",
+      "destination": "/rechner/#rendite",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/u-wert/",
+      "destination": "/rechner/#u-wert",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner/u-wert",
+      "destination": "/rechner/#u-wert",
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/wandsbek/",
+      "destination": "/bezirke/#thema-9",
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/wandsbek",
+      "destination": "/bezirke/#thema-9",
+      "statusCode": 301
     }
   ]
 }
