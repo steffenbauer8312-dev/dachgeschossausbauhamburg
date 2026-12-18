@@ -1,4 +1,5 @@
 ---
+import { titelbilder, bildPfad } from '@/data/bilder';
 interface Props {
   title: string;
   description: string;
@@ -9,7 +10,8 @@ interface Props {
 const { title, description, ogImage, canonical, noindex = false } = Astro.props;
 const siteUrl = 'https://www.dachgeschossausbauhamburg.de';
 const canonicalUrl = new URL(canonical || Astro.url.pathname, siteUrl).href;
-const defaultOgImage = `${siteUrl}/logo.png`;
+const motiv = !ogImage && titelbilder[decodeURI(Astro.url.pathname).replace(/\/?$/, '/')];
+const preview = ogImage || (motiv ? siteUrl + bildPfad(motiv, 1600) : siteUrl + '/logo.png');
 ---
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -30,7 +32,14 @@ const defaultOgImage = `${siteUrl}/logo.png`;
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={ogImage || defaultOgImage} />
+<meta property="og:image" content={preview} />
+{motiv && <>
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="1200" />
+  <meta property="og:image:alt" content={motiv.alt} />
+  <meta name="twitter:image:alt" content={motiv.alt} />
+</>}
 <meta property="og:site_name" content="Dachgeschossausbau Hamburg" />
 <meta property="og:locale" content="de_DE" />
 
@@ -38,7 +47,7 @@ const defaultOgImage = `${siteUrl}/logo.png`;
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-<meta name="twitter:image" content={ogImage || defaultOgImage} />
+<meta name="twitter:image" content={preview} />
 
 <!-- Schema.org JSON-LD (wird pro Seite eingefügt) -->
 <slot name="schema" />
