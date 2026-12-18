@@ -2,10 +2,11 @@
 import BaseHead from '@/components/layout/BaseHead.astro';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
-import StickyCtaBar from '@/components/layout/StickyCtaBar.astro';
-import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
-import { generatePublisherSchema } from '@/lib/schema';
 import '../styles/global.css';
+import '../styles/architektur.css';
+import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
+
+
 
 interface Props {
   title: string;
@@ -16,7 +17,7 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, ogImage, canonical, currentPath = '/', noindex = false } = Astro.props;
-const publisherSchema = JSON.stringify(generatePublisherSchema());
+const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':'https://www.dachgeschossausbauhamburg.de/#betrieb',name:'Steffen Bauer Baukoordination',url:'https://www.dachgeschossausbauhamburg.de/',areaServed:'Hamburg',telephone:'+4915216117439',email:'info@dachgeschossausbauhamburg.de'});
 ---
 <!DOCTYPE html>
 <html lang="de">
@@ -40,6 +41,6 @@ const publisherSchema = JSON.stringify(generatePublisherSchema());
     <slot />
   </main>
   <Footer />
-  <StickyCtaBar />
+
 </body>
 </html>

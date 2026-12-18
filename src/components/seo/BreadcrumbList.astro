@@ -1,6 +1,6 @@
 ---
 import JsonLdSchema from './JsonLdSchema.astro';
-import type { BreadcrumbItem } from '@/lib/schema';
+type BreadcrumbItem = {label:string;href:string};
 import { generateBreadcrumbSchema } from '@/lib/schema';
 
 interface Props {
@@ -15,10 +15,10 @@ const schemaStr = JSON.stringify(generateBreadcrumbSchema(schemaItems));
     <li>
       <a href="/" class="hover:text-primary transition-colors">Startseite</a>
     </li>
-    {items.map((item, index) => (
+    {items.slice(1).map((item, index) => (
       <li class="flex items-center gap-2">
         <span class="text-border">/</span>
-        {index === items.length - 1 ? (
+        {index === items.length - 2 ? (
           <span class="text-text-primary font-medium">{item.label}</span>
         ) : (
           <a href={item.href} class="hover:text-primary transition-colors">{item.label}</a>

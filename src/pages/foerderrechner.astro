@@ -2,8 +2,6 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import BreadcrumbList from '@/components/seo/BreadcrumbList.astro';
-import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
-import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '@/lib/schema';
 import '@/styles/foerderrechner.css';
 
 const currentPath = '/foerderrechner/';
@@ -16,15 +14,11 @@ const breadcrumbItems = [
 
 <BaseLayout
   title="Förderrechner Dachgeschossausbau Hamburg – BAFA, KfW & IFB 2026"
-  description="Interaktiver Förderrechner für Dachgeschossausbau in Hamburg: BAFA BEG EM, KfW 261, IFB WSG mit Hamburg-Hebel-Strategie. Jetzt Förderung berechnen."
+  description="Interaktiver Förderrechner für Dachgeschossausbau in Hamburg: BAFA BEG EM, KfW 261, IFB WSG im Modellvergleich. Eigene Annahmen einsetzen."
   canonical="/foerderrechner/"
   currentPath={currentPath}
 >
-  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
-  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
-    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
-    { name: 'Förderrechner', url: 'https://dachgeschossausbauhamburg.de/foerderrechner/' },
-  ]))} />
+
 
   <BreadcrumbList items={breadcrumbItems} />
 
@@ -37,7 +31,7 @@ const breadcrumbItems = [
         </h1>
         <div class="space-y-6 text-text-secondary">
           <p class="text-lg leading-relaxed font-medium text-text-primary">
-            Wer in Hamburg sein Dachgeschoss ausbauen möchte, kann von einer einzigartigen Kombination aus Bundesförderung und dem hamburgischen IFB-Programm profitieren. Unser kostenloser Förderrechner zeigt Ihnen, welche Programme für Ihr Vorhaben greifen – und wie Sie mit dem sogenannten <strong>Hamburg-Hebel</strong> Ihre Gesamtförderung maximieren.
+            Dieser Rechner verwendet Modellannahmen vom Mai 2026. Er vergleicht mögliche Zuschüsse und Darlehen. Lassen Sie vor der Beauftragung die aktuellen Bedingungen, die Kombination der Programme und die Förderfähigkeit Ihres Vorhabens prüfen.
           </p>
         </div>
       </div>
@@ -48,9 +42,6 @@ const breadcrumbItems = [
   <section class="pb-20">
     <Container>
 
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
       <div class="max-w-3xl mx-auto">
         <div class="fr-wrap">
 
@@ -64,7 +55,7 @@ const breadcrumbItems = [
 
           <div class="fr-info-banner">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            <span>Hamburg bietet mit dem <strong>IFB-Programm Wärmeschutz im Gebäudebestand (WSG)</strong> einen flächenbasierten Zuschuss für Steildachdämmung (43,50 €/m²). Wichtig: <strong>BAFA und IFB WSG dürfen nicht für dasselbe Bauteil kombiniert werden</strong> – eine strategische Aufteilung (der sog. „Hamburg-Hebel") maximiert Ihre Gesamtförderung.</span>
+            <span>Modellrechnung mit Stand Mai 2026. Die angezeigten Werte sind keine Förderzusage.</span>
           </div>
 
           <div class="fr-card">
@@ -121,55 +112,10 @@ const breadcrumbItems = [
     </Container>
   </section>
 
-  <!-- SEO Content -->
-  <section class="py-20 bg-bg">
-    <Container>
-      <div class="max-w-3xl mx-auto content-area">
-        <h2 class="text-2xl font-bold text-text-primary mt-12 mb-6">Welche Förderungen gibt es für den Dachgeschossausbau in Hamburg?</h2>
-        <div class="space-y-6 text-text-secondary leading-relaxed">
-          <p>
-            Die erste Säule ist die <strong>BAFA-Förderung im Rahmen der Bundesförderung für effiziente Gebäude (BEG)</strong>. Eigentümer erhalten für energetische Maßnahmen an der Gebäudehülle 15 Prozent der förderfähigen Kosten als nicht rückzahlbaren Zuschuss – mit einem individuellen Sanierungsfahrplan (iSFP) steigt der Satz auf 20 Prozent und die förderfähige Kostenpauschale auf bis zu 60.000 Euro pro Wohneinheit.
-          </p>
-          <p>
-            Die zweite und Hamburg-spezifische Säule ist das <strong>IFB-Programm Wärmeschutz im Gebäudebestand (WSG)</strong> der Hamburgischen Investitions- und Förderbank. Es fördert die Dämmung von Steildächern und Gaubenwangen mit einem Festbetrag von <strong>43,50 Euro pro Quadratmeter</strong> – bei Einsatz nachhaltiger, nicht mineralölbasierter Dämmstoffe erhöht sich der Satz um weitere 10 Euro auf 53,50 Euro pro Quadratmeter. Die maximale Fördersumme beträgt 50.000 Euro pro Wohneinheit. Voraussetzung ist, dass die Baugenehmigung des Gebäudes mindestens 20 Jahre zurückliegt.
-          </p>
-        </div>
+  <section class="frame blockspace"><h2 class="text-4xl mb-5">Wie belastbar ist das Ergebnis?</h2>
+  <p class="max-w-3xl mb-6">Das Modell rechnet mit festen Annahmen für einzelne Bauteile. Die anrechenbare Fläche kann von der Wohnfläche abweichen. Vergleichen Sie die Angaben mit Ihrem Angebot und klären Sie die aktuellen Förderbedingungen vor Vertragsschluss.</p>
+  <a class="line" href="/ratgeber/foerdermittel/">Förderung vorbereiten →</a></section>
 
-        <h2 class="text-2xl font-bold text-text-primary mt-12 mb-6">Der Hamburg-Hebel: Mehr Förderung durch strategische Aufteilung</h2>
-        <div class="space-y-6 text-text-secondary leading-relaxed">
-          <p>
-            Hamburg hat eine Besonderheit, die viele Eigentümer nicht kennen: BAFA und IFB WSG dürfen nicht für dasselbe Bauteil kombiniert werden. Das klingt zunächst einschränkend – eröffnet aber eine clevere Strategie. Wer die Maßnahmen bewusst aufteilt, holt mehr heraus: Bauteile mit hohem Einzelwert (zum Beispiel neue Fenster mit iSFP-Bonus) werden über die BAFA abgerechnet, flächenintensive Dämmmaßnahmen wie Dach und Fassade über das WSG-Programm mit Modernisierungsbonus.
-          </p>
-          <p>
-            Wer drei oder mehr Bauteilgruppen gleichzeitig über das WSG-Programm saniert, erhält einen <strong>Modernisierungsbonus von 20 Prozent</strong> auf alle Einzelzuschüsse. Bei vier oder mehr Maßnahmen steigt dieser Bonus auf 30 Prozent.
-          </p>
-        </div>
-
-        <h2 class="text-2xl font-bold text-text-primary mt-12 mb-6">Weitere Hamburg-spezifische Fördermöglichkeiten</h2>
-        <div class="space-y-6 text-text-secondary leading-relaxed">
-          <p>
-            Vermieter können für Dachgeschossausbauten in Mietwohngebäuden zusätzlich das <strong>IFB-Programm Modernisierung Mietwohnungen (B/C)</strong> nutzen, das zinsvergünstigte Darlehen und Zuschüsse für Dachgeschossausbau und Aufstockung bereitstellt. Für Dächer mit begrünten Flachdachanteilen gibt es seit 2026 die neue <strong>Hamburger Gründachförderung</strong> der IFB.
-          </p>
-        </div>
-      </div>
-    </Container>
-  </section>
-
-  <!-- CTA -->
-  <section class="py-20 bg-primary text-white">
-    <Container>
-      <div class="max-w-3xl mx-auto text-center content-area">
-        <h2 class="text-3xl lg:text-4xl font-bold mb-4">Jetzt Förderung berechnen – Beratung anfragen</h2>
-        <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">
-          Nutzen Sie unseren interaktiven Förderrechner oben. Für eine persönliche Förderstrategie sprechen Sie uns an – wir begleiten Sie vom Antrag bis zur schlüsselfertigen Übergabe.
-        </p>
-        <a href="/kontakt" class="inline-flex items-center justify-center gap-2 bg-secondary text-primary font-semibold px-8 py-4 rounded-lg hover:bg-secondary/90 transition-colors">
-          Beratung anfragen
-        </a>
-      </div>
-    </Container>
-  </section>
-</BaseLayout>
 
 <script>
 (function() {
@@ -273,7 +219,7 @@ const breadcrumbItems = [
     if (!S.gebaeude5j)    warns.push('BAFA & KfW: Gebäude muss mind. 5 Jahre alt sein.');
     if (!S.gebaeude20j)   warns.push('IFB WSG: Baugenehmigung muss mind. 20 Jahre alt sein – Hamburg-spezifische Pflichtvoraussetzung.');
     if (!S.energieberater) warns.push('Ohne eingebundenen Energieeffizienz-Experten entfällt die BAFA-Förderung. Für IFB WSG: ab 5.000 € Förderung ist ein IFB-registrierter Energieberater Pflicht.');
-    warns.push('Hamburg-Hebel: BAFA und IFB WSG dürfen NICHT für dasselbe Bauteil kombiniert werden. Empfehlung: Dachdämmung über IFB WSG, andere teure Bauteile über BAFA mit iSFP-Bonus abrechnen.');
+    warns.push('Lassen Sie prüfen, welche Programme Sie für unterschiedliche Bauteile kombinieren können.');
     if (!S.modBonus3 && !S.modBonus4) warns.push('Tipp: Kombinieren Sie Dach, Fassade und Fenster in einem Antrag – ab 3 Maßnahmen steigen alle IFB-Zuschüsse um 20 %.');
 
     document.getElementById('warnBox').innerHTML =
@@ -288,7 +234,7 @@ const breadcrumbItems = [
         type: 'Zuschuss – nicht rückzahlbar',
         betrag: bafaBetrag,
         kombiIcon: 'warn',
-        kombiText: 'In Hamburg: NICHT für dasselbe Bauteil wie IFB WSG kombinierbar. Strategische Aufteilung empfohlen (Hamburg-Hebel).',
+        kombiText: 'In Hamburg: NICHT für dasselbe Bauteil wie IFB WSG kombinierbar. Kombination vorab prüfen lassen.',
         bedingungen: [
           'Gebäude mind. 5 Jahre alt',
           'Antrag zwingend vor Auftragsvergabe beim BAFA stellen',
@@ -296,7 +242,7 @@ const breadcrumbItems = [
           `Fördersatz: ${bafaRate * 100}\u00a0% ${S.isfp ? '(inkl. +5\u00a0% iSFP-Bonus)' : '– mit iSFP auf 20\u00a0% erhöhbar'}`,
           `Förderfähige Kosten: ${S.isfp ? '60.000' : '30.000'}\u00a0€ / WE / Jahr`,
           'U-Wert Dach: ≤ 0,14 W/(m²K)',
-          'Hamburg-Hebel: teure Bauteile über BAFA, flächenintensive Dämmung über IFB WSG',
+          'Lassen Sie prüfen, welche Programme Sie für unterschiedliche Bauteile kombinieren können.',
         ],
         links: [
           { label: 'BAFA – Gebäudehülle (offiziell)', url: 'https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Sanierung_Wohngebaeude/Gebaeudehuelle/gebaeudehuelle_node.html' },

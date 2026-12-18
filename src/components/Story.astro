@@ -1,0 +1,36 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import pages from '@/data/pages.json';
+const path=decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
+const page=pages[path];
+const {title,description,h1,intro,sections,faq=[],links=[],forms=[]}=page;
+const service=path.startsWith('/leistungen/');
+const parent=path.split('/').slice(0,-2).join('/')+'/';
+const children=Object.entries(pages).filter(([url])=>url!==path && url.startsWith(path) && url.split('/').length===path.split('/').length+1);
+const related=Array.from(new Map([...links,...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
+const parentLabel=pages[parent]?.h1 || 'Startseite';
+const base='https://www.dachgeschossausbauhamburg.de';
+const schema=[
+{'@type':'BreadcrumbList',itemListElement:[{name:'Startseite',url:'/'},...(parent==='/'?[]:[{name:parentLabel,url:parent}]),{name:h1,url:path}].map(({name,url},i)=>({'@type':'ListItem',position:i+1,name,item:base+url}))},
+...(service?[{'@type':'Service',name:h1,description,url:base+path,provider:{'@id':base+'/#betrieb'},areaServed:'Hamburg'}]:[])
+];
+---
+<BaseLayout {title} {description} currentPath={path}>
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':schema})}/>
+<article class="story">
+<header class="paper"><div class="frame"><a class="kicker" href={parent}>← {parentLabel}</a>
+<h1>{h1}</h1><p class="standfirst">{intro}</p>
+{service&&<p class="mt-4">Für die vereinbarten Arbeiten schließen Sie den Vertrag direkt mit uns als Generalunternehmer.</p>}
+</div></header>
+<div class="frame storygrid blockspace"><div class="prosepart">
+{children.length>0&&<section><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{p.h1}<span>↗</span></a>)}</div></section>}
+{sections.map(({heading,paragraphs})=><section><h2>{heading}</h2>{paragraphs.map(p=><p>{p}</p>)}</section>)}
+{faq.length>0&&<section><h2>Häufige Fragen</h2>{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
+{related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
+</div>
+<aside>{forms.length?<LeadGenForm {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
+<div class="linklist"><a href="tel:+4915216117439">0152 161 174 39<span>↗</span></a>{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}</div></aside>
+</div>
+
+</article></BaseLayout>

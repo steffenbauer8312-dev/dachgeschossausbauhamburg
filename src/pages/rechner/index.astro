@@ -1,219 +1,81 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import Container from '@/components/ui/Container.astro';
-import SectionHeader from '@/components/ui/SectionHeader.astro';
 import LeadGenForm from '@/components/forms/LeadGenForm.astro';
-import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
-import BreadcrumbList from '@/components/seo/BreadcrumbList.astro';
-import {
-  generateLocalBusinessSchema,
-  generateBreadcrumbSchema,
-  AUTHOR_PRIMARY,
-  AUTHOR_ARCHITEKT,
-  generateArticleSchema,
-} from '@/lib/schema';
 
-const currentPath = '/rechner/';
-
-const breadcrumbItems = [
-  { label: 'Startseite', href: '/' },
-  { label: 'Rechner', href: '/rechner/' },
+const tools = [
+  {id:'kosten', name:'Ausbaukosten', title:'Wie groß ist das Gesamtbudget?', fields:['Ausbaufläche (m²)','Kosten je m² (€)','Zusatzkosten (€)'], result:'Gesamtbetrag', unit:'€', note:'Fläche × Preis je Quadratmeter plus Zusatzkosten. Verwenden Sie die Flächendefinition und den Steuerstand Ihres Angebots. Tragen Sie für bereits enthaltene Extras 0 ein.', href:'/kosten/', more:'Angebote vergleichen'},
+  {id:'rendite', name:'Rendite', title:'Was bringt der Ausbau vor laufenden Kosten?',fields:['Gesamte Investition (€)','Zusätzliche Nettokaltmiete pro Monat (€)'], result:'Bruttorendite pro Jahr',unit:'%',note:'Monatlicher Mietzuwachs × 12 geteilt durch die Investition × 100. Gerechnet wird mit durchgehender Vermietung, ohne Finanzierung, Steuern, Instandhaltung oder Leerstand.',href:'/fuer-investoren/',more:'Ausbau zur Vermietung'},
+  {id:'miete', name:'Miete', title:'Welche Monatsmiete ergibt Ihr Ansatz?',fields:['Wohnfläche (m²)','Nettokaltmiete je m² und Monat (€)'], result:'Nettokaltmiete pro Monat', unit:'€',note:'Wohnfläche × Quadratmetermiete. Verwenden Sie die Wohnfläche unter Berücksichtigung der Schrägen. Die Rechnung prüft weder die ortsübliche noch die zulässige Miethöhe.',href:'/ratgeber/vermieter/',more:'Hinweise zur Vermietung'},
+  {id:'kniestock', name:'Kniestock', title:'Wie weit muss der Schrank von der Wand abrücken?',fields:['Höhe der fertigen Innenwand am Dachansatz (cm)','Dachneigung zur Waagerechten (°)','Benötigte Höhe inklusive Spielraum (cm)'],result:'Mindestabstand zur Wand',unit:'cm',note:'Höhendifferenz geteilt durch den Tangens der Dachneigung. Gerechnet wird bis zur Schrankrückseite bei gerader Schräge und ebenem Boden. Reicht die Höhe an der Wand, beträgt der Abstand null. Balken und Sockelleisten bitte vor Ort prüfen.',href:'/ratgeber/kniestock/',more:'Kniestock und Möblierung'},
+  {id:'u-wert', name:'U-Wert', title:'Wie verändert eine zweite Schicht den Wärmedurchgang?',fields:['Dicke der ersten Schicht (cm)','Wärmeleitfähigkeit der ersten Schicht (W/(m·K))','Dicke der zweiten Schicht (cm)','Wärmeleitfähigkeit der zweiten Schicht (W/(m·K))'],result:'Rechenwert beider Schichten',unit:'W/(m²·K)',note:'Je Schicht gilt R = Dicke in Metern geteilt durch Wärmeleitfähigkeit. Verglichen werden 1/R₁ und 1/(R₁ + R₂). Das Modell lässt Oberflächenwiderstände, Sparren und Wärmebrücken aus. Es liefert keinen vollständigen U-Wert des Dachs und keinen energetischen Nachweis.',href:'/leistungen/daemmung/',more:'Dämmverfahren vergleichen'}
 ];
-
-interface Calculator {
-  slug: string;
-  title: string;
-  description: string;
-  href: string;
-  status: 'live' | 'in-vorbereitung';
-  badge: string;
-  icon: 'geld' | 'miet' | 'rendite' | 'energie';
-}
-
-const CALCULATORS: Calculator[] = [
-  {
-    slug: 'foerderrechner',
-    title: 'Förderrechner – KfW & BAFA kombiniert',
-    description: 'Welche Förderung steht mir zu? Kombinieren Sie KfW 261, BAFA, iSFP-Bonus, WPB-Bonus und §35c EStG.',
-    href: '/foerderrechner/',
-    status: 'live',
-    badge: 'Bereit',
-    icon: 'geld',
-  },
-  {
-    slug: 'kostenrechner',
-    title: 'Kostenrechner – DG-Ausbau pro m²',
-    description: 'Ausbaufläche, Gauben, Dämmung, Bad: Berechnen Sie die voraussichtlichen Gesamtkosten für Ihren Hamburger DG-Ausbau.',
-    href: '/rechner/kosten/',
-    status: 'in-vorbereitung',
-    badge: 'Q4/2026',
-    icon: 'geld',
-  },
-  {
-    slug: 'mietrechner',
-    title: 'Mietrechner – Was können Sie verlangen?',
-    description: 'Welche Miete ist nach Hamburger Mietenspiegel 2026 für Ihre DG-Wohnung realistisch? Stadtteil-genau.',
-    href: '/rechner/miete/',
-    status: 'in-vorbereitung',
-    badge: 'Q4/2026',
-    icon: 'miet',
-  },
-  {
-    slug: 'renditerechner',
-    title: 'Renditerechner – Lohnt sich der DG-Ausbau?',
-    description: 'Cashflow, Brutto-Rendite, Steuer-Effekt: Wann refinanziert sich der DG-Ausbau bei Ihnen?',
-    href: '/rechner/rendite/',
-    status: 'in-vorbereitung',
-    badge: 'Q4/2026',
-    icon: 'rendite',
-  },
-  {
-    slug: 'u-wert-rechner',
-    title: 'U-Wert-Rechner – Dämmleistung prüfen',
-    description: 'Welchen U-Wert erreichen Sie mit welcher Dämmart? Aufsparren, Zwischensparren, Kombination.',
-    href: '/rechner/u-wert/',
-    status: 'in-vorbereitung',
-    badge: 'Q1/2027',
-    icon: 'energie',
-  },
-  {
-    slug: 'kniestock-rechner',
-    title: 'Kniestock-Rechner – Genug Stehhöhe?',
-    description: 'Berechnen Sie die nutzbare Wohnfläche nach Dachneigung und Kniestockhöhe – mit Empfehlung zur Gaube.',
-    href: '/rechner/kniestock/',
-    status: 'in-vorbereitung',
-    badge: 'Q1/2027',
-    icon: 'energie',
-  },
-];
-
-const articleSchema = JSON.stringify(generateArticleSchema({
-  headline: 'Rechner für Dachgeschossausbau Hamburg – Förderung, Kosten, Rendite',
-  description: 'Sechs interaktive Rechner für Ihren Hamburger DG-Ausbau: Förderrechner (live), Kosten, Miete, Rendite, U-Wert, Kniestock.',
-  author: AUTHOR_PRIMARY,
-  reviewer: AUTHOR_ARCHITEKT,
-  datePublished: '2026-08-01',
-  dateModified: '2026-09-16',
-  lastReviewed: '2026-09-16',
-  keywords: ['Förderrechner Hamburg', 'DG-Ausbau Rechner', 'Kostenrechner Dachgeschoss'],
-  url: 'https://dachgeschossausbauhamburg.de/rechner/',
-}));
 ---
-
-<BaseLayout
-  title="Rechner Dachgeschossausbau Hamburg – Förderung, Kosten, Rendite"
-  description="Interaktive Rechner für Ihren DG-Ausbau: Förderrechner (live), Kosten, Mietrechner, Rendite, U-Wert, Kniestock – alle Hamburg-spezifisch."
-  canonical="/rechner/"
-  currentPath={currentPath}
->
-  <JsonLdSchema schema={JSON.stringify(generateLocalBusinessSchema())} />
-  <JsonLdSchema schema={articleSchema} />
-  <JsonLdSchema schema={JSON.stringify(generateBreadcrumbSchema([
-    { name: 'Home', url: 'https://dachgeschossausbauhamburg.de/' },
-    { name: 'Rechner', url: 'https://dachgeschossausbauhamburg.de/rechner/' },
-  ]))} />
-
-  <BreadcrumbList items={breadcrumbItems} />
-
-  <!-- Hero -->
-  <section class="bg-primary text-white">
-    <Container>
-      <div class="py-20 lg:py-24 text-center max-w-3xl mx-auto">
-        <span class="inline-block text-sm font-semibold text-secondary mb-6 uppercase tracking-wider">
-          Interaktive Tools
-        </span>
-        <h1 class="text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6">
-          Rechner für Ihren DG-Ausbau
-        </h1>
-        <p class="text-lg lg:text-xl text-white/80 leading-relaxed max-w-2xl mx-auto">
-          Sechs Hamburg-spezifische Rechner – von der Förderung bis zur Wirtschaftlichkeit.
-          Einer ist live, fünf folgen in den nächsten Wochen.
-        </p>
-      </div>
-    </Container>
-  </section>
-
-  <!-- Rechner-Grid -->
-  <section class="py-20 bg-bg">
-    <Container>
-      <SectionHeader
-        badge="Tools"
-        heading="Welcher Rechner passt zu Ihrer Frage?"
-        subheading="Alle Rechner sind Hamburg-spezifisch kalibriert und kostenlos nutzbar."
-      />
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-        {CALCULATORS.map((calc) => (
-          <a
-            href={calc.href}
-            class={`group relative bg-surface rounded-2xl p-6 border transition-all ${
-              calc.status === 'live'
-                ? 'border-secondary hover:border-primary'
-                : 'border-border hover:border-primary/50'
-            }`}
-          >
-            <div class="flex items-start justify-between mb-4">
-              <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
-                {calc.icon === 'geld' && (
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                )}
-                {calc.icon === 'miet' && (
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-                  </svg>
-                )}
-                {calc.icon === 'rendite' && (
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-                  </svg>
-                )}
-                {calc.icon === 'energie' && (
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                  </svg>
-                )}
-              </div>
-              <span class={`text-xs font-semibold px-3 py-1 rounded-full ${
-                calc.status === 'live'
-                  ? 'bg-secondary text-primary'
-                  : 'bg-bg text-text-secondary border border-border'
-              }`}>
-                {calc.badge}
-              </span>
-            </div>
-            <h3 class="text-lg font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">
-              {calc.title}
-            </h3>
-            <p class="text-sm text-text-secondary leading-relaxed mb-4">
-              {calc.description}
-            </p>
-            <span class="inline-flex items-center gap-1 text-sm font-semibold text-primary group-hover:underline">
-              {calc.status === 'live' ? 'Rechner öffnen' : 'Mehr erfahren'}
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </span>
-          </a>
-        ))}
-      </div>
-    </Container>
-  </section>
-
-  <!-- CTA -->
-  <section class="py-20">
-    <Container>
-      <div class="max-w-3xl mx-auto">
-        <div class="bg-primary rounded-2xl p-10 lg:p-14 text-white text-center">
-          <h2 class="text-3xl lg:text-4xl font-bold mb-4">
-            Persönliche Beratung statt Rechner?
-          </h2>
-          <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">
-            Unsere Experten rechnen Ihr Projekt kostenlos und unverbindlich durch – mit allen Hamburg-Spezifika.
-          </p>
-          <LeadGenForm />
+<BaseLayout currentPath="/rechner/" canonical="/rechner/" title="Dachausbau berechnen – Kosten, Miete, Rendite und Dachschrägen" description="Berechnen Sie mit eigenen Werten das Ausbaubudget, die Monatsmiete, die Bruttorendite und den Platz unter der Schräge. Vergleichen Sie zwei Dämmschichten.">
+  <section class="frame blockspace calc">
+    <h1>Rechner für den Dachausbau</h1>
+    <p>Wählen Sie eine Rechnung und tragen Sie Ihre Werte ein. Das Ergebnis aktualisiert sich bei jeder Eingabe.</p>
+    <nav aria-label="Rechnung wählen">
+      {tools.map(t=><a href={'#'+t.id}>{t.name}</a>)}
+    </nav>
+    {tools.map(t=>
+      <article id={t.id} data-rechnung>
+        <h2>{t.title}</h2>
+        <div class="calcgrid">
+          <div class="entries">
+            {t.fields.map((field,i)=><label>{field}<input type="text" inputmode="decimal" autocomplete="off" maxlength="15" aria-describedby={t.id+'-help'} data-zero={(t.id==='kosten'&&i===2)||(t.id==='kniestock'&&i===0)||(t.id==='rendite'&&i===1)?'yes':'no'}/></label>)}
+            <small id={t.id+'-help'}>Dezimalkomma oder Punkt, ohne Tausendertrennzeichen.</small>
+            <button type="button">Werte löschen</button>
+          </div>
+          <div class="estimate">
+            <strong>{t.result}</strong>
+            <output data-unit={t.unit} aria-live="polite">Bitte alle Werte eintragen.</output>
+            <p>{t.note}</p>
+            <a href={t.href}>{t.more} →</a>
+          </div>
         </div>
+      </article>
+    )}
+    <a class="fund" href="/foerderrechner/">Zum Förderrechner →</a>
+  </section>
+  <section class="py-20">
+    <div class="frame"><div class="max-w-3xl mx-auto">
+      <div class="bg-primary rounded-2xl p-10 lg:p-14 text-white text-center">
+        <h2 class="text-3xl lg:text-4xl font-bold mb-4">Ihr Ausbau in Hamburg</h2>
+        <p class="text-white/80 text-lg mb-8 max-w-xl mx-auto">Beschreiben Sie uns den Dachraum und Ihre geplante Nutzung.</p>
+        <LeadGenForm />
       </div>
-    </Container>
+    </div></div>
   </section>
 </BaseLayout>
+<script>
+  const panels = Array.from(document.querySelectorAll<HTMLElement>('[data-rechnung]'));
+  function choose(){
+    const active = panels.find(p=>p.id === location.hash.slice(1)) ?? panels[0];
+    for(const panel of panels) panel.hidden = panel !== active;
+    for(const a of document.querySelectorAll<HTMLAnchorElement>('.calc nav a')) a.setAttribute('aria-current',a.hash==='#'+active.id?'true':'false');
+  }
+  choose();
+  window.addEventListener('hashchange',choose);
+  for(const panel of panels){
+    const inputs=Array.from(panel.querySelectorAll('input'));
+    const out=panel.querySelector('output')!;
+    const fmt=(n:number)=>n.toLocaleString('de-DE',{maximumFractionDigits:panel.id==='u-wert'?4:2});
+    function render(){
+      const values=inputs.map(el=>el.value.trim().replace(',','.'));
+      const nums=values.map(Number);
+      const bad=values.findIndex((v,i)=>v!==''&&(!/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(v)||(nums[i]===0&&inputs[i].dataset.zero!=='yes')||(panel.id==='kniestock'&&i===1&&nums[i]>=90)));
+      inputs.forEach((el,i)=>el.setAttribute('aria-invalid',String(i===bad)));
+      if(bad!==-1){out.value=panel.id==='kniestock'&&bad===1?'Bitte einen Winkel über 0° und unter 90° eingeben.':inputs[bad].dataset.zero==='yes'?'Bitte eine Zahl ab null eingeben.':'Bitte eine Zahl größer als null eingeben.';return;}
+      if(values.includes('')){out.value='Bitte alle Werte eintragen.';return;}
+      const [a,b,c,d]=nums;
+      const n=panel.id==='kosten'?a*b+c:panel.id==='miete'?a*b:panel.id==='rendite'?1200*b/a:panel.id==='kniestock'?Math.max(0,c-a)/Math.tan(b*Math.PI/180):100/(a/b+c/d);
+      out.value=fmt(n)+' '+out.dataset.unit+(panel.id==='u-wert'?' · Erste Schicht allein '+fmt(100*b/a)+' '+out.dataset.unit:'');
+    }
+    inputs.forEach(el=>el.addEventListener('input',render));
+    panel.querySelector('button')!.addEventListener('click',()=>{inputs.forEach(el=>el.value='');render();inputs[0].focus();});
+    render();
+  }
+</script>
+<style>
+.calc{color:var(--ink)}.calc h1{margin-bottom:1.2rem}.calc nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:2rem 0}.calc nav a,.calc button{padding:.75rem 1rem;border:1px solid var(--rule);min-height:46px;color:var(--ink);font-weight:600}.calc nav a[aria-current=true],.calc nav a:hover,.calc button:hover{color:white;background:var(--ink)}.calc article{scroll-margin-top:14rem;padding-top:1.2rem;border-top:1px solid var(--rule)}.calc article[hidden]{display:none}.calc h2{font-size:clamp(1.7rem,3vw,2.7rem);margin-bottom:2rem}.calcgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,5vw,5rem)}.entries{display:grid;gap:1rem;align-content:start;min-width:0;grid-template-columns:minmax(0,1fr)}.entries label{font-weight:600}.entries input{margin-top:.35rem;display:block;width:100%;border:1px solid #878881;background:white;font-size:1rem;padding:.7rem}.entries input[aria-invalid=true]{border:2px solid var(--rust)}.entries button{justify-self:start}.estimate{background:var(--paper);padding:clamp(1rem,3vw,2.5rem);overflow-wrap:anywhere}.estimate output{display:block;color:var(--rust);font:500 clamp(1.55rem,3vw,2.5rem)/1.16 var(--face);margin:1rem 0}.estimate a,.fund{display:inline-block;margin-top:1.5rem;text-decoration:underline;text-underline-offset:.25rem}.calc :focus-visible{outline:3px solid var(--rust);outline-offset:3px}@media(max-width:740px){.calcgrid{grid-template-columns:minmax(0,1fr)}.calc nav a{padding:.7rem}.calc article{scroll-margin-top:16rem}}
+</style>

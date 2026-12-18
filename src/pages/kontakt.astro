@@ -3,13 +3,10 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import SectionHeader from '@/components/ui/SectionHeader.astro';
 import LeadGenForm from '@/components/forms/LeadGenForm.astro';
-import JsonLdSchema from '@/components/seo/JsonLdSchema.astro';
-import { generateLocalBusinessSchema } from '@/lib/schema';
 
 const pageTitle = 'Kontakt – Dachgeschossausbau Hamburg';
 const pageDescription = 'Kostenlose Erstberatung für Ihren Dachgeschossausbau in Hamburg. Kontaktieren Sie uns unverbindlich – wir melden uns innerhalb von 24 Stunden.';
 
-const schema = JSON.stringify(generateLocalBusinessSchema());
 ---
 
 <BaseLayout
@@ -18,12 +15,11 @@ const schema = JSON.stringify(generateLocalBusinessSchema());
   canonical="/kontakt/"
   currentPath="/kontakt/"
 >
-  <JsonLdSchema schema={schema} />
 
   <section class="py-20 bg-bg">
     <Container>
       <div class="max-w-xl mx-auto">
-        <SectionHeader
+        <SectionHeader headingLevel="h1"
           badge="Kontakt"
           heading="Kostenlose Erstberatung anfragen"
           subheading="Erzählen Sie uns von Ihrem Projekt – wir melden uns innerhalb von 24 Stunden."
@@ -46,13 +42,12 @@ const schema = JSON.stringify(generateLocalBusinessSchema());
           <div class="border-t border-border pt-8">
             <p class="text-sm text-text-secondary max-w-md mx-auto leading-relaxed">
               <strong class="text-text-primary">Fester Ansprechpartner</strong><br />
-              Vom ersten Gespräch bis zur Übergabe: ein Team, eine Nummer, alles
-              aus einer Hand. Kein Vermittlungsaufwand – wir setzen selbst um.
+              Sie schließen den Vertrag direkt mit uns als Generalunternehmer. Wir koordinieren die vereinbarten Arbeiten.
             </p>
           </div>
 
           <div class="bg-bg rounded-xl p-6 mt-6">
-            <p class="text-sm font-semibold text-text-primary mb-2">Hamburger Außenbezirke:</p>
+            <p class="text-sm font-semibold text-text-primary mb-2">In Hamburg für Sie da</p>
             <p class="text-sm text-text-secondary">
               Bergedorf · Harburg · Eilbek · Wandsbek · Rahlstedt · Langenhorn · Hummelsbüttel – und das gesamte Hamburger Stadtgebiet.
             </p>

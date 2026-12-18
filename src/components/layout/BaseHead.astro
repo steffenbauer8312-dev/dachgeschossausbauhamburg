@@ -8,7 +8,7 @@ interface Props {
 }
 const { title, description, ogImage, canonical, noindex = false } = Astro.props;
 const siteUrl = 'https://www.dachgeschossausbauhamburg.de';
-const canonicalUrl = canonical || new URL(Astro.url.pathname, siteUrl).href;
+const canonicalUrl = new URL(canonical || Astro.url.pathname, siteUrl).href;
 const defaultOgImage = `${siteUrl}/logo.png`;
 ---
 <meta charset="UTF-8" />
