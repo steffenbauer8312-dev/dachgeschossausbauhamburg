@@ -24,5 +24,592 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/faq/bringt-ein-dg-ausbau-wirklich-etwas-fr-den-immobilienwert/",
+      "destination": "/fuer-investoren/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wann-lohnt-sich-ein-dg-ausbau-finanziell/",
+      "destination": "/fuer-investoren/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-wirkt-sich-ein-dg-ausbau-auf-meine-nebenkosten-aus/",
+      "destination": "/fuer-investoren/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/brauche-ich-fr-einen-dachgeschossausbau-in-hamburg-eine-genehmigung/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/fllt-die-stellplatzpflicht-in-hamburg-beim-dg-ausbau-weg/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/bebauungsplan/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/bestandsschutz/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/erhaltungssatzung/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/stellplatzpflicht/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/news/hamburg-erhaltungssatzung-aktualisierung/",
+      "destination": "/genehmigung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/einfamilienhaus/",
+      "destination": "/glossar/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/mehrfamilienhaus/",
+      "destination": "/glossar/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-ist-die-digitale-baugenehmigung-hamburg/",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-funktioniert-die-digitale-baugenehmigung-in-der-praxis/",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "permanent": true
+    },
+    {
+      "source": "/news/digitaler-bauantrag-hamburg-praxistest/",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "permanent": true
+    },
+    {
+      "source": "/ratgeber/digitaler-bauantrag/",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-versteht-man-unter-dem-abweichungstatbestand-69-hbauo/",
+      "destination": "/glossar/hbauo/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-unterscheidet-sich-die-hbauo-2026-von-der-alten-fassung/",
+      "destination": "/glossar/hbauo/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/69-hbauo/",
+      "destination": "/glossar/hbauo/",
+      "permanent": true
+    },
+    {
+      "source": "/news/hbauo-2026-erste-erfahrungen/",
+      "destination": "/glossar/hbauo/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-kostet-ein-bad-im-dachgeschoss/",
+      "destination": "/kosten/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-kostet-ein-dachgeschossausbau-in-hamburg/",
+      "destination": "/kosten/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-ist-der-unterschied-zwischen-dg-ausbau-und-aufstockung/",
+      "destination": "/leistungen/dachaufstockung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/sind-dachgeschossfenster-von-velux-oder-roto-besser/",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-kostet-ein-dachfenster-einbau-in-hamburg/",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/dachflaechenfenster/",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "permanent": true
+    },
+    {
+      "source": "/news/velux-vs-roto-2026-vergleich/",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wann-ist-eine-dachgaube-in-hamburg-genehmigungspflichtig/",
+      "destination": "/leistungen/dachgauben/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-kostet-eine-fledermausgaube-in-hamburg/",
+      "destination": "/leistungen/dachgauben/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/kann-ich-ein-dachgeschoss-selbst-ausbauen/",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/kann-ich-ein-dg-im-mehrfamilienhaus-ausbauen-lassen/",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/muss-ich-einen-aufzug-einbauen-wenn-ich-mein-dachgeschoss-ausbaue/",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/weg/",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/kann-ich-ein-dachgeschoss-ohne-statiker-ausbauen/",
+      "destination": "/leistungen/dachstuhl/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-passiert-wenn-die-statik-meines-daches-nicht-ausreicht/",
+      "destination": "/leistungen/dachstuhl/",
+      "permanent": true
+    },
+    {
+      "source": "/news/statik-altbauten-hamburg-faq/",
+      "destination": "/leistungen/dachstuhl/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/sparrenverstaerkung/",
+      "destination": "/leistungen/dachstuhl/dachstuhlverstärkung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-ist-besser-aufsparren-oder-zwischensparrendmmung/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/welche-dmmung-ist-im-hamburger-dachgeschoss-pflicht/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-wird-die-feuchtigkeit-im-dachgeschoss-vermieden/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/dampfbremse/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/geg/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/u-wert/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/aufsparrendaemmung/",
+      "destination": "/leistungen/daemmung/aufsparrendaemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/zwischensparrendaemmung/",
+      "destination": "/leistungen/daemmung/zwischensparren/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/brauche-ich-eine-neue-heizung-fr-mein-dachgeschoss/",
+      "destination": "/leistungen/innenausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-kostet-eine-dachsanierung-in-hamburg/",
+      "destination": "/leistungen/instandsetzung/dachsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-lange-dauert-ein-dachgeschossausbau-in-hamburg/",
+      "destination": "/prozess/",
+      "permanent": true
+    },
+    {
+      "source": "/news/",
+      "destination": "/ratgeber/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-passiert-wenn-mein-dachgeschoss-den-brandschutz-anforderungen-nicht-gengt/",
+      "destination": "/ratgeber/brandschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/dachsanierung-oder-dachgeschossausbau-was-ist-besser/",
+      "destination": "/ratgeber/dachsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wann-lohnt-sich-eine-dachsanierung-in-hamburg/",
+      "destination": "/ratgeber/dachsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/gibt-es-in-hamburg-besondere-regelungen-fr-den-denkmalschutz/",
+      "destination": "/ratgeber/denkmalschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/denkmalpflege/",
+      "destination": "/ratgeber/denkmalschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/denkmalschutz/",
+      "destination": "/ratgeber/denkmalschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/hdschg/",
+      "destination": "/ratgeber/denkmalschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/kann-ich-frdermittel-und-steuerabzug-gleichzeitig-nutzen/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/welche-frdermittel-gibt-es-fr-dachgeschossausbau-in-hamburg/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/welche-frdermittel-gibt-es-fr-dachsanierung-in-hamburg/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/bafa/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/estg-35c/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/isfp/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/kfw-261/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/wpb/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/news/bafa-einzelmassnahmen-zwischenstand-2026/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/news/kfw-261-foerderung-2026-aktuelle-zinsaetze/",
+      "destination": "/ratgeber/foerdermittel/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/welche-gauben-eignen-sich-fr-hamburger-dcher/",
+      "destination": "/ratgeber/gauben/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/fledermausgaube/",
+      "destination": "/ratgeber/gauben/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/schleppgaube/",
+      "destination": "/ratgeber/gauben/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/trapezgaube/",
+      "destination": "/ratgeber/gauben/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-schtzt-eine-dg-dmmung-vor-sommerlicher-hitze/",
+      "destination": "/ratgeber/hitzeschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-ist-ein-kniestock-und-spielt-er-beim-dg-ausbau-eine-rolle/",
+      "destination": "/ratgeber/kniestock/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-hoch-muss-die-raumhhe-im-dachgeschoss-sein/",
+      "destination": "/ratgeber/kniestock/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/kniestock/",
+      "destination": "/ratgeber/kniestock/",
+      "permanent": true
+    },
+    {
+      "source": "/glossar/lichte-raumhoehe/",
+      "destination": "/ratgeber/kniestock/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/darf-ich-als-mieter-ein-dachgeschoss-ausbauen-lassen/",
+      "destination": "/ratgeber/vermieter/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/kann-ich-mein-dachgeschoss-als-vermieter-ausbauen-und-die-miete-erhhen/",
+      "destination": "/ratgeber/vermieter/",
+      "permanent": true
+    },
+    {
+      "source": "/news/hamburg-mietenspiegel-2026-erschienen/",
+      "destination": "/ratgeber/vermieter/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/warum-ist-hamburg-besonders-geeignet-fr-dg-ausbau/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/welche-hamburger-stadtteile-sind-besonders-beliebt-fr-dg-ausbau/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/was-ist-der-vorteil-eines-generalunternehmers-beim-dg-ausbau/",
+      "destination": "/ueber-uns/",
+      "permanent": true
+    },
+    {
+      "source": "/faq/wie-finde-ich-einen-guten-dachgeschoss-ausbauer-in-hamburg/",
+      "destination": "/ueber-uns/",
+      "permanent": true
+    },
+    {
+      "source": "/studie/",
+      "destination": "/kosten/",
+      "permanent": true
+    },
+    {
+      "source": "/vergleich/",
+      "destination": "/leistungen/dachaufstockung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/dachausbau/gaubenbau/",
+      "destination": "/leistungen/dachgauben/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/dachausbau/",
+      "destination": "/leistungen/dachgeschossausbau/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/dachstuhl/dachstuhlreparatur/",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/dachstuhl/pfetten-erneuern/",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/dachstuhl/sparren-austauschen/",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/daemmung/dachdaemmung/",
+      "destination": "/leistungen/daemmung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/fassade/holzschäden/",
+      "destination": "/leistungen/fassade/holzfassadensanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/holzbau/wohnraumerweiterung/",
+      "destination": "/leistungen/holzbau/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/instandsetzung/dachkonstruktionen-anbauten/",
+      "destination": "/leistungen/holzbau/anbau-holzbauweise/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/holzbau/holzstaenderbau/",
+      "destination": "/leistungen/holzbau/holzrahmenbau/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/daemmung/energetische-sanierung/",
+      "destination": "/leistungen/instandsetzung/dachsanierung/",
+      "permanent": true
+    },
+    {
+      "source": "/leistungen/instandsetzung/holzbalkendecke-verstaerken/",
+      "destination": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
+      "permanent": true
+    },
+    {
+      "source": "/ebook/",
+      "destination": "/materialien/",
+      "permanent": true
+    },
+    {
+      "source": "/ratgeber/prozess/",
+      "destination": "/materialien/",
+      "permanent": true
+    },
+    {
+      "source": "/referenzen/",
+      "destination": "/projekte/",
+      "permanent": true
+    },
+    {
+      "source": "/partner/",
+      "destination": "/prozess/",
+      "permanent": true
+    },
+    {
+      "source": "/mietatlas/",
+      "destination": "/ratgeber/vermieter/",
+      "permanent": true
+    },
+    {
+      "source": "/atlas/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/altona/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/bergedorf/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/eimsbuettel/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/hamburg-mitte/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/hamburg-nord/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/harburg/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/bezirke/wandsbek/",
+      "destination": "/bezirke/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/altona/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/bergedorf/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/eimsbuettel/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/eppendorf/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/harburg/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/vergleich/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/standorte/winterhude/",
+      "destination": "/standorte/",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-presse.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    }
   ]
 }

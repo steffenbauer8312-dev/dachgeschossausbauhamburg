@@ -1,13 +1,16 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import directory from '@/data/directory.json';
 import pages from '@/data/pages.json';
 const path=decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
 const page=pages[path];
 const {title,description,h1,intro,sections,faq=[],links=[],forms=[]}=page;
-const service=path.startsWith('/leistungen/');
-const parent=path.split('/').slice(0,-2).join('/')+'/';
-const children=Object.entries(pages).filter(([url])=>url!==path && url.startsWith(path) && url.split('/').length===path.split('/').length+1);
+const service=path.startsWith('/leistungen/')&&path!='/leistungen/';
+const directoryType=path==='/faq/'?'Fragen':path==='/glossar/'?'Begriffe':'';
+const entries=directory.filter(d=>d.category===directoryType).sort((a,b)=>a.label.localeCompare(b.label,'de'));
+const parent=page.parent||path.split('/').slice(0,-2).join('/')+'/';
+const children=directoryType?[]:Object.entries(pages).filter(([url,item])=>url!==path && (item.parent||url.split('/').slice(0,-2).join('/')+'/')===path);
 const related=Array.from(new Map([...links,...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
 const parentLabel=pages[parent]?.h1 || 'Startseite';
 const base='https://www.dachgeschossausbauhamburg.de';
@@ -24,13 +27,44 @@ const schema=[
 {service&&<p class="mt-4">Für die vereinbarten Arbeiten schließen Sie den Vertrag direkt mit uns als Generalunternehmer.</p>}
 </div></header>
 <div class="frame storygrid blockspace"><div class="prosepart">
+{sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
+{directoryType&&<section class="library">
+<h2>{entries.length} {directoryType} im Überblick</h2>
+<label for="lookup">{directoryType} durchsuchen</label>
+<input id="lookup" type="search" placeholder={directoryType==='Fragen'?'z. B. Kosten oder Bauzeit':'z. B. Dämmung oder HBauO'} />
+<p id="hits" role="status"></p>
+{entries.map(e=><details id={e.id} data-entry><summary>{e.label}</summary><p>{e.body}</p>{!e.href.startsWith(path+'#')&&<a href={e.href}>{e.topic} →</a>}</details>)}
+</section>}
 {children.length>0&&<section><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{p.h1}<span>↗</span></a>)}</div></section>}
-{sections.map(({heading,paragraphs})=><section><h2>{heading}</h2>{paragraphs.map(p=><p>{p}</p>)}</section>)}
-{faq.length>0&&<section><h2>Häufige Fragen</h2>{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
+{sections.map(({id,heading,paragraphs})=><section id={id}><h2>{heading}</h2>{paragraphs.map(p=><p>{p}</p>)}</section>)}
+{page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p>{t.body}</p></details>)}</section>}
+{(faq.length>0||page.questions?.length>0)&&<section><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
 {related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
 </div>
-<aside>{forms.length?<LeadGenForm {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
-<div class="linklist"><a href="tel:+4915216117439">0152 161 174 39<span>↗</span></a>{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}</div></aside>
+<aside>{path==="/bezirke/"&&<a class="action mb-6" href="https://www.hamburg.de/service/">Hamburg Service öffnen ↗</a>}{forms.length?<LeadGenForm {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
+<div class="linklist"><a href="tel:+4915216117439">0152 161 174 39<span>↗</span></a>{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
 </div>
 
 </article></BaseLayout>
+
+<script>
+const lookup=document.querySelector<HTMLInputElement>('#lookup');
+const entries=document.querySelectorAll<HTMLDetailsElement>('[data-entry]');
+function filterDirectory(){
+ if(!lookup)return;
+ const q=lookup.value.toLocaleLowerCase('de').trim();
+ let n=0;
+ entries.forEach(e=>{e.hidden=!e.textContent?.toLocaleLowerCase('de').includes(q);if(!e.hidden)n++});
+ document.getElementById('hits')!.textContent=n?n+' Treffer':'Keine Treffer. Versuchen Sie einen kürzeren Begriff.';
+}
+lookup?.addEventListener('input',filterDirectory);
+function reveal(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target instanceof HTMLDetailsElement){
+  if(lookup&&target.hidden){lookup.value='';filterDirectory()}
+  target.open=true;target.scrollIntoView();
+ }
+}
+window.addEventListener('hashchange',reveal);reveal();
+document.getElementById('print-plan')?.addEventListener('click',()=>window.print());
+</script>

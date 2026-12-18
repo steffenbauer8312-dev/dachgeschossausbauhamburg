@@ -1,7 +1,4 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import LeadGenForm from '@/components/forms/LeadGenForm.astro';
-import {GLOSSAR} from '@/data/glossar';
-const all=GLOSSAR.map(g=>({slug:g.slug,title:g.term,body:g.longDefinition,links:[...(g.relatedLinks||[]),...(g.relatedSlugs||[]).flatMap(slug=>GLOSSAR.filter(x=>x.slug===slug).map(x=>({href:'/glossar/'+slug+'/',label:x.term})))]}));
+import Story from '@/components/Story.astro';
 ---
-<BaseLayout title="Glossar Dachausbau Hamburg | Bauteile und Verfahren" description="Begriffe aus der Dachplanung verständlich erklärt. Vom Dachaufbau bis zum Bauantrag."><section class="frame blockspace"><p class="kicker">Nachschlagen</p><h1>Glossar zum Dachausbau</h1><div class="storygrid mt-12"><div class="linklist">{all.map(x=><a href={'/glossar/'+x.slug+'/'}>{x.title}<span>↗</span></a>)}</div><div><LeadGenForm /></div></div></section></BaseLayout>
+<Story />

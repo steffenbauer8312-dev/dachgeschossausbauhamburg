@@ -31,7 +31,7 @@ const breadcrumbItems = [
         </h1>
         <div class="space-y-6 text-text-secondary">
           <p class="text-lg leading-relaxed font-medium text-text-primary">
-            Dieser Rechner verwendet Modellannahmen vom Mai 2026. Er vergleicht mögliche Zuschüsse und Darlehen. Lassen Sie vor der Beauftragung die aktuellen Bedingungen, die Kombination der Programme und die Förderfähigkeit Ihres Vorhabens prüfen.
+            Vergleichen Sie getrennte Förderbeispiele für eine Einzelmaßnahme und die Sanierung zum Effizienzhaus. Die Ergebnisse sind nicht zu addieren. Lassen Sie vor der Beauftragung die aktuellen Bedingungen, die Kombination der Programme und die Förderfähigkeit Ihres Vorhabens prüfen.
           </p>
         </div>
       </div>
@@ -50,28 +50,28 @@ const breadcrumbItems = [
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
               Förderrechner – Dachgeschossausbau Hamburg
             </h2>
-            <p>Stand Mai 2026 · Bundesförderung (BAFA / KfW) + IFB Hamburg (WSG) · Gültig ab 01.02.2025</p>
+            <p>Stand Dezember 2026 · Bundesförderung (BAFA / KfW) + IFB Hamburg (WSG)</p>
           </div>
 
           <div class="fr-info-banner">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            <span>Modellrechnung mit Stand Mai 2026. Die angezeigten Werte sind keine Förderzusage.</span>
+            <span>Modellrechnung mit Stand Dezember 2026. Die angezeigten Werte sind keine Förderzusage.</span>
           </div>
 
           <div class="fr-card">
             <div class="fr-section-label">Ihr Vorhaben</div>
             <div class="fr-field-row">
-              <span class="fr-field-label">Geschätzte Baukosten</span>
+              <span class="fr-field-label">Baukosten gesamt</span>
               <input type="range" min="15000" max="150000" step="1000" value="60000" id="sliderKosten" class="fr-slider" oninput="recalcFR()">
               <span class="fr-field-val" id="valKosten">60.000 €</span>
             </div>
             <div class="fr-field-row">
-              <span class="fr-field-label">Dachfläche Steildach (m²)</span>
+              <span class="fr-field-label">Steildachfläche gesamt (m²)</span>
               <input type="range" min="30" max="300" step="5" value="80" id="sliderFlaeche" class="fr-slider" oninput="recalcFR()">
               <span class="fr-field-val" id="valFlaeche">80 m²</span>
             </div>
             <div class="fr-field-row">
-              <span class="fr-field-label">davon weitere Dämmkosten</span>
+              <span class="fr-field-label">Dämmkosten in % der Baukosten</span>
               <input type="range" min="0" max="100" step="5" value="30" id="sliderDaemmAnt" class="fr-slider" oninput="recalcFR()">
               <span class="fr-field-val" id="valDaemmAnt">30 %</span>
             </div>
@@ -88,7 +88,7 @@ const breadcrumbItems = [
           </div>
 
           <div class="fr-divider"></div>
-          <div class="fr-section-label">Ergebnis</div>
+          <div class="fr-section-label">Modellwerte je Förderweg</div>
           <div class="fr-results" id="results"></div>
           <div id="warnBox"></div>
 
@@ -100,12 +100,7 @@ const breadcrumbItems = [
           </div>
           <div class="fr-prog-list" id="progList"></div>
 
-          <p class="fr-footnote">
-            Alle Angaben ohne Gewähr. IFB WSG-Richtlinie gilt ab 01.02.2025. Fördersätze können sich ändern.
-            Antrag immer <strong>vor</strong> Beginn des Vorhabens (vor Vertragsabschluss!) stellen.
-            BAFA und IFB WSG sind für dasselbe Bauteil nicht kombinierbar – Beratung empfohlen.
-            Quellen: BAFA, KfW, IFB Hamburg / Hamburgische Investitions- und Förderbank, Bundesförderdatenbank (Stand Mai 2026).
-          </p>
+          <p class="fr-footnote">Die Werte vergleichen unterschiedliche Rechenwege. Eine Kombination kann für bestimmte Maßnahmen infrage kommen. Der Rechner prüft keine Kumulierungsgrenzen, förderfähigen Kostenpositionen oder individuellen Ansprüche. Stimmen Sie den Ablauf vor Beauftragung mit der Energieberatung ab.</p>
 
         </div>
       </div>
@@ -114,21 +109,25 @@ const breadcrumbItems = [
 
   <section class="frame blockspace"><h2 class="text-4xl mb-5">Wie belastbar ist das Ergebnis?</h2>
   <p class="max-w-3xl mb-6">Das Modell rechnet mit festen Annahmen für einzelne Bauteile. Die anrechenbare Fläche kann von der Wohnfläche abweichen. Vergleichen Sie die Angaben mit Ihrem Angebot und klären Sie die aktuellen Förderbedingungen vor Vertragsschluss.</p>
-  <a class="line" href="/ratgeber/foerdermittel/">Förderung vorbereiten →</a></section>
+  <div class="max-w-3xl space-y-4 mb-8"><h2 class="text-3xl">Wie lese ich die drei Werte?</h2>
+<p>Bei angenommenen 60.000 Euro Baukosten und 30 Prozent Dämmanteil sind 18.000 Euro die Rechenbasis für die Einzelmaßnahme. Mit 15 Prozent ergibt das 2.700 Euro. Eine höhere Kostensumme für das Bad erhöht die förderfähigen Dämmkosten nicht automatisch. Passen Sie deshalb auch den Anteil an.</p>
+<p>Für die Hamburger Modellrechnung zählt die Fläche des bearbeiteten Dachs. Bei 80 Quadratmetern und 44,80 Euro je Quadratmeter ergibt sich ein rechnerischer Grundbetrag von 3.584 Euro. Geben Sie die gesamte betroffene Fläche nur einmal ein, auch wenn im Gebäude mehrere Wohnungen liegen. Für die tatsächliche Förderung müssen weitere Anforderungen wie der hydraulische Abgleich geprüft werden.</p>
+<p>Bei einer Sanierung zum Effizienzhaus geht es um das Gebäude als Ganzes. Ein Tilgungszuschuss mindert die zurückzuzahlende Kreditsumme. Er ist kein zweiter direkt ausbezahlter Zuschuss für dieselbe Dämmung. Das Modell unterstellt für diese Variante einen Kredit in Höhe der angegebenen Kosten bis zur dargestellten Modellgrenze.</p>
+<p>Halten Sie vor dem Gespräch mit der Energieberatung vorhandene Angebote, Bauteilflächen, Baujahr und Angaben zur Gebäudenutzung bereit. Prüfen Sie außerdem, welche Arbeiten bereits beauftragt wurden und welche Bedingungen vor weiteren Verträgen erfüllt sein müssen.</p></div>
+<a class="line" href="/ratgeber/foerdermittel/">Förderung vorbereiten →</a></section>
 
 
 <script>
 (function() {
   const toggleDefs = [
-    { id: 'gebaeude5j',     label: 'Gebäude mind. 5 Jahre alt (BAFA / KfW)',   sub: 'Pflicht für BAFA BEG EM und KfW 261',                                                val: true  },
-    { id: 'gebaeude20j',   label: 'Baugenehmigung mind. 20 Jahre alt (IFB WSG)', sub: 'Hamburg-spezifisch: Pflicht für das IFB WSG-Programm',                              val: true  },
+    { id: 'gebaeude5j',     label: 'Bauantrag oder Bauanzeige mindestens fünf Jahre her (BAFA / KfW)',   sub: 'Pflicht für BAFA BEG EM und KfW 261',                                                val: true  },
+    { id: 'gebaeude20j',   label: 'Baugenehmigung älter als 20 Jahre (IFB WSG)', sub: 'Hamburg-spezifisch: Pflicht für das IFB WSG-Programm',                              val: true  },
     { id: 'isfp',           label: 'Individueller Sanierungsfahrplan (iSFP)',    sub: '+5 % BAFA-Bonus; steigert auch förderfähige Kostenpauschale',                         val: false },
-    { id: 'energieberater', label: 'Energieeffizienz-Experte eingebunden',      sub: 'Pflicht für BAFA; für IFB WSG: IFB-registrierter Energieberater (ab 5.000 € Förderung)', val: true },
-    { id: 'nachhaltig',     label: 'Nachhaltiger Dämmstoff (nicht mineralölbasiert)', sub: '+10 €/m² IFB-Nachhaltigkeitsbonus auf WSG-Förderung',                          val: false },
-    { id: 'modBonus3',      label: '3 oder mehr WSG-Maßnahmen (Modernisierungsbonus)', sub: '+20 % auf alle WSG-Zuschüsse bei ≥ 3 Maßnahmen (z. B. Dach + Fassade + Fenster)', val: false },
-    { id: 'modBonus4',      label: '4 oder mehr WSG-Maßnahmen (+30 % Bonus)',   sub: 'Statt 20 % gilt dann +30 % Modernisierungsbonus auf alle WSG-Zuschüsse',              val: false },
-    { id: 'komplettsanierung', label: 'Komplettsanierung zum Effizienzhaus',    sub: 'Für KfW 261 – Gebäude erreicht mind. Effizienzhaus-Stufe 85',                          val: false },
-    { id: 'eigennutzung',   label: 'Selbstgenutzte Immobilie',                  sub: 'Für KfW-Zinsverbilligung und Steuerbonus § 35c EStG',                                 val: true  },
+    { id: 'energieberater', label: 'Energieeffizienz-Experte eingebunden',      sub: 'Technische Voraussetzungen und Nachweise vorab prüfen', val: true },
+    { id: 'nachhaltig',     label: 'Förderfähiger nachhaltiger Dämmstoff', sub: '+18,50 €/m² IFB-Nachhaltigkeitsbonus auf WSG-Förderung',                          val: false },
+    { id: 'modBonus3',      label: '3 oder mehr WSG-Maßnahmen (Modernisierungsbonus)', sub: '+20 % auf den Grundbetrag bei drei qualifizierten Bauteilgruppen', val: false },
+    { id: 'modBonus4',      label: '4 oder mehr WSG-Maßnahmen (+30 % Bonus)',   sub: 'Vier qualifizierte Bauteilgruppen im Modell',              val: false },
+    { id: 'komplettsanierung', label: 'Komplettsanierung zum Effizienzhaus',    sub: 'Beispiel für Effizienzhaus 85 ohne Zusatzklasse',                          val: false },
   ];
 
   let state = {};
@@ -142,7 +141,7 @@ const breadcrumbItems = [
     row.className = 'fr-toggle-row';
     row.innerHTML =
       `<div class="fr-tl"><span class="fr-tl-name">${t.label}</span><span class="fr-tl-sub">${t.sub}</span></div>` +
-      `<div class="fr-toggle ${t.val ? 'on' : ''}" id="tog_${t.id}" role="switch" aria-checked="${t.val}" aria-label="${t.label}"></div>`;
+      `<div class="fr-toggle ${t.val ? 'on' : ''}" id="tog_${t.id}" tabindex="0" role="switch" aria-checked="${t.val}" aria-label="${t.label}"></div>`;
     row.addEventListener('click', () => {
       state[t.id] = !state[t.id];
       if (t.id === 'modBonus4' && state['modBonus4']) state['modBonus3'] = true;
@@ -156,6 +155,7 @@ const breadcrumbItems = [
       tog.setAttribute('aria-checked', state[t.id]);
       recalcFR();
     });
+    row.addEventListener('keydown', event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();row.click()}});
     toggleContainer.appendChild(row);
   });
 
@@ -168,12 +168,6 @@ const breadcrumbItems = [
   }
 
   function fmt(n) { return n.toLocaleString('de-DE') + '\u00a0€'; }
-
-  const iconCheck = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>`;
-  const iconX     = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
-  const iconWarn  = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>`;
-  const iconInfo  = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>`;
-  const iconLink  = `<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
 
   function recalcFR() {
     if (!document.getElementById('sliderKosten')) return;
@@ -194,199 +188,21 @@ const breadcrumbItems = [
     const bafaActive = S.gebaeude5j && S.energieberater;
     const bafaBetrag = bafaActive ? Math.round(bafaBase * bafaRate) : 0;
 
-    const wsgSatz     = 43.50 + (S.nachhaltig ? 10 : 0);
-    const wsgModMult = S.modBonus4 ? 1.30 : (S.modBonus3 ? 1.20 : 1.0);
-    const wsgActive  = S.gebaeude20j;
-    const wsgRaw    = flaeche * wsgSatz * we;
-    const wsgCap    = 50000 * we;
-    const wsgBetrag = wsgActive ? Math.min(Math.round(wsgRaw * wsgModMult), wsgCap) : 0;
 
-    const kfw261Active = S.gebaeude5j && S.energieberater && S.komplettsanierung;
-    const kfw261Max    = Math.min(kosten * we, 150000 * we);
-    const kfw261Tilg  = kfw261Active ? Math.round(kfw261Max * 0.05) : 0;
-
-    const gesamt       = bafaBetrag + wsgBetrag + kfw261Tilg;
-    const eigenanteil  = Math.max(0, kosten - gesamt);
-    const foerderQuote = kosten > 0 ? Math.round((gesamt / kosten) * 100) : 0;
-
-    document.getElementById('results').innerHTML =
-      `<div class="fr-metric"><div class="fr-ml">Gesamtförderung</div><div class="fr-mv red">${fmt(gesamt)}</div></div>` +
-      `<div class="fr-metric"><div class="fr-ml">IFB WSG (Dach)</div><div class="fr-mv">${fmt(wsgBetrag)}</div></div>` +
-      `<div class="fr-metric"><div class="fr-ml">Eigenanteil</div><div class="fr-mv">${fmt(eigenanteil)}</div></div>` +
-      `<div class="fr-metric"><div class="fr-ml">Förderquote</div><div class="fr-mv">${foerderQuote}\u00a0%</div></div>`;
-
-    const warns = [];
-    if (!S.gebaeude5j)    warns.push('BAFA & KfW: Gebäude muss mind. 5 Jahre alt sein.');
-    if (!S.gebaeude20j)   warns.push('IFB WSG: Baugenehmigung muss mind. 20 Jahre alt sein – Hamburg-spezifische Pflichtvoraussetzung.');
-    if (!S.energieberater) warns.push('Ohne eingebundenen Energieeffizienz-Experten entfällt die BAFA-Förderung. Für IFB WSG: ab 5.000 € Förderung ist ein IFB-registrierter Energieberater Pflicht.');
-    warns.push('Lassen Sie prüfen, welche Programme Sie für unterschiedliche Bauteile kombinieren können.');
-    if (!S.modBonus3 && !S.modBonus4) warns.push('Tipp: Kombinieren Sie Dach, Fassade und Fenster in einem Antrag – ab 3 Maßnahmen steigen alle IFB-Zuschüsse um 20 %.');
-
-    document.getElementById('warnBox').innerHTML =
-      warns.map((w, i) => `<div class="fr-warn ${i >= 2 ? 'info' : ''}">${iconWarn}<span>${w}</span></div>`).join('');
-
-    const modBonusText = S.modBonus4 ? '+30\u00a0% Modernisierungsbonus Plus' : (S.modBonus3 ? '+20\u00a0% Modernisierungsbonus Basis' : 'kein Bonus aktiv');
-
-    const progs = [
-      {
-        id: 'bafa', ebene: 'bund', status: bafaActive ? 'active' : 'inactive',
-        name: 'BAFA BEG Einzelmaßnahmen (BEG EM)',
-        type: 'Zuschuss – nicht rückzahlbar',
-        betrag: bafaBetrag,
-        kombiIcon: 'warn',
-        kombiText: 'In Hamburg: NICHT für dasselbe Bauteil wie IFB WSG kombinierbar. Kombination vorab prüfen lassen.',
-        bedingungen: [
-          'Gebäude mind. 5 Jahre alt',
-          'Antrag zwingend vor Auftragsvergabe beim BAFA stellen',
-          'Energieeffizienz-Experte (EEE) einbinden',
-          `Fördersatz: ${bafaRate * 100}\u00a0% ${S.isfp ? '(inkl. +5\u00a0% iSFP-Bonus)' : '– mit iSFP auf 20\u00a0% erhöhbar'}`,
-          `Förderfähige Kosten: ${S.isfp ? '60.000' : '30.000'}\u00a0€ / WE / Jahr`,
-          'U-Wert Dach: ≤ 0,14 W/(m²K)',
-          'Lassen Sie prüfen, welche Programme Sie für unterschiedliche Bauteile kombinieren können.',
-        ],
-        links: [
-          { label: 'BAFA – Gebäudehülle (offiziell)', url: 'https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Sanierung_Wohngebaeude/Gebaeudehuelle/gebaeudehuelle_node.html' },
-          { label: 'BAFA – Antragstellung & Portal',  url: 'https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Informationen_fuer_Antragstellende/informationen_fuer_antragstellende_node.html' },
-        ]
-      },
-      {
-        id: 'kfw261', ebene: 'bund', status: kfw261Active ? 'active' : 'inactive',
-        name: 'KfW 261 – Wohngebäude-Kredit (Effizienzhaus)',
-        type: 'Zinsgünstiger Kredit + Tilgungszuschuss',
-        betrag: kfw261Tilg,
-        kombiIcon: 'yes',
-        kombiText: 'Kombinierbar mit BAFA BEG EM und IFB WSG; Budget 2026 begrenzt',
-        bedingungen: [
-          'Komplettsanierung auf mind. Effizienzhaus-Stufe 85',
-          'Gebäude mind. 5 Jahre alt',
-          'Antrag vor Baubeginn über eine Hausbank stellen',
-          'Fachplanung + Baubegleitung durch EEE ist Pflicht',
-          `Kredit max. ${(150000 * we).toLocaleString('de-DE')}\u00a0€ (${we}\u00a0WE × 150.000\u00a0€)`,
-          'Tilgungszuschuss: 5\u00a0% (EH 85) bis 45\u00a0% (EH 40 EE)',
-          'Dachgeschossausbau (vormals unbeheizt → Wohnraum) gilt als förderfähige Sanierung',
-        ],
-        links: [
-          { label: 'KfW 261 – offizielle Produktseite', url: 'https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/F%C3%B6rderprodukte/Bundesf%C3%B6rderung-f%C3%BCr-effiziente-Geb%C3%A4ude-Wohngeb%C3%A4ude-Kredit-(261-262)/' },
-          { label: 'KfW – Energieeffizienz-Experten finden', url: 'https://www.kfw.de/inlandsfoerderung/Privatpersonen/Bestehende-Immobilie/Energieeffizient-Sanieren/Energieeffizienz-Experten/' },
-        ]
-      },
-      {
-        id: 'ifb-wsg', ebene: 'hamburg', status: wsgActive ? 'active' : 'inactive',
-        name: 'IFB Hamburg – Wärmeschutz im Gebäudebestand (WSG)',
-        type: 'Landeszuschuss – flächenbasiert, nicht rückzahlbar · Gültig ab 01.02.2025',
-        betrag: wsgBetrag,
-        kombiIcon: 'warn',
-        kombiText: 'Nicht für dasselbe Bauteil mit BAFA kombinierbar. Kombinierbar mit KfW 261. Modernisierungsbonus: ' + modBonusText,
-        bedingungen: [
-          'Baugenehmigung mind. 20 Jahre alt (Hamburg-spezifisch!)',
-          'EFH, DHH, RH oder kleines MFH (bis 2 vermieteten WE) – auch WEG',
-          'Förderantrag vor Beginn des Vorhabens (vor Vertragsabschluss!) stellen',
-          `Steildach / Gaubenwangen / Gaubendächer: 43,50\u00a0€/m²`,
-          `Nachhaltiger Dämmstoff: +10\u00a0€/m² → gesamt ${S.nachhaltig ? '53,50' : '43,50'}\u00a0€/m²`,
-          'Oberste Geschossdecke: 25,30\u00a0€/m² (wenn Dachraum nicht ausgebaut wird)',
-          'Einblasdämmung Steildach: 10,40\u00a0€/m²',
-          `Modernisierungsbonus: ${modBonusText} bei ≥ 3 bzw. ≥ 4 Maßnahmengruppen`,
-          'Max. 50.000\u00a0€ Förderung pro Wohneinheit',
-          'Ab 5.000\u00a0€ Förderung: IFB-registrierter Energieberater + hydraulischer Abgleich Pflicht',
-          'Backsteinförderung: Zusätzlich bis 72,50\u00a0€/m² für Gebäude mit bestehender Backsteinfassade (≥3 WE)',
-        ],
-        links: [
-          { label: 'IFB Hamburg – WSG-Programm (offiziell)', url: 'https://www.ifbhh.de/foerderprogramm/waermeschutz-im-gebaeudebestand' },
-          { label: 'IFB Hamburg – Antrag stellen / Kontakt', url: 'https://www.hamburg.de/service/info/111113162/' },
-          { label: 'Förderrichtlinie WSG ab 01.02.2025 (PDF)', url: 'https://www.ifbhh.de/resource/blob/1808/000bf9f595804e99aeb9fd9836ea033d/foerderrichtlinie-waermeschutz-im-gebaeudebestand-data.pdf' },
-        ]
-      },
-      {
-        id: 'ifb-dga', ebene: 'hamburg', status: 'inactive',
-        name: 'IFB Hamburg – Modernisierung Mietwohnungen (B/C) inkl. Dachgeschossausbau',
-        type: 'Zinsvergünstigtes Darlehen + Zuschuss (für Mietwohngebäude)',
-        betrag: 0,
-        kombiIcon: 'warn',
-        kombiText: 'Nur für Mietwohngebäude; nicht für selbst genutzte Eigenheime; kombinierbar mit WSG',
-        bedingungen: [
-          'Nur für Vermieter und Wohnungsbaugesellschaften (nicht Selbstnutzer)',
-          'Fördert explizit Dachgeschossausbau und Aufstockung als Maßnahme',
-          'Zinsvergünstigte IFB-Darlehen + Zuschussanteil',
-          'Einkommensabhängige Miettpreisbindung als Gegenleistung',
-          'Antrag über IFB Hamburg vor Maßnahmenbeginn',
-        ],
-        links: [
-          { label: 'IFB Hamburg – Modernisierung Mietwohnungen B/C', url: 'https://www.ifbhh.de/foerderprogramm/modernisierung-von-mietwohnungen' },
-        ]
-      },
-      {
-        id: 'ifb-gruendach', ebene: 'hamburg', status: 'inactive',
-        name: 'IFB Hamburg – Hamburger Gründachförderung',
-        type: 'Zuschuss für Dachbegrünung (Richtlinie 2026)',
-        betrag: 0,
-        kombiIcon: 'yes',
-        kombiText: 'Kombinierbar mit WSG und BAFA; eigenständiges Programm der IFB Hamburg',
-        bedingungen: [
-          'Fördert Begrünung von Flach- und flach geneigten Dächern',
-          'Neue Förderrichtlinie 2026 der IFB Hamburg',
-          'Relevant wenn Dachausbau Flachdachanteile oder Gaubenbereich begrünt',
-          'Antrag vor Beginn der Maßnahme bei IFB Hamburg',
-          'Details und aktuelle Förderkonditionen: Downloads-Bereich der IFB',
-        ],
-        links: [
-          { label: 'IFB Hamburg – Gründachförderung 2026 (offiziell)', url: 'https://www.ifbhh.de/downloads' },
-        ]
-      },
-      {
-        id: 'steuer', ebene: 'bund', status: 'inactive',
-        name: 'Steuerbonus § 35c EStG (Alternative)',
-        type: 'Steuerermäßigung – alternativ zu BAFA/KfW-Zuschuss',
-        betrag: 0,
-        kombiIcon: 'no',
-        kombiText: 'Nicht kombinierbar mit BAFA/KfW-Zuschuss; in Hamburg: kombinierbar mit IFB WSG',
-        bedingungen: [
-          '20\u00a0% der Sanierungskosten über 3 Jahre absetzbar (7\u00a0% / 7\u00a0% / 6\u00a0%)',
-          'Nur selbst genutzte Eigentumswohnungen / Häuser',
-          'Mindeststandards an Dämmung wie bei BEG',
-          'Sinnvoll, wenn BAFA-Antrag versäumt wurde',
-          'Hamburg-Besonderheit: Da IFB WSG ein Landesprogramm ist, darf § 35c für dieselbe Maßnahme kombiniert werden – steuerlich prüfen lassen',
-        ],
-        links: [
-          { label: 'BMF – § 35c EStG (Bundesfinanzministerium)', url: 'https://www.bundesfinanzministerium.de/Content/DE/FAQ/2020-03-09-steuerforderung-energetische-gebaudesanierung.html' },
-        ]
-      },
+    const bonus=S.modBonus4?0.30:S.modBonus3?0.20:0;
+    const wsgActive=S.gebaeude20j && S.energieberater;
+    const wsgBetrag=wsgActive?Math.round(flaeche*(44.80*(1+bonus)+(S.nachhaltig?18.50:0))):0;
+    const kfwActive=S.gebaeude5j && S.energieberater && S.komplettsanierung;
+    const kfwTilg=kfwActive?Math.round(Math.min(kosten,120000*we)*0.05):0;
+    const models=[
+      {region:'bund',name:'BAFA · Gebäudehülle',amount:bafaBetrag,active:bafaActive,note:'Modell für die Dämmkosten. 15 % Grundsatz, bei angenommenem iSFP-Bonus 20 %. Kostenansatz bis 30.000 bzw. 60.000 Euro je Wohneinheit. Bereits genutzte Förderbudgets sind nicht berücksichtigt.'},
+      {region:'hamburg',name:'IFB · Steildach',amount:wsgBetrag,active:wsgActive,note:'44,80 Euro je Quadratmeter. Der Modellbonus bezieht sich auf den Grundbetrag. Die Option für nachhaltige Materialien setzt die Eignung des Dämmstoffs voraus. Bei einem Modernisierungsbonus müssen unterschiedliche Bauteilgruppen und die betroffenen Flächen die Programmvorgaben erfüllen.'},
+      {region:'bund',name:'KfW 261 · Tilgungszuschuss',amount:kfwTilg,active:kfwActive,note:'Rechenbeispiel für die Sanierung zum Effizienzhaus 85 mit 5 % Tilgungszuschuss und maximal 120.000 Euro Kredit je Wohneinheit. Andere Effizienzhausstufen, Klassen und Boni können abweichen.'}
     ];
-
-    const list = document.getElementById('progList');
-    if (!list) return;
-    list.innerHTML = '';
-    progs
-      .filter(p => activeTab === 'alle' || p.ebene === activeTab)
-      .forEach(p => {
-        const comboBadge = p.kombiIcon === 'yes'
-          ? `<span class="fr-combo-badge fr-combo-yes">${iconCheck} Kombinierbar</span>`
-          : p.kombiIcon === 'warn'
-          ? `<span class="fr-combo-badge fr-combo-warn">${iconInfo} Bedingt kombinierbar</span>`
-          : `<span class="fr-combo-badge fr-combo-no">${iconX} Nicht mit BAFA/KfW kombinierbar</span>`;
-
-        const betragDisp = p.betrag > 0
-          ? fmt(p.betrag)
-          : (p.id === 'kfw261' && p.status === 'active' ? '(Kredit + Tilgungszuschuss)' : 'nicht anwendbar');
-
-        const linksHtml = p.links
-          .map(l => `<a class="fr-source-link" href="${l.url}" target="_blank" rel="noopener noreferrer">${iconLink} ${l.label}</a>`)
-          .join('');
-
-        list.innerHTML +=
-          `<div class="fr-prog-item ${p.status}">` +
-            `<div class="fr-prog-header">` +
-              `<div class="fr-prog-header-left">` +
-                `<span class="fr-prog-name">${p.name}</span>` +
-                `<span class="fr-prog-type">${p.type}</span>` +
-              `</div>` +
-              `<span class="fr-prog-amount">${betragDisp}</span>` +
-            `</div>` +
-            `<div class="fr-prog-cond">${p.bedingungen.map(b => '· ' + b).join('<br>')}</div>` +
-            `<div style="margin-top:5px">${comboBadge}</div>` +
-            `<div class="fr-prog-cond" style="margin-top:3px;font-style:italic">${p.kombiText}</div>` +
-            `<div class="fr-source-links">${linksHtml}</div>` +
-          `</div>`;
-      });
+    const display=m=>m.active?fmt(m.amount):'–';
+    document.getElementById('results').innerHTML=models.map(m=>'<div class="fr-metric"><div class="fr-ml">'+m.name+'</div><div class="fr-mv">'+display(m)+'</div></div>').join('');
+    document.getElementById('warnBox').textContent='Ein Strich bedeutet, dass die Annahmen für diese Modellvariante fehlen. Die Beträge gelten einzeln und sind keine Zusage.'+(wsgBetrag>kosten?' Die flächenbezogene Schätzung übersteigt die eingegebenen Kosten. Bitte prüfen Sie Fläche und Kosten.':'');
+    document.getElementById('progList').innerHTML=models.filter(m=>activeTab==='alle'||m.region===activeTab).map(m=>'<div class="fr-prog-item"><strong>'+m.name+'</strong><p>'+m.note+'</p></div>').join('');
   }
 
   window.recalcFR = recalcFR;
@@ -394,6 +210,7 @@ const breadcrumbItems = [
 
   // Slider fill
   document.querySelectorAll('.fr-slider').forEach(slider => {
+    slider.setAttribute('aria-label',slider.previousElementSibling.textContent);
     function updateFill() {
       const min = parseFloat(slider.min);
       const max = parseFloat(slider.max);

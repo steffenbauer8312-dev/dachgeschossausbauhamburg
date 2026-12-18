@@ -1,14 +1,8 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import LeadGenForm from '@/components/forms/LeadGenForm.astro';
-import {FAQ_DATA} from '@/data/faqData';
-import {generateFaqSlug} from '@/lib/faq';
-const all=FAQ_DATA.map(f=>({slug:generateFaqSlug(f.question),title:f.question,body:f.answer,links:f.links||[]}));
-export function getStaticPaths(){return FAQ_DATA.map(f=>({params:{slug:generateFaqSlug(f.question)}}))}
-const item=all.find(f=>f.slug===Astro.params.slug)!;
-const links=item.links.filter(x=>!x.href.startsWith('/standorte/'));
-const desc=item.body.length>158?item.body.slice(0,155).replace(/ [^ ]*$/,'')+'…':item.body;
+import Story from '@/components/Story.astro';
+import pages from '@/data/pages.json';
+export function getStaticPaths() {
+  return Object.keys(pages).filter(p=>p.startsWith('/faq/')&&p!='/faq/').map(p=>({params:{slug:p.split('/')[2]}}))
+}
 ---
-<BaseLayout title={item.title+' | Dachausbau Hamburg'} description={desc}>
-<article class="story frame blockspace"><a class="kicker" href="/faq/">← Alle Fragen</a><h1>{item.title}</h1>
-<div class="storygrid mt-12"><div><p class="standfirst">{item.body}</p><div class="linklist">{links.map(l=><a href={l.href}>{l.label}<span>↗</span></a>)}<a href="/ratgeber/">Zum Ratgeber <span>↗</span></a></div></div><aside><LeadGenForm /></aside></div></article></BaseLayout>
+<Story />

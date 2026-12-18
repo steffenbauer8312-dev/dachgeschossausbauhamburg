@@ -100,3 +100,14 @@ main .hero h1{font-size:clamp(48px,12.9vw,84px)}
 .herogrid #kontakt-formular{color:white}
 @media(min-width:821px){main .hero h1{font-size:clamp(54px,7vw,114px)}}
 @media(max-width:820px){.herogrid{grid-template-columns:minmax(0,1fr);gap:30px;padding:52px 0}.copy{padding:0}.hero:before{background:none}}
+
+.chapters{background:#f3efe7;border-left:3px solid #a44729;padding:24px;margin-bottom:44px}
+.chapters a,.library a{display:block;color:#833519;text-decoration:underline;text-underline-offset:4px;padding-block:6px;line-height:1.55}
+.prosepart :is(section,details){scroll-margin-top:26px}
+.library label{display:block;margin:28px 0 8px;font-weight:650}
+.library input{padding:14px;border:1px solid #65726c;width:100%;background:#fff}
+.library details[hidden]{display:none}
+.library details a{margin-bottom:20px}
+.prosepart details[open] p{padding:0 12px 12px 0}
+.story .prosepart summary{gap:20px}
+@media print{.mast,.end,aside,.chapters,.linklist,.library input,.library label,#hits{display:none!important}.storygrid{display:block}.story .paper,.storygrid{padding:12px 0}.story h1{font-size:26pt}.story .prosepart h2{font-size:18pt;break-after:avoid}.prosepart p{font-size:11pt}}

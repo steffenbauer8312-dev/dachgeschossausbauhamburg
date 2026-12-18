@@ -1,6 +1,0 @@
----
-import Story from '@/components/Story.astro';
-import pages from '@/data/pages.json';
-export function getStaticPaths(){return Object.keys(pages).filter(p=>p.startsWith('/news/')&&p!='/news/').map(p=>({params:{slug:p.split('/')[2]}}))}
----
-<Story />
