@@ -1,0 +1,49 @@
+---
+const {dach}=Astro.props;
+const root='/holzbau-lexikon/'+(dach?'dachkonstruktionen':'holzverbindungen')+'/';
+const rows=dach?[
+['Zwei Dachflächen treffen sich am First','Satteldach','satteldach','Von der Giebelseite die beiden geneigten Flächen verfolgen.'],
+['Die Stirnseite ist ebenfalls geneigt','Walmdach','walmdach','Prüfen, wie weit die geneigte Fläche am Giebel hinunterreicht.'],
+['Ein Sparrenpaar bildet mit dem unteren Zugband ein Dreieck','Sparrendach','sparrendach','In der Stirnansicht beide Fußpunkte und ihre Verbindung suchen.'],
+['Unter mehreren Sparren verläuft ein gemeinsamer Träger','Pfettendach','pfettendach','Entlang der Pfette zu den nächsten Auflagern schauen.'],
+['Ein horizontaler Balken verbindet das Sparrenpaar oberhalb der Decke','Kehlbalkendach','kehlbalkendach','Die Höhe des Kehlbalkens mit dem unteren Zugband vergleichen.'],
+['Ein Fenster sitzt unter einem eigenen kleinen Giebel','Satteldachgaube','satteldachgaube','Von oben die beiden Kehlen zum Hauptdach verfolgen.']
+]:[
+['Beide Leisten enden an einer Ecke','Ecküberblattung','eckueberblattung','Die beiden flachen Enden senkrecht zur Rahmenfläche zusammenführen.'],
+['Ein Riegel endet am durchlaufenden Rahmen','T-Überblattung','gerade-t-ueberblattung','Auf die beiden seitlichen Absätze im Rahmenholz achten.'],
+['Beide Hölzer laufen weiter','Kreuzüberblattung','kreuzueberblattung','Die Ausnehmungen liegen auf einander zugewandten Seiten.'],
+['Ein Stiel endet in einer geschlossenen Aufnahme','Gerader Zapfen','gerader-zapfen','Beim Einschieben die Schulter und den Grund des Lochs unterscheiden.'],
+['Zwei Balken verlängern einander','Gerades Blatt','gerades-blatt','Die überdeckten Enden im Längsschnitt betrachten.'],
+['Eine Strebe drückt schräg auf eine Schwelle','Stirnversatz','stirnversatz','Die Stirn der Strebe trifft auf die Druckfläche des Einschnitts.']
+];
+---
+<section id="auswahl" class="guide">
+<h2>{dach?'Dachform und Tragwerk unterscheiden':'Welche Holzverbindung passt zur Fuge?'}</h2>
+{dach?<p>Ein Haus kann zugleich ein Satteldach und ein Pfettendach haben. Das erste Wort beschreibt die äußere Form, das zweite die Konstruktion unter der Deckung. Wer nur das Haus von der Straße aus sieht, kann meist die Form bestimmen. Für das Tragwerk braucht man einen Blick unter die Sparren oder in einen Gebäudeschnitt.</p>:<p>Am einfachsten beginnt die Suche an einem einzelnen Knoten. Verfolgen Sie jedes Holz bis zum anderen Rand der Fuge. Laufen beide Hölzer weiter, endet nur eines oder stoßen zwei Enden aufeinander? Betrachten Sie danach die Flächen im geöffneten Modell. An ihnen erkennt man, welche Bewegung beim Zusammenfügen möglich ist.</p>}
+<table><thead><tr><th scope="col">Beobachtung</th><th scope="col">3D-Modell</th><th scope="col">Worauf achten?</th></tr></thead>
+<tbody>{rows.map(([a,b,c,d])=><tr><th scope="row">{a}</th><td><a href={root+c+'/'}>{b}</a></td><td>{d}</td></tr>)}</tbody></table>
+{dach?<Fragment>
+<h3>Wie kommt die Last bis zur Wand?</h3>
+<p>Öffnen Sie das <a href={root+'sparrendach/'}>Sparrendach</a> und wählen Sie das Pfettendach als Vergleich. Betrachten Sie beide zuerst von vorn. Beim Sparrendach stützen sich die Sparren eines Paares am First gegeneinander. Die Verbindung der Fußpunkte hält das Dreieck zusammen. Beim Pfettendach liegen die Sparren auf längs laufenden Balken. Drehen Sie beide Modelle zur Seite. Jetzt sehen Sie, wo diese Balken zwischen zwei Stützen einen Abstand überbrücken.</p>
+<h3>Welche Hölzer begrenzen den Raum?</h3>
+<p>Zeichnen Sie in Gedanken einen Weg vom Treppenaustritt bis zum Giebelfenster. Beim <a href={root+'stehender-stuhl/'}>stehenden Stuhl</a> kann dieser Weg zwischen zwei Stützenreihen liegen. Beim <a href={root+'liegender-stuhl/'}>liegenden Stuhl</a> rücken die geneigten Stuhlsäulen an die Dachseiten. Unter einem Kehlbalken entscheidet dagegen die freie Höhe über dem fertigen Boden, ob Sie aufrecht darunter hindurchgehen können.</p>
+<h3>Wo hört das Dach auf?</h3>
+<p>Ein Regentropfen folgt der Neigung zur <a href={root+'traufdetail/'}>Traufe</a>. Die seitliche Kante am Giebel heißt <a href={root+'ortgangdetail/'}>Ortgang</a>. Beide Ränder können über die Fassade hinausragen. Für ein Foto vom Bestand lohnt deshalb neben der Nahaufnahme eine Ansicht, die den Rand im Verhältnis zum Giebel zeigt.</p>
+</Fragment>:<Fragment>
+<h3>Zapfen oder offener Schlitz?</h3>
+<p>Am gefügten Rahmen kann die Schulter beide Aufnahmen verdecken. Öffnen Sie <a href={root+'schlitz-und-zapfen/'}>Schlitz und Zapfen</a> und vergleichen Sie die beiden Wangen mit dem geschlossenen Rand eines Zapfenlochs. Beim <a href={root+'durchgesteckter-zapfen/'}>durchgesteckten Zapfen</a> gibt es einen weiteren Hinweis. Das Stirnholz ist auf der Rückseite sichtbar.</p>
+<h3>Wieso lässt sich eine Ecke nur in einer Richtung öffnen?</h3>
+<p>Bei <a href={root+'fingerzinken/'}>Fingerzinken</a> stehen die Flanken parallel. Die Schwalben der <a href={root+'schwalbenschwanzverbindung/'}>Schwalbenschwanzverbindung</a> verbreitern sich zum Ende hin. Diese Form sperrt eine Zugrichtung, während sich das Gegenstück entlang der Fügeflächen einschieben lässt. Halten Sie das Modell auf halbem Weg an. So bleiben die Umrisse beider Teile gleichzeitig sichtbar.</p>
+<h3>Halten Holzverbindungen ohne Schrauben?</h3>
+<p>Das hängt von der Richtung der Beanspruchung ab. Ein Zapfen kann seitlich geführt sein und sich trotzdem längs aus seinem Loch ziehen lassen. Ein <a href={root+'holznagelverbindung/'}>quer eingefügter Holznagel</a> kann diese Bewegung begrenzen. Bei einem Versatz kommt es auf den Kontakt der Druckflächen an. Eine im Modell geschlossene Fuge belegt für sich weder die Sicherung noch die Tragfähigkeit eines realen Anschlusses.</p>
+</Fragment>}
+</section>
+<style>
+.guide{max-width:56rem;margin:4rem auto;scroll-margin-top:7rem}
+.guide h3{margin:2rem 0 .5rem;font-size:1.28rem}
+.guide p{max-width:72ch;line-height:1.75;margin:1rem 0}
+.guide a{text-decoration:underline;text-underline-offset:.18em}
+.guide table{margin:2rem 0}
+.guide th,.guide td{text-align:left;padding:.8rem;border-bottom:1px solid #c9c4b8;vertical-align:top;overflow-wrap:anywhere}
+@media(max-width:640px){.guide tr{display:grid;grid-template-columns:1fr}.guide td,.guide th{padding:.32rem 0;border:0}.guide tbody tr{padding:.65rem 0;border-top:1px solid #c9c4b8}.guide thead{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}}
+</style>

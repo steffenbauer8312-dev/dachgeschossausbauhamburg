@@ -13,6 +13,11 @@
       "label": "Aufsparrendämmung",
       "before": "Bei einer ",
       "after": " verändert sich der Schichtenaufbau oberhalb der Sparren bis hinauf zum First."
+    },
+    {
+      "start": "Beim Scherzapfen greift ein ausgesägtes Mittelstück ",
+      "href": "/holzbau-lexikon/holzverbindungen/scherzapfen/",
+      "label": "Scherzapfen"
     }
   ],
   "/holzbau-lexikon/dachkonstruktionen/pfettendach/": [
@@ -50,6 +55,13 @@
       "label": "Einbau eines Dachfensters",
       "before": "Für den ",
       "after": " ist neben der Dachfläche auch der Abstand zwischen den Sparren wichtig."
+    },
+    {
+      "start": "Ein gerader First trennt die beiden Flächen. Aus der",
+      "href": "/holzbau-lexikon/dachkonstruktionen/mansarddach/",
+      "label": "Mansarddach",
+      "before": "Beim ",
+      "after": " wechselt dagegen die Neigung innerhalb einer Dachseite."
     }
   ],
   "/holzbau-lexikon/dachkonstruktionen/sparrendach/": [
@@ -66,6 +78,11 @@
       "label": "Kniestockerhöhung",
       "before": "Bei einer ",
       "after": " müssen die Fußpunkte auch in ihrer neuen Lage die auftretenden Kräfte aufnehmen können."
+    },
+    {
+      "start": "Das Satteldach beschreibt den Umriss. Unter denselbe",
+      "href": "/holzbau-lexikon/dachkonstruktionen/satteldach/",
+      "label": "Satteldach"
     }
   ],
   "/holzbau-lexikon/holzverbindungen/doppelversatz/": [
@@ -74,6 +91,13 @@
       "href": "/holzbau-lexikon/dachkonstruktionen/sprengwerk/",
       "label": "Sprengwerk",
       "before": "Wie schräg stehende Druckstreben ein Tragwerk unterstützen, zeigt das ",
+      "after": "."
+    },
+    {
+      "start": "In der Seitenansicht liegen die beiden Absätze hinte",
+      "href": "/holzbau-lexikon/holzverbindungen/stirnversatz/",
+      "label": "Stirnversatz",
+      "before": "Vergleichen Sie die Zahl der Druckflächen mit dem ",
       "after": "."
     }
   ],
@@ -84,6 +108,27 @@
       "label": "Schlitz und Zapfen",
       "before": "Bei der Verbindung mit ",
       "after": " ist die Aufnahme zum Holzende hin offen."
+    },
+    {
+      "start": "Der Stiel ist oberhalb des Zapfens breiter als die Ö",
+      "href": "/holzbau-lexikon/holzverbindungen/doppelzapfen/",
+      "label": "Doppelzapfen",
+      "before": "Beim ",
+      "after": " teilt ein Steg die Aufnahme in zwei Öffnungen."
+    },
+    {
+      "start": "Die Stirn des Zapfens liegt tief im Loch, die Schult",
+      "href": "/holzbau-lexikon/holzverbindungen/durchgesteckter-zapfen/",
+      "label": "durchgesteckten Zapfen",
+      "before": "Beim ",
+      "after": " ist das Ende auf der Rückseite sichtbar."
+    },
+    {
+      "start": "Der Zapfen führt den Stiel seitlich. Die Schultern l",
+      "href": "/holzbau-lexikon/holzverbindungen/schraegzapfen/",
+      "label": "Schrägzapfen",
+      "before": "Beim ",
+      "after": " trifft das angeschlossene Holz schräg auf das Gegenstück."
     }
   ],
   "/holzbau-lexikon/holzverbindungen/stirnversatz/": [
@@ -422,6 +467,155 @@
       "label": "Sparrenfuß",
       "before": "Wo der Sparren unten aufliegt, zeigt das Modell zum ",
       "after": "."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/walmdach/": [
+    {
+      "start": "Auch die Stirnseiten sind überdacht. Alle vier Dachf",
+      "href": "/holzbau-lexikon/dachkonstruktionen/krueppelwalmdach/",
+      "label": "Krüppelwalmdach",
+      "before": "Beim ",
+      "after": " bleibt unter der verkürzten Walmfläche ein Teil des Giebels sichtbar."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/stehender-stuhl/": [
+    {
+      "start": "Schauen Sie vom Giebel in den Dachraum. Links und re",
+      "href": "/holzbau-lexikon/dachkonstruktionen/liegender-stuhl/",
+      "label": "liegenden Stuhl",
+      "before": "Vergleichen Sie die Lage der Stuhlsäulen mit der beim ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/krueppelwalmdach/": [
+    {
+      "start": "Die Unterkante des Walms liegt höher als die seitlic",
+      "href": "/holzbau-lexikon/dachkonstruktionen/walmdach/",
+      "label": "Walmdach",
+      "before": "Beim vollständigen ",
+      "after": " reicht die Stirnfläche bis zur seitlichen Traufhöhe."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/schlitz-und-zapfen/": [
+    {
+      "start": "An der Außenkante des Rahmens wechseln drei Holzschi",
+      "href": "/holzbau-lexikon/holzverbindungen/eckueberblattung/",
+      "label": "Ecküberblattung",
+      "before": "Bei der ",
+      "after": " liegen an der Ecke dagegen nur zwei Lagen übereinander."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/schwalbenschwanzverbindung/": [
+    {
+      "start": "Die schrägen Flanken hemmen das Auseinanderziehen in",
+      "href": "/holzbau-lexikon/holzverbindungen/fingerzinken/",
+      "label": "Fingerzinken",
+      "before": "Die parallelen Flanken der ",
+      "after": " lassen sich im selben Blickwinkel gut vergleichen."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/hakenblatt/": [
+    {
+      "start": "Zwei waagerechte Flächen sind in der Mitte gegeneina",
+      "href": "/holzbau-lexikon/holzverbindungen/franzoesisches-schloss/",
+      "label": "Französisches Schloss",
+      "before": "Das Modell ",
+      "after": " zeigt zusätzlich eine Öffnung für die Keile."
+    },
+    {
+      "start": "Die gegensinnigen Absätze werden beim Abbund zum Bei",
+      "href": "/holzbau-lexikon/holzverbindungen/gerades-blatt/",
+      "label": "geraden Blatt"
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/kreuzueberblattung/": [
+    {
+      "start": "Beide Hölzer laufen auf jeder Seite des Kreuzes weit",
+      "href": "/holzbau-lexikon/holzverbindungen/gerade-t-ueberblattung/",
+      "label": "gerade T-Überblattung",
+      "before": "Endet eine der Leisten an der Kreuzung, entsteht eine ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/schraeges-blatt/": [
+    {
+      "start": "Im Längsschnitt zeigt sich dort ein gegenläufiger Ab",
+      "href": "/holzbau-lexikon/holzverbindungen/hakenblatt/",
+      "label": "Hakenblatt",
+      "before": "Die Form des Absatzes ist im Modell zum ",
+      "after": " in der Seitenansicht sichtbar."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/gerade-t-ueberblattung/": [
+    {
+      "start": "Der mittlere Riegel endet zwischen zwei Absätzen. Li",
+      "href": "/holzbau-lexikon/holzverbindungen/kreuzueberblattung/",
+      "label": "Kreuzüberblattung",
+      "before": "Bei der ",
+      "after": " laufen beide Hölzer über den Schnittpunkt hinaus."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/gerades-blatt/": [
+    {
+      "start": "Die gemeinsame Blattfläche verläuft parallel zur Bal",
+      "href": "/holzbau-lexikon/holzverbindungen/schraeges-blatt/",
+      "label": "schrägen Blatt",
+      "before": "Beim ",
+      "after": " verläuft die Kontaktfläche geneigt zur Längsachse."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/fingerzinken/": [
+    {
+      "start": "Die Flanken sind parallel. Für die dauerhafte Verbin",
+      "href": "/holzbau-lexikon/holzverbindungen/schwalbenschwanzverbindung/",
+      "label": "Schwalbenschwanzverbindung",
+      "before": "An der ",
+      "after": " lässt sich der Unterschied zwischen parallelen und hinterschnittenen Flanken erkennen."
+    }
+  ],
+  "/glossar/": [
+    {
+      "start": "Was ist ein Kniestock und was zeigt der U-Wert? Such",
+      "href": "/holzbau-lexikon/",
+      "label": "Holzbau-Lexikon",
+      "before": "Drehbare Modelle von Dachstühlen und Holzverbindungen finden Sie im ",
+      "after": "."
+    }
+  ],
+  "/ratgeber/": [
+    {
+      "start": "Zeichnen Sie im Schnitt die Positionen von Schreibti",
+      "href": "/holzbau-lexikon/",
+      "label": "Holzbau-Lexikon",
+      "before": "Im ",
+      "after": " können Sie Dachformen und Tragwerke direkt vergleichen."
+    }
+  ],
+  "/prozess/": [
+    {
+      "start": "Wir grenzen die vereinbarten Arbeiten von Eigenleist",
+      "href": "/ueber-uns/",
+      "label": "Zuständigkeiten während des Ausbaus",
+      "before": "Mehr zu den ",
+      "after": " erfahren Sie auf unserer Unternehmensseite."
+    }
+  ],
+  "/leistungen/daemmung/zwischensparren/": [
+    {
+      "start": "Bei älteren Dachstühlen können die Abstände und Tief",
+      "href": "/leistungen/daemmung/dachboden-daemmen/",
+      "label": "Dachbodendämmung",
+      "before": "Bleibt der Speicher kalt, kommt die ",
+      "after": " als Alternative in Betracht."
+    }
+  ],
+  "/leistungen/innenausbau/": [
+    {
+      "start": "Tragen Sie zuerst hohe Möbel und Türen in den Plan e",
+      "href": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
+      "label": "Sanierung der Holzbalkendecke",
+      "before": "Gibt der Boden unter den Möbeln nach, lohnt es sich, vor der Wahl des Belags den Bedarf für eine ",
+      "after": " zu klären."
     }
   ]
 }

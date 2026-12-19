@@ -1,5 +1,5 @@
 ---
-import { titelbilder, bildPfad } from '@/data/bilder';
+import { bilder, titelbilder, bildPfad, type Bild } from '@/data/bilder';
 import lexDisplay from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
 import lexBody from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 interface Props {
@@ -12,7 +12,57 @@ interface Props {
 const { title, description, ogImage, canonical, noindex = false } = Astro.props;
 const siteUrl = 'https://www.dachgeschossausbauhamburg.de';
 const canonicalUrl = new URL(canonical || Astro.url.pathname, siteUrl).href;
-const motiv = !ogImage && titelbilder[decodeURI(Astro.url.pathname).replace(/\/?$/, '/')];
+const share: Partial<Record<string,Bild>> = {
+  '/bezirke/': bilder.stadt,
+  '/fuer-investoren/': bilder.stadt,
+  '/ratgeber/denkmalschutz/': bilder.stadt,
+  '/ratgeber/vermieter/': bilder.stadt,
+  '/faq/': bilder.modell,
+  '/foerderrechner/': bilder.modell,
+  '/genehmigung/': bilder.modell,
+  '/glossar/61-hbauo/': bilder.modell,
+  '/glossar/62-hbauo/': bilder.modell,
+  '/glossar/digitaler-bauantrag/': bilder.modell,
+  '/glossar/hbauo/': bilder.modell,
+  '/glossar/': bilder.modell,
+  '/kontakt/': bilder.modell,
+  '/kosten/': bilder.modell,
+  '/materialien/': bilder.modell,
+  '/ratgeber/foerdermittel/': bilder.modell,
+  '/ratgeber/': bilder.modell,
+  '/rechner/': bilder.modell,
+  '/ueber-uns/': bilder.modell,
+  '/faq/wie-lange-dauert-eine-dachsanierung-in-hamburg/': bilder.sanierung,
+  '/leistungen/dachstuhl/dachstuhlsanierung/': bilder.sanierung,
+  '/leistungen/instandsetzung/dachueberstand/': bilder.sanierung,
+  '/leistungen/instandsetzung/': bilder.sanierung,
+  '/leistungen/balkone/balkonbau-holz/': bilder.holzrahmen,
+  '/leistungen/balkone/carportbau/': bilder.holzrahmen,
+  '/leistungen/balkone/holzgaragenbau/': bilder.holzrahmen,
+  '/leistungen/balkone/': bilder.holzrahmen,
+  '/leistungen/balkone/terrassenueberdachung/': bilder.holzrahmen,
+  '/leistungen/balkone/vordachbau/': bilder.holzrahmen,
+  '/leistungen/fassade/fachwerksanierung/': bilder.holzrahmen,
+  '/leistungen/fassade/holzfassadenbau/': bilder.holzrahmen,
+  '/leistungen/fassade/holzfassadensanierung/': bilder.holzrahmen,
+  '/leistungen/fassade/': bilder.holzrahmen,
+  '/leistungen/holzbau/anbau-holzbauweise/': bilder.holzrahmen,
+  '/leistungen/holzbau/': bilder.holzrahmen,
+  '/leistungen/holzbau/ingenieurholzbau/': bilder.holzrahmen,
+  '/leistungen/dachausbau/dachanhebung/': bilder.dachstuhl,
+  '/leistungen/dachstuhl/dachstuhlbau/': bilder.dachstuhl,
+  '/leistungen/dachstuhl/dachstuhlverstärkung/': bilder.dachstuhl,
+  '/leistungen/dachausbau/dachbodenausbau/': bilder.stauraum,
+  '/leistungen/dachstuhl/kniestockerhöhung/': bilder.stauraum,
+  '/leistungen/daemmung/dachboden-daemmen/': bilder.stauraum,
+  '/leistungen/dachausbau/dachterrassenbau/': bilder.loggia,
+  '/leistungen/daemmung/': bilder.zwischen,
+  '/ratgeber/brandschutz/': bilder.treppe,
+  '/ratgeber/gauben/': bilder.gaube,
+  '/ratgeber/schallschutz/': bilder.decke,
+};
+const path = decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
+const motiv = !ogImage && (titelbilder[path] || share[path]);
 const preview = ogImage || (motiv ? siteUrl + bildPfad(motiv, 1600) : siteUrl + '/logo.png');
 ---
 <meta charset="UTF-8" />
