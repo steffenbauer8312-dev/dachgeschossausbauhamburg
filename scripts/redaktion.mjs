@@ -39,7 +39,7 @@ if(process.argv.includes('--test')){
   assert.equal(inspect('<p>Zusammenfassend lässt sich <em>sagen</em>, dass …</p>').issues.length,1);
   assert.equal(inspect('<meta name="description" content="Maßgeschneiderte Lösungen">').issues.length,1);
   assert.equal(inspect('<p>Prüfen Sie das. Lassen Sie das prüfen. Zeichnen Sie das ein.</p>').warnings.length,1);
-  assert.equal(inspect('<script>wie bereits erwähnt</script><p>KI-unterstützte Modellierung · CC BY 4.0</p>').issues.length,0);
+  assert.equal(inspect('<script>wie bereits erwähnt</script><p>Doppelzapfen · CC BY 4.0</p>').issues.length,0);
   console.log('Redaktionstests bestanden.');
 } else {
   const dist=fileURLToPath(new URL('../dist/',import.meta.url));

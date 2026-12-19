@@ -24,7 +24,7 @@ const description=m?.definition||(cat==='holzverbindungen'?'Entdecken Sie 20 Hol
 const hero=m||all.find(x=>x.id===(cat==='holzverbindungen'?'V15':'D16'))
 const photo=hero.images.at(-1)
 const crumbs=[['Startseite','/'],['Holzbau-Lexikon',home],...(cat?[[labels[cat],home+cat+'/']]:[]),...(m?[[title,url]]:[])]
-const credit=title+' · '+site+url+' · KI-unterstützte Modellierung · CC BY 4.0 · '+license
+const credit=title+' · '+site+url+' · CC BY 4.0 · '+license
 const caption=(i)=>m.title+' – '+(m.images.length>1?(i?'geöffnete Verbindung':'gefügte Verbindung'):m.group)+' · '+m.principle
 const types=['Art','Prinzip','Anwendung','Erkennungsmerkmal']
 const facts=m?[m.group,m.principle,m.use,m.definition]:[]
@@ -75,7 +75,7 @@ const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und 
 </div><aside><h2>Im Überblick</h2><dl>{types.slice(0,3).map((t,i)=><><dt>{t}</dt><dd data-fact={i}>{facts[i]}</dd></>)}</dl>
 <h2>Weiterlesen</h2>{related.filter(x=>!inlineTargets.has(x.url)).map(x=><a href={x.url}>{x.title} ↗</a>)}{nextRead && !inlineTargets.has(nextRead[1]) && <a href={nextRead[1]}>{nextRead[0]} ↗</a>}</aside></div>
 <section class="downloads"><h2>Zeichnungen und Modelle</h2>
-<p>Die KI-unterstützt erstellten Lehrmodelle sind schematisch und ersetzen weder die statische Berechnung noch die Ausführungsplanung.</p>
+<p>Die Lehrmodelle sind schematisch und ersetzen weder die statische Berechnung noch die Ausführungsplanung.</p>
 <div class="bar">{m.images.map((img,i)=><a download href={media+img.file+'.png'}>PNG · {m.images.length===1?'Illustration':i?'Offen':'Gefügt'} ↓</a>)}{['glb','stl'].map(ext=><a download href={media+m.slug+'.'+ext}>{ext.toUpperCase()} ↓</a>)}</div>
 <p>{title} · <a href={license}>CC BY 4.0</a> · Bei Weiterverwendung die Fundstelle verlinken, die Lizenz nennen und Änderungen kennzeichnen.</p>
 <button id="credit" data-credit={credit}>Quellenangabe kopieren</button></section>
