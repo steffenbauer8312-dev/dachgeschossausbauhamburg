@@ -48,6 +48,7 @@ const schema=[
 {sections.map(({id,heading,paragraphs,table,references,sketch,tool,rowIds,copyLine,printLines})=><section id={id}>
 <h2 id={id+'-titel'}>{heading}</h2>
 {paragraphs.map(p=><p>{p}</p>)}
+{page.fach?.id===id&&<p>{page.fach.before}<a class="underline" href={page.fach.href}>{page.fach.label}</a>{page.fach.after}</p>}
 {sketch && <PlanSkizze name={sketch} />}
 {tool && <Vergleichskosten mode={tool} />}
 {printLines && <div class="notizen">Notizen</div>}

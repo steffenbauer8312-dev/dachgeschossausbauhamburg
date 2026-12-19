@@ -1,5 +1,7 @@
 ---
 import { titelbilder, bildPfad } from '@/data/bilder';
+import lexDisplay from '@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url';
+import lexBody from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 interface Props {
   title: string;
   description: string;
@@ -14,6 +16,7 @@ const motiv = !ogImage && titelbilder[decodeURI(Astro.url.pathname).replace(/\/?
 const preview = ogImage || (motiv ? siteUrl + bildPfad(motiv, 1600) : siteUrl + '/logo.png');
 ---
 <meta charset="UTF-8" />
+{Astro.url.pathname.startsWith('/holzbau-lexikon/') && [lexDisplay,lexBody].map(href=><link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" href={href}/>)}
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <link rel="canonical" href={canonicalUrl} />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />

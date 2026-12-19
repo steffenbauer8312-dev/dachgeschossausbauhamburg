@@ -82,7 +82,7 @@ main .hero h1{color:white;font-size:clamp(5rem,7.7vw,9rem);line-height:.96;font-
 .story .linklist a{font-size:16px;padding:16px 0}
 #kontakt-formular{scroll-margin:20px;font-family:Inter,system-ui,sans-serif}
 :focus-visible{outline:3px solid #2489a3;outline-offset:4px}
-@media(max-width:1080px){
+@media(max-width:1240px){
 .mast nav{display:none}.mast nav.open{display:grid;position:absolute;top:100%;inset-inline:0;padding:28px 6%;background:#fffcf7;box-shadow:0 12px 20px #0001}
 .mast .phone,#toggle{display:block}.mast .action{margin-left:auto}
 #toggle{width:42px;height:44px;padding:7px}#toggle i{display:block;border-top:2px solid;margin:6px 0}

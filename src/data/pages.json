@@ -2236,7 +2236,14 @@
         "href": "/leistungen/dachgauben/#thema-41",
         "topic": "Dachgauben für Hamburger Wohnhäuser"
       }
-    ]
+    ],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Wie die zusätzliche Höhe entsteht, erkennen Sie im Schnitt der ",
+      "label": "Schleppgaube",
+      "after": ".",
+      "href": "/holzbau-lexikon/dachkonstruktionen/schleppgaube/"
+    }
   },
   "/leistungen/dachgeschossausbau/": {
     "title": "Maisonette oder eigene Dachwohnung in Hamburg?",
@@ -2480,7 +2487,14 @@
         "label": "Leistungsumfang vergleichen",
         "href": "/leistungen/"
       }
-    ]
+    ],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Die Lage der Pfetten zeigt der ",
+      "label": "dreifach stehende Pfettendachstuhl",
+      "after": " in der räumlichen Ansicht.",
+      "href": "/holzbau-lexikon/dachkonstruktionen/dreifach-stehender-pfettendachstuhl/"
+    }
   },
   "/leistungen/dachstuhl/dachstuhlsanierung/": {
     "h1": "Schäden am Dachstuhl in Hamburg instand setzen",
@@ -2565,7 +2579,14 @@
         "label": "Leistungsumfang vergleichen",
         "href": "/leistungen/"
       }
-    ]
+    ],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Wo die Sparren auf einem Längsholz aufliegen, zeigt das ",
+      "label": "Pfettendach im Modell",
+      "after": ".",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/"
+    }
   },
   "/leistungen/dachstuhl/dachstuhlverstärkung/": {
     "h1": "Dachstuhlverstärkung in Hamburg",
@@ -2725,7 +2746,14 @@
         "href": "/leistungen/dachstuhl/#thema-42",
         "topic": "Dachstuhlarbeiten in Hamburg"
       }
-    ]
+    ],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Den Weg der Kräfte im Sparrenpaar erklärt das ",
+      "label": "Sparrendach",
+      "after": " im Lexikon.",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sparrendach/"
+    }
   },
   "/leistungen/dachstuhl/kniestockerhöhung/": {
     "h1": "Kniestockerhöhung in Hamburg",
@@ -3702,7 +3730,14 @@
         "service": "Holzbau"
       }
     ],
-    "links": []
+    "links": [],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Wie zwei Hölzer ineinandergreifen, lässt sich am ",
+      "label": "geraden Zapfen",
+      "after": " nachvollziehen.",
+      "href": "/holzbau-lexikon/holzverbindungen/gerader-zapfen/"
+    }
   },
   "/leistungen/holzbau/ingenieurholzbau/": {
     "h1": "Große Spannweiten im Holzbau planen",
@@ -4203,7 +4238,14 @@
         "label": "Leistungsumfang vergleichen",
         "href": "/leistungen/"
       }
-    ]
+    ],
+    "fach": {
+      "id": "kapitel-1",
+      "before": "Den Übergang von der Dachfläche zur Rinne zeigt das ",
+      "label": "Traufdetail",
+      "after": ".",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/"
+    }
   },
   "/leistungen/instandsetzung/holzbalkendecke-sanieren/": {
     "h1": "Sanierung einer Holzbalkendecke in Hamburg",
@@ -4576,7 +4618,14 @@
         "href": "/projekte/#thema-49",
         "topic": "Planungsbeispiele für den Dachausbau in Hamburg"
       }
-    ]
+    ],
+    "fach": {
+      "id": "engpass",
+      "before": "Für die nutzbare Höhe über einer Treppe spielt beim ",
+      "label": "Kehlbalkendach",
+      "after": " auch die Lage der Querhölzer eine Rolle.",
+      "href": "/holzbau-lexikon/dachkonstruktionen/kehlbalkendach/"
+    }
   },
   "/prozess/": {
     "title": "Dachausbau in Hamburg – vom Erstgespräch zur Abnahme",
@@ -5354,7 +5403,14 @@
         "href": "/ratgeber/gauben/#thema-90",
         "topic": "Welche Gaube passt zu Ihrem Dach?"
       }
-    ]
+    ],
+    "fach": {
+      "id": "formen",
+      "before": "Die seitlichen Übergänge der ",
+      "label": "Fledermausgaube",
+      "after": " lassen sich im Modell von oben betrachten.",
+      "href": "/holzbau-lexikon/dachkonstruktionen/fledermausgaube/"
+    }
   },
   "/ratgeber/hitzeschutz/": {
     "title": "Hitzeschutz im Dachgeschoss – Fenster und Verschattung",

@@ -5,7 +5,7 @@ const entries=readdirSync('dist',{recursive:true}).map(s=>s.replaceAll('\\','/')
  if(/<meta[^>]+name="robots"[^>]+noindex/i.test(html))return [];
  const url=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
  if(!url||decodeURI(url)!==base+path.slice(0,-10))throw new Error('Canonical: '+path);
- const images = new Set(Array.from(html.matchAll(/<img\b[^>]*?\ssrc="(\/bilder\/[a-z0-9-]+\.webp)"/g), m => m[1]));
+ const images = new Set(Array.from(html.matchAll(/<img\b[^>]*?\ssrc="(\/(?:bilder|holzmodelle)\/[a-z0-9-]+\.webp)"/g), m => m[1]));
  const tags = Array.from(images, src => '<image:image><image:loc>'+new URL(src,base).href+'</image:loc></image:image>');
  return ['  <url><loc>'+url+'</loc>'+tags.join('')+'</url>'];
 });

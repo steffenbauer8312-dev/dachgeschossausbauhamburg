@@ -1,0 +1,94 @@
+.lex{padding:30px 0 90px;color:var(--ink);font-size:17px;line-height:1.68}
+.lex [hidden]{display:none!important}
+.lex nav,.lex .bar,.lex .slide,.lex .filters,.lex .compare{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.lex nav{font-size:14px;gap:10px;color:#62594f}
+.lex a:hover,.lex summary:hover{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.lex :focus-visible{outline:3px solid #aa4824;outline-offset:3px}
+.lex header{padding:clamp(26px,4vw,64px) 0}
+.lex h1{font-size:clamp(40px,5.6vw,86px);margin-bottom:20px;max-width:23ch}
+.lex h2{font-size:clamp(29px,2.7vw,44px);margin:38px 0 14px}
+.lex header p{max-width:66ch;font-size:clamp(18px,1.5vw,23px)}
+.catalogue,.reading,.duo,.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4%}
+.catalogue{align-items:center;grid-template-columns:1.2fr 1fr}
+.catalogue>a{text-align:center;font-size:14px}
+.catalogue img{width:100%;height:clamp(280px,29vw,430px);object-fit:contain}
+.catalogue nav{margin-top:32px;gap:18px;font-weight:650}
+.catalogue nav [aria-current]{color:var(--rust);border-bottom:2px solid}
+.lex .filters{border-block:1px solid var(--rule);padding:20px 0;align-items:end;margin-bottom:32px}
+.lex label,.lex button,.lex select,.lex input,.lex output,.lex .bar a{font-size:15px;font-weight:600;max-width:100%}
+.lex select,.lex button,.lex input[type=search],.lex .bar a{color:var(--ink);background:#fffcf7;padding:9px 14px;border:1px solid #958b80;border-radius:4px;min-height:44px}
+.lex input{accent-color:var(--rust)}
+.lex button:not(:disabled):hover,.lex .bar a:hover,.lex button.launch,.lex #compare{color:white;background:var(--ink);border-color:var(--ink)}
+.lex button:disabled{opacity:.55}
+.filters label{display:grid;gap:5px;flex:1;min-width:120px}
+.filters label:first-child{flex:2;min-width:220px}
+.filters output{align-self:center}
+.lexgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 3%}
+.lexgrid .lexitem{text-decoration:none}
+.lexitem img,.stage{background:var(--paper)}
+.lexitem img{width:100%;aspect-ratio:4/3;object-fit:contain;transition:background .2s}
+.lexitem:hover img{background:#eee5d7}
+.lexitem h2{font-size:clamp(26px,2vw,34px);margin:20px 0 10px}
+.lexitem p{color:#47534d;font-size:16px}
+.viewer{background:var(--paper);padding:clamp(12px,1.8vw,28px)}
+.viewer:is(.large,:fullscreen){overflow:auto;position:fixed;inset:0;z-index:2000}
+.stage{height:clamp(320px,47vw,610px);position:relative}
+.stage :is(img,canvas){width:100%;height:100%;object-fit:contain}
+.stage canvas{touch-action:none;cursor:grab}
+.stage span{position:absolute;transform:translate(-50%,-50%);background:var(--ink);color:white;pointer-events:none;padding:3px 7px;font-size:12px;max-width:136px}
+.viewer .full{margin-left:auto}
+.viewer .bar,.viewer .slide{gap:8px;margin:6px 0}
+.viewer .bar label{padding:7px 4px}
+.viewer .slide label{flex:1;display:flex;align-items:center;gap:8px;min-width:185px}
+.slide input{width:100%;min-width:50px}
+.viewer .info{margin-top:16px;font-weight:600}
+.viewer small,.lex figcaption{font-size:14px;color:#55554d}
+.lex .compare{margin:18px 0 26px}
+.lex table{table-layout:fixed;width:100%;font-size:15px;border-collapse:collapse}
+.lex :is(td,th){border-bottom:1px solid var(--rule);text-align:left;padding:12px;vertical-align:top}
+.lex th:first-child{width:21%}
+.duo{gap:16px}
+.duo .stage{height:clamp(270px,32vw,460px)}
+.duo>div{display:flex;flex-direction:column;justify-content:end}
+.duo>div>.viewer{flex:1}
+#second>a{position:absolute;transform:translateY(-100%);top:-5px;color:var(--rust)}
+#second{position:relative}
+.pair.duo{margin-top:64px}
+.reading{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:9%;border-top:1px solid var(--rule)}
+.reading p,.downloads p{max-width:72ch;margin-bottom:16px}
+.reading dt{font-weight:bold;font-size:14px;margin-top:16px}
+.reading dd{border-bottom:1px solid var(--rule);padding:6px 0 14px}
+.reading aside a,.downloads p a{display:block;color:#833519;text-decoration:underline;text-underline-offset:4px;padding-block:6px}
+.downloads p a{display:inline}
+.lex summary{font-weight:650;padding:16px 0;cursor:pointer}
+.lex details{border-bottom:1px solid var(--rule)}
+.plates{margin:26px 0}
+.plates figure:only-child{grid-column:1/-1}
+.plates img{width:100%;background:var(--paper)}
+.downloads{margin-top:54px;padding:clamp(20px,4vw,50px);background:var(--paper)}
+.downloads h2{margin-top:0}
+.downloads .bar{margin:24px 0}
+@media(max-width:980px){.lexgrid{grid-template-columns:1fr 1fr}.reading{gap:4%}}
+@media(max-width:760px){.catalogue,.reading,.pair.duo,.plates{grid-template-columns:minmax(0,1fr);gap:16px}.catalogue img{height:240px}.lexgrid{grid-template-columns:1fr;gap:28px}.lex select{width:100%}.lex .compare label{width:100%}.duo #second{margin-top:60px}.lex :is(th,td){padding:6px 3px;font-size:13px}.stage{height:310px}.lex .filters label{flex:1 1 43%}.lex .filters label:first-child{flex-basis:100%}.lex .filters label:has(#letter){min-width:64px}.viewer .slide label{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.lex *{transition:none}}
+@media print{.viewer .bar,.compare,.filters,.tools,.lex button{display:none!important}}
+
+
+.lex .viewer>.bar{min-height:48px}
+.lex .viewer select,.lex .compare select{width:auto;min-width:0}
+.lex .viewer .bar label,.lex #table label{display:inline-flex;align-items:center;gap:7px;min-height:44px}
+.lex input[type=checkbox]{width:18px;height:18px;padding:0}
+.lex input[type=range]{padding:0;height:40px}
+.lex .compare select{margin-left:10px}
+.lex .compare label{min-width:0}
+.lex .filters{min-height:110px}
+.lex .filters label{min-width:0}
+.lex .filters label:first-child{min-width:180px}
+.lex .filters select{min-width:0}
+.lex .filters input[type=search]{min-width:0}
+.lex .filters output{min-width:88px}
+.lex .viewer .bar>select{flex:1}
+.lex .viewer .bar>select.parts{min-width:min(100%,165px)}
+.lex .viewer .bar>select.views{min-width:min(100%,138px)}
+.lex .stage canvas:focus-visible{outline-offset:-3px}
+@media(max-width:760px){.lex .compare select{margin:8px 0 0;width:100%}.lex .filters label{min-width:95px}.lex .filters label:first-child{min-width:100%}.lex .filters{gap:7px}.lex .stage{height:clamp(280px,86vw,440px)}}

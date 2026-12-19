@@ -1,9 +1,9 @@
 ---
-const nav=[['Leistungen','/leistungen/'],['Kosten','/kosten/'],['Ablauf','/prozess/'],['Ratgeber','/ratgeber/'],['Über uns','/ueber-uns/']]
+const nav=[['Leistungen','/leistungen/'],['Kosten','/kosten/'],['Ablauf','/prozess/'],['Ratgeber','/ratgeber/'],['Lexikon','/holzbau-lexikon/'],['Über uns','/ueber-uns/']]
 ---
 <header class="mast"><div class="frame">
-<a class="brand" href="/" aria-label="Dachgeschossausbau Hamburg – Startseite"><svg width="51" height="43" viewBox="0 0 52 44" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M1 27 25 3l25 24M7 39V26l18-18 18 18v13M15 39V26h20v13M25 26v13M35 12V6h6v12"/></svg><span>Dachgeschossausbau<small>Hamburg</small></span></a>
-<nav id="menu" aria-label="Hauptmenü">{nav.map(([label,href])=><a href={href} aria-current={Astro.url.pathname===href?'page':undefined}>{label}</a>)}<a class="phone" href="tel:+4915216117439">0152 161 174 39</a></nav>
+<a class="brand" href="/" aria-label="Dachgeschossausbau Hamburg – Startseite"><svg width="51" height="43" viewBox="0 0 52 44" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M1 27 25 3l25 24M7 39V26l18-18 18 18v13M15 39V26h20v13M25 26v13M35 12V6h6v12"/></svg><span>Dachgeschossausbau <small>Hamburg</small></span></a>
+<nav id="menu" aria-label="Hauptmenü">{nav.map(([label,href])=><a href={href} aria-current={Astro.url.pathname===href?'page':href==='/holzbau-lexikon/'&&Astro.url.pathname.startsWith(href)?'location':undefined}>{label}</a>)}<a class="phone" href="tel:+4915216117439">0152 161 174 39</a></nav>
 <a href={Astro.url.pathname==='/'?'#kontakt-formular':'/kontakt/'} class="action">Projekt anfragen <span aria-hidden="true">↗</span></a>
 <button id="toggle" aria-expanded="false" aria-controls="menu" aria-label="Menü öffnen"><i></i><i></i></button>
 </div></header>

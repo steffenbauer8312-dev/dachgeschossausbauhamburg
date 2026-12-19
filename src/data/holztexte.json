@@ -1,0 +1,1607 @@
+{
+  "V01": {
+    "definition": "Schlitz und Zapfen verbinden zwei Rahmenhölzer über eine flache Zunge, die zwischen zwei offene Wangen des Gegenstücks passt.",
+    "sections": [
+      [
+        "Warum die Ecke von beiden Seiten anders aussieht",
+        "An der Außenkante des Rahmens wechseln drei Holzschichten einander ab. Dreht man die Ecke um eine Vierteldrehung, erkennt man, welches Stück den mittleren Streifen bildet. Die breiten Seitenflächen des Zapfens haben beidseitig Kontakt. Bei der einfacheren Ecküberblattung gibt es nur eine gemeinsame Blattfläche."
+      ],
+      [
+        "Offener Schlitz und geschlossenes Loch",
+        "Der Schlitz läuft bis zum freien Ende. Beim geraden Zapfen bleibt das Zapfenloch ringsum eingefasst."
+      ],
+      [
+        "Wie die Wangen die Ecke führen",
+        "Die beiden Schenkel richten sich im rechten Winkel aus. Die Wangen bieten große Leimflächen."
+      ],
+      [
+        "Woran eine schlecht passende Ecke auffällt",
+        "Bleibt zwischen den Schultern und der Stirn des Nachbarholzes ein Spalt, können die Wangen trotzdem schon eng anliegen. Das erklärt, warum sich die Eckform allein an der sichtbaren Außenkante nur unvollständig beurteilen lässt."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie unterscheidet sich der Scherzapfen?",
+        "Das geometrische Prinzip ist verwandt. Am First treffen zwei geneigte Sparren aufeinander. An der dargestellten Rahmenecke liegen die Schenkel rechtwinklig zueinander."
+      ],
+      [
+        "Hält die Ecke ohne Leim?",
+        "Die Wangen führen den Zapfen seitlich. In Fügerichtung kann er wieder herausgleiten. Im Möbelbau werden die gesägten oder gefrästen Kontaktflächen meist verleimt."
+      ]
+    ],
+    "use": "Fensterrahmen, Möbelrahmen",
+    "principle": "Offene Gabel mit Zapfen",
+    "aliases": [
+      "Corner bridle joint",
+      "Schlitz-und-Zapfen-Verbindung",
+      "offener Zapfen"
+    ],
+    "related": [
+      "V06",
+      "V08",
+      "V02"
+    ]
+  },
+  "V02": {
+    "definition": "Beim geraden Zapfen sitzt ein abgesetztes Holzende in einem passenden Zapfenloch. Im Modell endet das Loch innerhalb der Schwelle.",
+    "sections": [
+      [
+        "Wo der Stiel aufsteht",
+        "Der Stiel ist oberhalb des Zapfens breiter als die Öffnung. Die beiden Absätze heißen Schultern. Ihre Auflage erklärt, wie Druck vom stehenden ins liegende Holz gelangt. Die langen Seiten des Zapfens begrenzen dagegen die seitliche Bewegung. Ein kurzer Blick von unten zeigt die geschlossene Unterseite der Schwelle."
+      ],
+      [
+        "Warum der Zapfen unten verdeckt bleibt",
+        "Ein einzelner Zapfen greift in ein unten geschlossenes Loch. Eine zusätzliche Sicherung ist weggelassen."
+      ],
+      [
+        "Druck auf den Schultern",
+        "Der Zapfen führt den Stiel seitlich. Die Schultern liegen auf der Schwelle auf und übertragen Druck."
+      ],
+      [
+        "Zapfengrund und Schulter unterscheiden",
+        "Die Stirn des Zapfens liegt tief im Loch, die Schulter außen auf der Schwelle. Steht ein zu langer Zapfen bereits am Grund an, kann unter der Schulter eine Fuge bleiben. Aus der Einstecktiefe allein ergibt sich deshalb keine Aussage über die Auflage des Stiels."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist ein gerader Zapfen immer verdeckt?",
+        "Gerade beschreibt die Lage des Zapfens. Ob sein Ende sichtbar bleibt, hängt von der Tiefe des Lochs ab."
+      ],
+      [
+        "Was verhindert das Herausziehen?",
+        "Beim gezeigten gestemmten oder gefrästen Sackloch fehlt eine Quersicherung. Ein zusätzlicher Holznagel kann den Zapfen über das Gegenholz festhalten."
+      ]
+    ],
+    "use": "Stiel auf Schwelle, Pfostenanschluss",
+    "principle": "Seitliche Führung im Sackloch",
+    "aliases": [
+      "Blind mortise and tenon",
+      "Blindzapfen",
+      "Zapfenloch",
+      "Stielzapfen"
+    ],
+    "related": [
+      "V03",
+      "V04",
+      "V19"
+    ]
+  },
+  "V03": {
+    "definition": "Ein durchgesteckter Zapfen reicht durch die gesamte Dicke des Gegenholzes. Sein Hirnholz bleibt auf der Rückseite sichtbar.",
+    "sections": [
+      [
+        "Woher das Rechteck auf der Unterseite kommt",
+        "Folgen Sie dem Faserverlauf vom Stiel bis zur Rückseite des Querholzes. Dort erscheint die Stirn des gleichen Werkstücks. Ein Überstand betont den Aufbau eines Tischgestells. Eine bündig abgearbeitete Stirn lässt dagegen eine ebene Außenfläche entstehen. In beiden Fällen wird das Loch durchgehend gestemmt oder gefräst."
+      ],
+      [
+        "Bündiges Ende oder Überstand?",
+        "Das Zapfenloch durchdringt das Holz. Ein Überstand ist möglich, das Ende kann auch bündig sein. In der Ansicht von unten lässt sich das Zapfenende erkennen."
+      ],
+      [
+        "Führung durch die gesamte Holzdicke",
+        "Der Zapfen führt das Querholz über seine ganze Dicke. Das freie Ende kann als sichtbares Gestaltungsdetail dienen."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist der Überstand schon eine Sicherung?",
+        "Solange der Querschnitt gleich bleibt, kann das Ende durch die Öffnung zurückgleiten. Ein außerhalb sitzender Querkeil hätte eine andere Wirkung."
+      ],
+      [
+        "Wie unterscheidet sich die durchgestemmter Zapfen vom Sackloch?",
+        "Die seitlichen Kontaktflächen reichen hier bis zur Austrittsseite. Beim Sackloch bleibt dort eine geschlossene Holzschicht stehen."
+      ]
+    ],
+    "use": "Tischgestell, durchgezapftes Regal",
+    "principle": "Durchgehendes Zapfenloch",
+    "aliases": [
+      "Proud through tenon",
+      "durchgestemmter Zapfen",
+      "Durchsteckzapfen"
+    ],
+    "related": [
+      "V02",
+      "V19"
+    ]
+  },
+  "V04": {
+    "definition": "Ein Doppelzapfen teilt das Ende eines breiten Holzes in zwei parallele Zapfen mit jeweils eigenem Zapfenloch auf.",
+    "sections": [
+      [
+        "Der schmale Steg zwischen den Öffnungen",
+        "Beim Zusammenfügen trifft der mittlere Steg des Gegenholzes auf die Aussparung zwischen den Zapfen. Ein einzelnes breites Loch würde diesen Bereich vollständig entfernen. Der erhaltene Steg verlangt genaue Abstände beim Anreißen, Stemmen oder Fräsen. Weicht die Teilung ab, kann ein Zapfen bereits klemmen, während der andere noch Spiel hat."
+      ],
+      [
+        "Zwei Zapfen aus einem Werkstück",
+        "Beide Zapfen gehören zum selben Werkstück. Anders als bei zwei losen Dübeln laufen die Fasern des Stiels in die Zapfen weiter."
+      ],
+      [
+        "Welche Aufgabe hat der Mittelsteg?",
+        "Zwei Zapfen führen ein breites Holz. Zwischen den beiden Zapfenlöchern bleibt ein Steg stehen."
+      ]
+    ],
+    "faq": [
+      [
+        "Kann ein Doppelzapfen doppelt so viel tragen?",
+        "Die Zahl der Zapfen sagt wenig über die beanspruchten Flächen, die verbleibenden Holzquerschnitte oder die Passung aus."
+      ],
+      [
+        "Ist die Verbindung gegen Herausziehen gesperrt?",
+        "Die Flanken führen das Werkstück an zwei Stellen. In Richtung der parallelen Zapfen bleibt die Bewegung ohne weitere Sicherung möglich."
+      ]
+    ],
+    "use": "Breite Ständer, breite Rahmenhölzer",
+    "principle": "Zwei getrennte Eingriffe",
+    "aliases": [
+      "Twin mortise and tenon",
+      "Doppelzapfung",
+      "Zwillingszapfen"
+    ],
+    "related": [
+      "V02",
+      "V03",
+      "V19"
+    ]
+  },
+  "V05": {
+    "definition": "Ein Schrägzapfen verbindet eine geneigte Strebe mit einem zweiten Holz. Die Zapfenform berücksichtigt den Winkel zwischen den beiden Bauteilen.",
+    "sections": [
+      [
+        "Strebenachse und Schulter unterscheiden",
+        "In der Seitenansicht kreuzt die Strebenachse die Auflage schräg. Dadurch unterscheiden sich die Flanken des Zapfens. Für die Beurteilung einer Zeichnung sind der Winkel der Strebe, die Lage ihrer Schulter und die Öffnung des Gegenholzes gemeinsam entscheidend. Ein rechtwinkliger Zapfen, der im Bild lediglich gedreht wird, ergibt eine andere Fuge."
+      ],
+      [
+        "Lot und Neigung am Zapfen",
+        "Die Schulter liegt waagerecht. Eine Zapfenflanke verläuft lotrecht, die andere folgt der Strebe. Das Modell zeigt den unteren Anschluss der Strebe."
+      ],
+      [
+        "Seitliche Führung der Strebe",
+        "Beim Fügen gleitet der Zapfen in die Schwelle. Die beiden seitlichen Wände der Aufnahme begrenzen ein Ausweichen aus der Strebenebene."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist das ein Stirnversatz?",
+        "Beim Stirnversatz steht der Druckkontakt an der Stirn einer Ausnehmung im Vordergrund. Hier greift ein vorstehender Zapfen zwischen die seitlichen Wände eines Lochs."
+      ],
+      [
+        "Wo liegen die Grenzen der Führung?",
+        "Das gesägte Zapfenprofil und die gestemmte Aufnahme führen die Strebe quer. Die Sicherung gegen Abheben ist eine eigene Aufgabe."
+      ]
+    ],
+    "use": "Strebe an Rähm oder Schwelle",
+    "principle": "Geneigte Strebe im Zapfenloch",
+    "aliases": [
+      "Angled mortise and tenon",
+      "schräger Zapfen",
+      "Strebenzapfen"
+    ],
+    "related": [
+      "V16",
+      "V02",
+      "V06"
+    ]
+  },
+  "V06": {
+    "definition": "Ein Scherzapfen verbindet zwei geneigte Sparrenköpfe über einen offenen Schlitz und eine dazwischenliegende Zunge am First.",
+    "sections": [
+      [
+        "Was der Blick entlang des Firsts zeigt",
+        "Von der Seite wirken die Sparrenenden wie eine einfache Spitze. Erst schräg von oben wird die Teilung der Holzbreite sichtbar. Die beiden äußeren Wangen gehören zum selben Sparren. Sie umfassen das ausgesägte Mittelstück des anderen und begrenzen ein seitliches Ausweichen aus der Ebene des Gespärres."
+      ],
+      [
+        "Vom Rahmen zum geneigten Sparrenpaar",
+        "Wie bei Schlitz und Zapfen an einer Rahmenecke liegt die Zunge zwischen zwei Wangen. Der Winkel ergibt sich hier aus den Neigungen beider Dachflächen."
+      ],
+      [
+        "Was hält den First zusammen?",
+        "Der Scherzapfen führt die Sparrenköpfe seitlich. Ohne zusätzliche Sicherung kann die Zunge aus dem offenen Schlitz gleiten. Das Modell zeigt diesen Zustand ohne Holznagel."
+      ],
+      [
+        "Scherzapfen oder einfaches Blatt?",
+        "Beim einfachen Blatt bleibt auf jeder Seite des Stoßes nur eine Lage stehen. Beim Scherzapfen ergeben zwei äußere Wangen und eine mittlere Zunge drei Lagen. Gerade in der Ansicht von oben lässt sich dieser Unterschied auch an historischen Sparrenköpfen ablesen."
+      ]
+    ],
+    "faq": [
+      [
+        "Muss eine Firstpfette darunterliegen?",
+        "Ein Sparrenpaar kann sich am First gegenseitig abstützen. Beim Firststoß auf einer Pfette erhalten dagegen beide Enden ein eigenes Auflager."
+      ],
+      [
+        "Wozu dient der Holznagel bei historischen Beispielen?",
+        "Er durchquert die übereinanderliegenden Holzteile und hemmt das Öffnen des Knotens. Die genaue Wirkung hängt vom gesamten Anschluss ab."
+      ]
+    ],
+    "use": "Historischer Dachstuhl, Sparrenpaar",
+    "principle": "Verzahnung am Sparrenkopf",
+    "aliases": [
+      "Rafter bridle joint",
+      "Scherblatt am First",
+      "Firstzapfen"
+    ],
+    "related": [
+      "V01",
+      "D18",
+      "D01"
+    ]
+  },
+  "V07": {
+    "definition": "Bei der Kreuzüberblattung überlagern sich zwei durchlaufende Hölzer in einer Ebene. Beide besitzen an der Kreuzungsstelle eine Ausnehmung.",
+    "sections": [
+      [
+        "Wie sich die Kreuzung verschieben lässt",
+        "Eine Leiste liegt mit dem Boden ihrer Ausnehmung auf der anderen. Beim Versuch, sie in ihrer Ebene zu verschieben, treffen die Kanten auf die seitlichen Absätze. Senkrecht zur Ebene lässt sich das Kreuz dagegen öffnen. An einem Gitter hält deshalb die reine Passung die Leisten noch nicht in jeder Lage zusammen."
+      ],
+      [
+        "Vier Arme auf gleicher Höhe",
+        "Beide Hölzer laufen auf jeder Seite des Kreuzes weiter. Im gezeigten Beispiel ist jedes zur Hälfte ausgeklinkt."
+      ],
+      [
+        "Wie die Kreuzung ihre Lage hält",
+        "Zwei durchlaufende Hölzer kreuzen sich in einer Ebene. Die Ausnehmungen sichern die Lage der Kreuzung."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie erkennt man ein T-Blatt?",
+        "Am T endet eines der Hölzer. Bei einer Kreuzung lassen sich vier Arme über die gemeinsame Fläche hinaus verfolgen."
+      ],
+      [
+        "Welche Schwächung bleibt verborgen?",
+        "Unter der bündigen Oberfläche fehlt jedem Holz ein Teil seines Querschnitts. Bei der Herstellung mit Säge und Stechbeitel oder Fräse entstehen dort zwei innere Absätze."
+      ]
+    ],
+    "use": "Holzrahmen, Gitter, kreuzende Leisten",
+    "principle": "Formschluss an vier Flanken",
+    "aliases": [
+      "Cross half-lap",
+      "Kreuzblatt",
+      "kreuzweise Überblattung"
+    ],
+    "related": [
+      "V08",
+      "V09",
+      "V12"
+    ]
+  },
+  "V08": {
+    "definition": "Eine Ecküberblattung verbindet die ausgeklinkten Enden zweier Hölzer zu einer flachen Rahmenecke in L-Form.",
+    "sections": [
+      [
+        "Welche Fläche die Ecke zusammenhält",
+        "Die großflächige Fuge liegt parallel zur Rahmenfläche. An den beiden inneren Absätzen stoßen die Enden an das jeweils andere Holz. Das vereinfacht das Ausrichten eines Rahmens. Beim Öffnen senkrecht zur Fläche lösen sich beide Hälften ohne Hinterschneidung. Das unterscheidet die Ecke von einer Zinkung."
+      ],
+      [
+        "Die Öffnungsrichtung der Ecke",
+        "Beide Blätter liegen an einem Holzende. Gegen Abheben können zusätzliche Verbindungsmittel nötig sein."
+      ],
+      [
+        "Bündige Rahmenhöhe",
+        "Zwei Enden bilden eine rechtwinklige Ecke mit einheitlicher Bauteilhöhe."
+      ]
+    ],
+    "faq": [
+      [
+        "Was ist anders als bei Schlitz und Zapfen?",
+        "Beim gesägten oder gefrästen Eckblatt liegen zwei Lagen übereinander. Bei Schlitz und Zapfen umschließen zwei Wangen eine dritte Lage."
+      ],
+      [
+        "Warum ist eine bündige Ecke kein Beleg für festen Sitz?",
+        "Die Außenflächen können bereits fluchten, obwohl die Blattflächen innen nur teilweise aufliegen. Im Möbelrahmen beeinflusst diese Passung auch die Leimfuge."
+      ]
+    ],
+    "use": "Rahmenecke, Schwellenkranz",
+    "principle": "Überlagerung zweier Endblätter",
+    "aliases": [
+      "Corner half-lap",
+      "Eckblatt",
+      "überblattete Rahmenecke"
+    ],
+    "related": [
+      "V01",
+      "V07",
+      "V09"
+    ]
+  },
+  "V09": {
+    "definition": "Bei der geraden T-Überblattung greift das abgeflachte Ende eines Querholzes in die Ausnehmung eines durchlaufenden Holzes.",
+    "sections": [
+      [
+        "Warum der Mittelriegel seitlich geführt wird",
+        "Ein Mittelriegel teilt einen Rahmen in zwei Felder. Seine Breite entspricht hier dem Abstand der beiden seitlichen Absätze im Rahmenholz. Diese begrenzen eine Verschiebung entlang des Rahmens. In Richtung der Riegelachse fehlt dem geraden Blatt dagegen eine hinterschnittene Flanke."
+      ],
+      [
+        "T-Anschluss oder Längsstoß?",
+        "Der mittlere Riegel endet zwischen zwei Absätzen. Liegen beide Hölzer dagegen in einer Achse und überdecken sich ihre Enden, handelt es sich um einen Längsstoß."
+      ],
+      [
+        "Wozu dient der Mittelriegel?",
+        "Ein Querholz schließt mittig an ein durchlaufendes Holz an. Die Oberseiten bleiben bündig."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie viele Holzenden treffen aufeinander?",
+        "Nur der Riegel endet hier. Beim Eckblatt enden beide Hölzer, beim Kreuzblatt läuft auch der Riegel weiter."
+      ],
+      [
+        "Warum steht der Riegel manchmal vor?",
+        "Für die bündige Oberseite müssen die verbleibenden Dicken zusammenpassen. Die Tiefe der gesägten oder gefrästen Ausnehmungen beeinflusst zugleich die Auflage der Blattflächen."
+      ]
+    ],
+    "use": "Rahmen mit Mittelriegel, Sprossen",
+    "principle": "Einseitig endendes Blatt",
+    "aliases": [
+      "T half-lap",
+      "T-Blatt",
+      "T-Überblattung",
+      "gerade Überblattung"
+    ],
+    "related": [
+      "V07",
+      "V08",
+      "V12"
+    ]
+  },
+  "V10": {
+    "definition": "Die offene Schwalbenschwanzzinkung verbindet zwei Brettenden über trapezförmige Schwalben und passende Zinken. Die schrägen Flanken sperren die Ecke in einer Zugrichtung.",
+    "sections": [
+      [
+        "Warum sich die Ecke nur in einer Richtung öffnen lässt",
+        "Auf der Breitseite sehen die Schwalben außen breiter aus als an ihrer Wurzel. Ein Zug durch die engere Öffnung drückt die schrägen Flächen gegeneinander. Entlang der durchgehenden Fugen lässt sich die Ecke hingegen zusammenschieben. Bei einem Schubkasten macht es daher einen Unterschied, an welchem Brett die Schwalben sitzen."
+      ],
+      [
+        "Verzahnung am Brettende",
+        "Mehrere Schwalben greifen in passende Zinken. Einzelne Schwalbenschwanzzapfen im Fachwerk sehen anders aus."
+      ],
+      [
+        "Zugrichtung und Fügerichtung",
+        "Die schrägen Flanken hemmen das Auseinanderziehen in einer Richtung. In der anderen Richtung lassen sich die Bretter fügen."
+      ],
+      [
+        "Warum die Position der Schwalben zählt",
+        "Bei einem traditionell gezinkten Schubkasten liegen die Schwalben häufig an den Seitenbrettern. Beim Ziehen am Vorderstück greifen die schrägen Flanken der vorderen Zinken hinter die Schwalben. Eine senkrecht zur Seitenfläche verlaufende Fügebewegung bleibt dagegen möglich."
+      ]
+    ],
+    "faq": [
+      [
+        "Was bedeutet offene Zinkung?",
+        "An beiden Außenflächen ist Hirnholz des Nachbarbretts sichtbar. Bei einer halbverdeckten Ausführung bleibt etwa die Vorderfläche eines Schubkastens geschlossen."
+      ],
+      [
+        "Was unterscheidet sie vom Fingerzinken?",
+        "Dessen Flanken sind parallel. Der seitliche Hinterschnitt fehlt. Schwalben lassen sich von Hand sägen und ausstemmen oder mit passenden Profilfräsern erzeugen."
+      ]
+    ],
+    "use": "Schubladen, Kisten, Möbelkorpusse",
+    "principle": "Hinterschnittene Zinken",
+    "aliases": [
+      "Through dovetail joint",
+      "Schwalbenschwanzzinken",
+      "Schwalben und Zinken",
+      "offene Zinkung"
+    ],
+    "related": [
+      "V11",
+      "V09"
+    ]
+  },
+  "V11": {
+    "definition": "Fingerzinken sind ineinandergreifende rechteckige Vorsprünge zweier Brettenden. Sie bilden hier eine offene Kastenecke mit vielen parallelen Kontaktflächen.",
+    "sections": [
+      [
+        "Warum die Teilung der Finger so wichtig ist",
+        "Jeder Finger trifft auf eine Lücke im Nachbarbrett. Über die gesamte Brettbreite müssen die wiederholten Abstände übereinstimmen. Bereits eine kleine Abweichung im Raster einer Säge- oder Fräsvorrichtung kann am anderen Ende der Reihe deutlich sichtbar sein. Die langen Flanken bilden die wesentlichen Leimflächen."
+      ],
+      [
+        "Parallele Flanken und Leimfuge",
+        "Die Flanken sind parallel. Für die dauerhafte Verbindung werden die Teile üblicherweise verleimt. Die Keilzinkung zur Längsverbindung ist eine andere Form."
+      ],
+      [
+        "Wie sich die Kontaktfläche vergrößert",
+        "Mehrere rechteckige Finger vergrößern die Leimflächen einer Kastenecke und richten die Bretter zueinander aus."
+      ]
+    ],
+    "faq": [
+      [
+        "Kann sich eine unverleimte Ecke lösen?",
+        "Ja. Die Finger sperren seitliches Versetzen, besitzen aber keine Verbreiterung, die ein Herausziehen wie bei der Schwalbe hemmt."
+      ],
+      [
+        "Sind Fingerzinkung und Keilzinkung gleich?",
+        "Hier treffen rechteckige Finger an der Ecke aufeinander. Eine Keilzinkung kann Hölzer mit spitz zulaufenden Profilen in Längsrichtung verbinden."
+      ]
+    ],
+    "use": "Kisten, Schubkästen, Möbelbau",
+    "principle": "Parallelflankige Zinkung",
+    "aliases": [
+      "Box joint",
+      "Fingerzinkung",
+      "gerade Zinken",
+      "Kastenzinkung"
+    ],
+    "related": [
+      "V10",
+      "V08"
+    ]
+  },
+  "V12": {
+    "definition": "Das gerade Blatt ist ein Längsstoß, bei dem zwei abgesetzte Balkenenden flach übereinandergreifen und gemeinsam die ursprüngliche Höhe ergänzen.",
+    "sections": [
+      [
+        "Was passiert bei Druck und Zug?",
+        "Stellen Sie sich vor, beide Balken werden entlang ihrer Achse zusammengeschoben. Die Stirn des oberen Blatts trifft auf den Absatz am unteren, am anderen Ende gilt das Umgekehrte. Bei einem Zug öffnen sich diese Kontakte. Der gerade Verlauf der Fuge bietet dem Auseinandergleiten dann keinen Haken."
+      ],
+      [
+        "Die horizontale Fuge im Längsschnitt",
+        "Die gemeinsame Blattfläche verläuft parallel zur Balkenoberseite. Für einen Zuganschluss genügt die gerade Form allein nicht."
+      ],
+      [
+        "Druckkontakt an den Schultern",
+        "Die Enden zweier Hölzer überdecken sich in Längsrichtung. Die Schultern können Längsdruck übertragen."
+      ]
+    ],
+    "faq": [
+      [
+        "Woran erkennt man die Verbindung von außen?",
+        "In der Seitenansicht läuft eine waagerechte Fuge zwischen zwei Absätzen. Die Draufsicht allein kann einen Teil der Überdeckung verbergen."
+      ],
+      [
+        "Ist eine verlängerte Schwelle wie ein durchgehender Balken zu behandeln?",
+        "Die Fasern enden am Stoß. Die gesägte oder gefräste Überdeckung ersetzt keine durchlaufenden Fasern. Auflager, Lasten und Sicherung sind entscheidend."
+      ]
+    ],
+    "use": "Verlängerung von Schwellen, Reparaturstoß",
+    "principle": "Längsdruck über Endabsätze",
+    "aliases": [
+      "Straight half-lap splice",
+      "gerades liegendes Blatt",
+      "Längsblatt"
+    ],
+    "related": [
+      "V13",
+      "V14",
+      "V09"
+    ]
+  },
+  "V13": {
+    "definition": "Ein schräges Blatt verbindet zwei Balken in Längsrichtung über eine geneigte Fuge. Die beiden Enden verjüngen sich gegensinnig.",
+    "sections": [
+      [
+        "Wie die Fuge die Kraftrichtung beeinflusst",
+        "Ein Druck entlang der Balkenachse wirkt schräg auf die Blattfläche. Ein Anteil presst die Flächen zusammen, ein anderer wirkt entlang der Neigung. Die Kontaktverhältnisse an den Absätzen sind deshalb ebenso wichtig wie die Länge des Blatts. Das zeigt sich besonders bei einer Ergänzung am Ende einer historischen Schwelle."
+      ],
+      [
+        "Resthöhe an den Enden",
+        "Die Blattfläche ist durchgehend geneigt. Die Enden behalten eine Resthöhe. In der Mitte fehlt der Rücksprung des Hakenblatts."
+      ],
+      [
+        "Schrägfläche und Absätze",
+        "Am ergänzten Balkenende verteilt sich der Kontakt über die geneigte Blattfläche. Die Absätze begrenzen die Überdeckung."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist eine lange Fuge automatisch besser?",
+        "Eine größere geometrische Fläche trägt nur dort, wo die Hölzer wirklich anliegen. Auch die verbleibende Holzstärke und die Sicherung gegen Ausweichen spielen mit."
+      ],
+      [
+        "Woran erkennt man ein Hakenblatt?",
+        "Im Längsschnitt zeigt sich dort ein gegenläufiger Absatz innerhalb der Fuge. Die hier gesägte Schräge hat keinen solchen Eingriff gegen Längszug."
+      ]
+    ],
+    "use": "Reparatur an Schwellen, Rähmen oder Pfetten",
+    "principle": "Geneigte Überdeckung",
+    "aliases": [
+      "Splayed scarf joint",
+      "Schrägblatt",
+      "schräger Blattstoß"
+    ],
+    "related": [
+      "V12",
+      "V14",
+      "V15"
+    ]
+  },
+  "V14": {
+    "definition": "Beim Hakenblatt greift ein rückspringender Absatz eines Balkenendes hinter den des Gegenstücks. Dadurch kann sich der Längsstoß einem Zug entlang der Balkenachse widersetzen.",
+    "sections": [
+      [
+        "Die entscheidende Stelle liegt in der Mitte",
+        "Verfolgen Sie die Fuge von einem Ende zum anderen. In der Mitte wechseln die beiden Blätter ihre Dicke. Werden die Balken auseinandergezogen, drücken die inneren Hakenflächen gegeneinander. An den schmalen Bereichen hinter dem Haken muss das Holz die Wirkung weitertragen. Ein tieferer Einschnitt lässt dort weniger Material stehen."
+      ],
+      [
+        "Welche Sicherung fehlt im Modell?",
+        "Zwei waagerechte Flächen sind in der Mitte gegeneinander abgestuft. Die Sicherung gegen seitliches Verschieben ist nicht dargestellt."
+      ],
+      [
+        "Wirkung der Hakenflächen",
+        "Der Rücksprung in der Fuge hemmt das Auseinanderziehen in Balkenrichtung, solange beide Teile im Eingriff bleiben."
+      ]
+    ],
+    "faq": [
+      [
+        "Warum kann man das Blatt trotzdem öffnen?",
+        "Die Haken wirken nur in ihrer Eingriffsebene. Das Abheben eines Blatts hebt den Formschluss auf. Eine Sicherung quer zur Fuge erfüllt daher eine andere Aufgabe."
+      ],
+      [
+        "Wie entsteht der Haken?",
+        "Die gegensinnigen Absätze werden beim Abbund zum Beispiel gesägt und mit dem Stechbeitel ausgearbeitet. Beim geraden Blatt fehlt dieser zusätzliche Absatz."
+      ]
+    ],
+    "use": "Historische Schwellen, Rähme und Pfetten",
+    "principle": "Formschluss am Rücksprung",
+    "aliases": [
+      "Hooked half-lap scarf",
+      "gerades Hakenblatt",
+      "Hakenstoß"
+    ],
+    "related": [
+      "V12",
+      "V13",
+      "V15"
+    ]
+  },
+  "V15": {
+    "definition": "Das französische Schloss ist ein traditioneller Holzstoß zur Balkenverlängerung. Bei der gezeigten Variante verspannen zwei gegenläufige Keile die ineinandergreifenden Enden.",
+    "sections": [
+      [
+        "Warum der Stoß aus vier Teilen besteht",
+        "Die beiden Balken geben den Verlauf der Fuge vor. Zwischen ihren Absätzen bleibt Platz für ein Keilpaar. Verschieben sich die Keile gegeneinander, verändert sich ihre gemeinsame wirksame Breite. So können sie Spiel zwischen den Kontaktflächen ausgleichen. Die Zungen an den Enden übernehmen eine eigene Führungsaufgabe."
+      ],
+      [
+        "Zungen und Keilöffnung",
+        "An den Balkenenden sitzen kurze Zungen. Zwei Keile greifen von entgegengesetzten Seiten in die Öffnung am Stoß. Die historische Benennung variiert je nach Konstruktion und Region."
+      ],
+      [
+        "Wie die Gegenkeile verspannen",
+        "Die Gegenkeile verspannen die abgesetzten Hölzer. Die kurzen Zungen an den Enden führen sie seitlich."
+      ],
+      [
+        "Was beim Öffnen zuerst frei wird",
+        "Beobachten Sie zuerst die beiden Keile in der Mitte. In der Explosionsfolge wandern sie seitlich aus dem Stoß. Erst dann trennen sich die Balken. Beim Schließen bewegt sich das Keilpaar zuletzt. Die Darstellung erklärt die Reihenfolge der Bauteile, ohne eine Montageabfolge für ein belastetes Tragwerk vorzugeben."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie unterscheidet sich das Schloss vom Hakenblatt?",
+        "Beim einfachen Hakenblatt greifen zwei feste Rücksprünge unmittelbar ineinander. Hier gehören gesondert ausgearbeitete Keile zum Schließprinzip."
+      ],
+      [
+        "Ist jedes historische Schloss gleich aufgebaut?",
+        "Nein. Gerade oder geneigte Fugen, seitliche Führungen und Keile variieren. Bei einer Bestandsaufnahme sind der gesägte Fugenverlauf und die Lage der Keilöffnungen aussagekräftiger als der überlieferte Name."
+      ]
+    ],
+    "use": "Historische Balkenverlängerung, Restaurierung",
+    "principle": "Verzahnung mit Gegenkeilen",
+    "aliases": [
+      "Splayed, tabled and keyed scarf",
+      "französischer Schlossstoß",
+      "Schlossverbindung mit Gegenkeilen"
+    ],
+    "related": [
+      "V14",
+      "V13"
+    ]
+  },
+  "V16": {
+    "definition": "Der Stirnversatz ist ein Anschluss für eine Druckstrebe. Das vordere Ende der Strebe trifft auf eine steile Gegenfläche im aufnehmenden Holz.",
+    "sections": [
+      [
+        "Was mit Vorholz gemeint ist",
+        "Zwischen der vorderen Versatzfläche und dem freien Balkenende bleibt ein Stück Holz stehen. Es muss den eingeleiteten Kraftanteil im Balken weitergeben. Bei einer Zeichnung ist dieser Abstand leicht mit der Länge der flachen Auflage unter der Strebe zu verwechseln. Beide Strecken liegen auf verschiedenen Seiten der Stirnfläche."
+      ],
+      [
+        "Vorholz und Sohle unterscheiden",
+        "Eine steile Stirnfläche trifft auf eine flache Sohle. Das Holz vor dem Einschnitt heißt Vorholz. Die Sicherung gegen Abheben ist ausgelassen."
+      ],
+      [
+        "Wo die Strebe Druck überträgt",
+        "Die Druckstrebe stützt sich mit ihrer Stirn an der vorderen Fläche des Einschnitts ab und überträgt Kraft auf die Schwelle."
+      ]
+    ],
+    "faq": [
+      [
+        "Wo liegt der Unterschied zur Kerve?",
+        "Beim dargestellten Versatz liegt der ausgearbeitete Sitz in der Schwelle. Bei der Sparrenkerve ist das geneigte Holz ausgeklinkt."
+      ],
+      [
+        "Kann die Strebe auch auf Zug wirken?",
+        "Wenn sich die Stirn vom Gegenholz entfernt, entfällt der Druckkontakt. Ein gesägter oder gefräster Versatz allein liefert dann keinen Zuganschluss."
+      ]
+    ],
+    "use": "Strebenfuß, traditionelles Binderdreieck",
+    "principle": "Druckkontakt an der Stirn",
+    "aliases": [
+      "Single front notch joint",
+      "einfacher Versatz",
+      "Stirnversatz mit Vorholz"
+    ],
+    "related": [
+      "V17",
+      "V05",
+      "V18"
+    ]
+  },
+  "V17": {
+    "definition": "Der Doppelversatz kombiniert einen vorderen Stirnversatz mit einem hinteren Fersenversatz am selben Strebenende.",
+    "sections": [
+      [
+        "Wenn nur eine Fläche trägt",
+        "In der Seitenansicht liegen die beiden Absätze hintereinander. Bei einer kleinen Abweichung im Abbund kann die Strebe vorn bereits anliegen und hinten noch eine Fuge zeigen. Zunächst gelangt die Kraft dann vor allem über den anliegenden Bereich in den Balken. Beide Kontaktstellen müssen daher in ihrem Zusammenspiel betrachtet werden."
+      ],
+      [
+        "Tiefen der beiden Einschnitte",
+        "Im Modell liegt der hintere Einschnitt tiefer. Aus der Zahl der Einschnitte lässt sich keine Verdopplung der Tragfähigkeit ableiten."
+      ],
+      [
+        "Kontakt an Stirn und Ferse",
+        "Stirn- und Fersenversatz bieten zwei Kontaktbereiche für eine Druckstrebe. Das Zusammenwirken hängt von der Passung ab."
+      ],
+      [
+        "Woran sich ein ungleichmäßiger Sitz zeigt",
+        "Bleibt unter derselben Belastung an einer der beiden Stirnflächen ein sichtbarer Spalt, kann dort noch kein Druck übertragen werden. Das Modell zeigt die idealisierte Passung. Ob beide Flächen tatsächlich tragen, lässt sich an der äußeren Kontur des Strebenfußes allein nicht erkennen."
+      ]
+    ],
+    "faq": [
+      [
+        "Woran erkenne ich die Ferse?",
+        "Sie liegt am rückwärtigen Ende des Strebenfußes. Der zweite Einschnitt gehört noch zur selben Strebe und wird manchmal irrtümlich als eigener Zapfen gelesen."
+      ],
+      [
+        "Was ist aufwendiger als beim Stirnversatz?",
+        "Beim Sägen und Ausarbeiten der beiden Sitze müssen ihre Abstände und Neigungen zueinander passen. Auch der Doppelversatz braucht für abhebende Kräfte eine gesonderte Lösung."
+      ]
+    ],
+    "use": "Strebenanschluss an einen Binderbalken",
+    "principle": "Zwei gestaffelte Druckkontakte",
+    "aliases": [
+      "Double step joint",
+      "doppelter Versatz",
+      "Stirn- und Fersenversatz"
+    ],
+    "related": [
+      "V16",
+      "V05"
+    ]
+  },
+  "V18": {
+    "definition": "Eine Kerve ist die Ausnehmung an der Unterseite eines Sparrens, mit der er auf einer Pfette aufsitzt. Sie gehört zum Sparren und ist nur ein Teil seines Anschlusses.",
+    "sections": [
+      [
+        "Wo die Dachneigung im Holz sichtbar wird",
+        "Die Sparrenunterkante läuft schräg, die Oberseite der Pfette im Beispiel waagerecht. Die Kerve bringt beide Flächen zusammen. Im seitlichen Schnitt erkennt man den Sitz, im Blick längs der Pfette die Breite des Sparrens. Erst beide Ansichten zusammen erklären die Kontaktfläche."
+      ],
+      [
+        "Welches Holz ist ausgeklinkt?",
+        "Die Ausnehmung befindet sich im Sparren. Der Stirnversatz zeigt dagegen einen Einschnitt im waagerechten Holz. Der verbleibende Querschnitt ist zu prüfen."
+      ],
+      [
+        "Sitz und Absatz am Sparren",
+        "Die waagerechte Schnittfläche des Sparrens liegt auf der Oberseite der Pfette auf. Der Absatz legt seine Position fest."
+      ]
+    ],
+    "faq": [
+      [
+        "Muss eine Kerve am Sparrenfuß liegen?",
+        "Auch über einer Mittelpfette kann ein Sparren eine Kerve haben. Der Sparrenfuß bezeichnet dagegen das untere Ende des Sparrens mit seinem gesamten Anschluss."
+      ],
+      [
+        "Hält die Kerve den Sparren bei Windsog fest?",
+        "Der gesägte oder gefräste Sitz kann sich bei einer Bewegung nach oben lösen. Die Verankerung gegen abhebende Kräfte ist gesondert zu beurteilen."
+      ]
+    ],
+    "use": "Sparren auf Fuß- oder Mittelpfette",
+    "principle": "Auflagerdruck am Sparrensitz",
+    "aliases": [
+      "Birdsmouth cut",
+      "Sparrenkerve",
+      "Kervenschnitt",
+      "Aufkervung"
+    ],
+    "related": [
+      "D17",
+      "D02",
+      "V16"
+    ]
+  },
+  "V19": {
+    "definition": "Bei einer Holznagelverbindung durchquert ein hölzerner Stift die Fuge. Hier verbindet er die Wände eines Zapfenlochs mit dem dazwischenliegenden Zapfen.",
+    "sections": [
+      [
+        "Warum der Stift quer zum Zapfen liegt",
+        "Die Öffnungsbewegung des Zapfens verläuft quer zur Nagelachse. Bei einem Ausziehversuch drückt die Wand der Bohrung im Zapfen auf den Nagel. Die beiden äußeren Holzbereiche stützen ihn auf der Gegenseite. Damit werden Passung und Holz um das Bohrloch Teil der Kraftübertragung."
+      ],
+      [
+        "Bohrungsachse im Modell",
+        "Dargestellt ist ein runder Holznagel in fluchtenden Bohrungen. Ein absichtlich versetztes Bohrloch zum Vorziehen ist nicht modelliert."
+      ],
+      [
+        "Wie der Nagel den Zapfen hält",
+        "Ein quer eingesetzter Holznagel durchdringt das aufnehmende Holz und den Zapfen. Er sichert den Zapfen gegen Herausziehen."
+      ],
+      [
+        "Warum der Nagel im Modell zuerst ausfährt",
+        "Die Teile lassen sich entlang der Zapfenachse erst trennen, wenn der Nagel die Fuge freigibt. Deshalb fährt der Stift in der Animation quer zum Stiel heraus. Beim Zusammenfügen trifft er erst zuletzt auf die nun fluchtenden Bohrungen."
+      ]
+    ],
+    "faq": [
+      [
+        "Was unterscheidet den Nagel von einem losen Dübel?",
+        "Der Zapfen gehört bereits zum Stiel. Der Nagel kreuzt ihn als zusätzliche Sicherung. Ein loser Dübel kann selbst das verbindende Element zwischen zwei einzelnen Bohrungen sein."
+      ],
+      [
+        "Ist an jedem Nagel eine Vorspannung erkennbar?",
+        "Aus den sichtbaren Stirnenden lässt sich der Verlauf der Bohrungen im Inneren kaum bestimmen. Das Modell zeigt eine gemeinsame Bohrungsachse ohne Versatz."
+      ]
+    ],
+    "use": "Fachwerk, Stielanschlüsse, historischer Holzbau",
+    "principle": "Quersicherung durch Holznagel",
+    "aliases": [
+      "Pegged mortise and tenon",
+      "Holznagel",
+      "vernagelter Zapfen",
+      "Holzstift"
+    ],
+    "related": [
+      "V02",
+      "V03",
+      "V06"
+    ]
+  },
+  "V20": {
+    "definition": "Bei Nut und Feder greift ein schmaler Vorsprung an der Längskante eines Brettes in eine passende Vertiefung des nächsten Brettes.",
+    "sections": [
+      [
+        "Was zwei Dielen auf gleicher Höhe hält",
+        "Blickt man auf die Stirnseiten, liegt die Feder zwischen der oberen und der unteren Nutwange. Bei einer Bewegung senkrecht zur Brettfläche kommt sie an einer Wange zur Anlage. Entlang der Nut können die Bretter dagegen gegeneinander gleiten. Das erklärt den Unterschied zwischen einer geführten Kante und einer fest verbundenen Fläche."
+      ],
+      [
+        "Angehobelte oder lose Feder?",
+        "Die Feder ist hier Teil des Bretts. Eine lose Feder würde zwei genutete Kanten verbinden. Das Profil allein gewährleistet keine Wasserdichtheit."
+      ],
+      [
+        "Versatz an der Brettkante",
+        "Die Feder greift längs in die Nut und begrenzt den Höhenversatz benachbarter Bretter."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie wird die Feder hergestellt?",
+        "Beim Profilhobeln oder Fräsen der Brettkante bleibt ein Streifen des ursprünglichen Holzes stehen. Bei zwei genuteten Brettern lässt sich stattdessen eine gesonderte Leiste einsetzen."
+      ],
+      [
+        "Kann sich eine geschlossene Fuge wieder öffnen?",
+        "Verändert sich die Brettbreite mit der Holzfeuchte, kann die Fuge sichtbar werden. Die seitliche Führung ersetzt weder eine geeignete Befestigung noch eine Abdichtung."
+      ]
+    ],
+    "use": "Dielen, Profilbretter, Schalung",
+    "principle": "Durchgehende Kantenführung",
+    "aliases": [
+      "Tongue and groove",
+      "Spundung",
+      "Profilbrett",
+      "Spundbrett"
+    ],
+    "related": [
+      "V01",
+      "V11"
+    ]
+  },
+  "D01": {
+    "definition": "Ein Sparrendach trägt über gegenüberliegende Sparrenpaare, die sich am First gegenseitig stützen. Im klassischen Gespärre schließt ein Dachbalken das Dreieck unten.",
+    "sections": [
+      [
+        "Warum die Fußpunkte zusammengehören",
+        "Die Lasten der Dachfläche gelangen über die schrägen Sparren zu den beiden Außenwänden. Unter Eigengewicht drängen die Sparrenfüße dabei nach außen. Der untere Zugverband hält sie zusammen. Fehlt im Dachraum eine mittlere Stützenreihe, bleibt die Fläche gut nutzbar. Die Verbindung an den Fußpunkten bleibt für die Wirkung des Dreiecks entscheidend."
+      ],
+      [
+        "Wo sich die Sparren treffen",
+        "Die Sparren stützen sich am First gegeneinander. Windrispen und die Ausbildung der Fußpunkte sind ausgeblendet."
+      ],
+      [
+        "Wie der Dachbalken das Dreieck schließt",
+        "Zwei Sparren und der untere Dachbalken bilden ein Dreieck. Der zugfeste untere Abschluss nimmt die horizontalen Kräfte am Fuß auf."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist ein Satteldach immer ein Sparrendach?",
+        "Das Satteldach beschreibt den Umriss. Unter denselben zwei Dachflächen können die Sparren auch auf längs verlaufenden Pfetten liegen."
+      ],
+      [
+        "Warum sind größere Öffnungen ein besonderes Thema?",
+        "Eine Öffnung kann einen Sparren und damit eine Seite des tragenden Dreiecks unterbrechen. Wie die Lasten um die Öffnung herumgeführt werden, ist eigens zu untersuchen."
+      ]
+    ],
+    "use": "Steile Dächer mit freiem Dachraum",
+    "principle": "Geschlossenes Sparrendreieck",
+    "aliases": [
+      "Coupled rafter roof",
+      "Sparrengespärre",
+      "Gespärre"
+    ],
+    "related": [
+      "D02",
+      "D03",
+      "V06"
+    ]
+  },
+  "D02": {
+    "definition": "Beim Pfettendach liegen Sparren auf längs zum Dach verlaufenden Trägern, den Pfetten. Diese leiten Lasten zu Stützen, Wänden oder Bindern weiter.",
+    "sections": [
+      [
+        "Vom Sparren zur tragenden Wand",
+        "Wählen Sie einen Sparren zwischen zwei Stützen aus. Sein oberes Ende liegt auf der Firstpfette, obwohl dort kein Pfosten direkt daruntersteht. Die Pfette überbrückt den Abstand zur nächsten Unterstützung. Darum können die Stützen in größeren Abständen als die Sparren stehen. Im Grundriss kommt es darauf an, wo unter den einzelnen Stützen tragfähige Bauteile folgen."
+      ],
+      [
+        "Welche Pfetten sind zu sehen?",
+        "Die dargestellte Variante hat Fußpfetten und eine Firstpfette auf einer Stützenreihe. Das dreifach stehende Pfettendach ergänzt zwei Mittelpfetten."
+      ],
+      [
+        "Von der Dachfläche zu den Stützen",
+        "Die Sparren geben Dachlasten an längs verlaufende Pfetten ab. Stützen führen die Lasten der Firstpfette nach unten weiter."
+      ]
+    ],
+    "faq": [
+      [
+        "Müssen gegenüberliegende Sparren paarweise stehen?",
+        "Bei jeweils eigener Auflage auf der Pfette ist das für das Grundprinzip nicht erforderlich. Ein Sparrendach lebt dagegen vom zusammenwirkenden Paar."
+      ],
+      [
+        "Braucht jedes Pfettendach Stützen mitten im Raum?",
+        "Auch tragende Wände oder Binder können Pfetten unterstützen. Entscheidend für die Raumnutzung ist die konkrete Lage dieser Auflager."
+      ]
+    ],
+    "use": "Dach mit tragender Mittelachse",
+    "principle": "Sparren auf Längsträgern",
+    "aliases": [
+      "Purlin roof with ridge posts",
+      "Pfettendachstuhl",
+      "Dach mit Firstpfette"
+    ],
+    "related": [
+      "D01",
+      "D16",
+      "D18"
+    ]
+  },
+  "D03": {
+    "definition": "Das Kehlbalkendach ist ein Sparrendach mit einem zusätzlichen waagerechten Holz zwischen den beiden Sparren eines Gespärres.",
+    "sections": [
+      [
+        "Warum der Balken über dem Raum liegt",
+        "Der Kehlbalken verbindet zwei Punkte zwischen First und Fuß. Bei symmetrischer Belastung kann er die nach innen gerichtete Verformung der Sparren begrenzen. Seine Lage bestimmt zugleich, wo unter dem Dach eine Decke entstehen kann und wie viel Höhe im Spitzboden bleibt. Eine Belastung als Fußboden stellt weitere Anforderungen an den Balken."
+      ],
+      [
+        "Wiederholung im Gespärre",
+        "In jedem Gespärre liegt ein Kehlbalken über dem unteren Dachbalken. Die gezeigte Form kommt ohne Stuhlsäulen aus."
+      ],
+      [
+        "Kehlbalken unter wechselnder Last",
+        "Ein waagerechter Kehlbalken verbindet zwei Sparren und stützt sie gegeneinander ab. Seine Beanspruchung hängt vom Lastfall ab."
+      ],
+      [
+        "Welche Fläche sich als Spitzboden anbietet",
+        "Eine niedrige Kehlbalkenlage vergrößert den Raum darüber und begrenzt zugleich die Kopfhöhe darunter. Eine in der Zeichnung durchlaufende waagerechte Linie sagt noch nichts darüber aus, ob der Bereich begehbar ist oder als Lager genutzt werden kann."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist ein Kehlbalken immer ein Druckstab?",
+        "Die Kräfte ändern sich mit Belastung, Lagerung und Aussteifung. Auch Zug oder zusätzliche Biegung können für die Beurteilung wichtig werden."
+      ],
+      [
+        "Was unterscheidet ihn von einer Pfette?",
+        "Ein Kehlbalken verläuft quer zum First zwischen zwei Sparren. Eine Pfette läuft in Gebäudelängsrichtung und unterstützt mehrere Sparren nacheinander."
+      ]
+    ],
+    "use": "Sparrendächer mit längeren Sparren",
+    "principle": "Gegenseitige Abstützung der Sparren",
+    "aliases": [
+      "Collar beam roof",
+      "Kehlbalkenlage",
+      "Sparrendach mit Kehlbalken"
+    ],
+    "related": [
+      "D01",
+      "D04",
+      "D05"
+    ]
+  },
+  "D04": {
+    "definition": "Ein stehender Stuhl ist eine innere Stützkonstruktion mit aufrechten Stuhlsäulen. Im gezeigten Kehlbalkendach tragen zwei Säulenreihen die Längshölzer unter den Kehlbalken.",
+    "sections": [
+      [
+        "Warum zwei Reihen einen zweifachen Stuhl ergeben",
+        "Schauen Sie vom Giebel in den Dachraum. Links und rechts steht je eine Reihe von Säulen. Entlang jeder Reihe verbindet ein Rähm die Köpfe und nimmt Lasten an mehreren Stellen auf. Die einzelnen Stützen konzentrieren diese Lasten auf ihre Fußpunkte. Dort entscheidet der Aufbau des Geschosses darunter über die weitere Lastabtragung."
+      ],
+      [
+        "Kopfbänder unter dem Rähm",
+        "Der Stuhl steht hier unter der Kehlbalkenlage. Die kurzen schrägen Kopfbänder verbinden die Stützen mit dem Rähm."
+      ],
+      [
+        "Lastweg über die Stuhlsäulen",
+        "Zwei Längshölzer unterstützen die Kehlbalken. Senkrechte Stuhlsäulen geben die Lasten an die darunterliegende Konstruktion ab."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist ein stehender Stuhl dasselbe wie ein Pfettendach?",
+        "Stehend beschreibt die Säulenstellung. Ein Stuhl kann Kehlbalken unterstützen oder Pfetten tragen. Für die Zuordnung zählt, welches Holz unmittelbar auf dem Längsträger liegt."
+      ],
+      [
+        "Was bedeutet das für den Ausbau?",
+        "Die Stützen können sich in Trennwände einfügen. Bei offenen Grundrissen beschränken sie die Lage von Türen, Treppen und Durchgängen."
+      ]
+    ],
+    "use": "Historisches Kehlbalkendach mit Stützenreihen",
+    "principle": "Aufrechte Stuhlsäulen",
+    "aliases": [
+      "Double standing roof frame",
+      "stehender Dachstuhl",
+      "Stuhlsäule"
+    ],
+    "related": [
+      "D05",
+      "D16",
+      "D03"
+    ]
+  },
+  "D05": {
+    "definition": "Beim liegenden Stuhl neigen sich die Stuhlsäulen zur Dachmitte. Ihre Füße liegen weit außen, während die Köpfe unter der Dachschräge näher zusammenrücken.",
+    "sections": [
+      [
+        "Wie die Raummitte frei bleibt",
+        "Im Querschnitt bilden die beiden schrägen Stuhlsäulen und der Spannriegel einen Rahmen. Die Längshölzer tragen Lasten aus der Kehlbalkenlage zu diesem Rahmen. Durch die Neigung der Säulen entstehen auch waagerechte Kräfte. Für historische Dächer über Sälen war die Lage der Fußpunkte günstig, weil mittige Stützen auf der Saaldecke vermieden werden konnten."
+      ],
+      [
+        "Welche Aufgabe hat der Spannriegel?",
+        "Die Stuhlsäulen stehen dicht unter den Sparren. Ein Spannriegel verbindet ihre Köpfe. Die Längsaussteifung ist vereinfacht."
+      ],
+      [
+        "Freier Raum zwischen den Stuhlsäulen",
+        "Schräg gestellte Stuhlsäulen leiten Lasten zu den äußeren Auflagerbereichen. Der mittlere Dachraum bleibt frei."
+      ]
+    ],
+    "faq": [
+      [
+        "Warum heißt der Stuhl liegend, obwohl die Hölzer schräg stehen?",
+        "Gemeint ist die Neigung der Stuhlsäulen gegenüber der aufrechten Anordnung. Sie folgen näherungsweise dem Verlauf des Dachs."
+      ],
+      [
+        "Wie erkennt man den Unterschied zu einem Sparren?",
+        "Sparren wiederholen sich entlang der Dachfläche. Die stärkeren Stuhlsäulen des Modells gehören zu einzelnen Querrahmen unter den Längshölzern."
+      ]
+    ],
+    "use": "Historische Dachstühle über großen Räumen",
+    "principle": "Geneigte Stuhlsäulen mit Spannriegel",
+    "aliases": [
+      "Roof frame with inclined posts",
+      "liegender Dachstuhl",
+      "Spannriegel"
+    ],
+    "related": [
+      "D04",
+      "D03",
+      "D07"
+    ]
+  },
+  "D06": {
+    "definition": "Ein Hängewerk trägt einen Balken an einem oder mehreren Hängegliedern, die von oben gehalten werden. Beim einfachen Hängewerk sitzt eine Hängesäule in der Mitte.",
+    "sections": [
+      [
+        "Der Bügel verrät die Richtung der Kraft",
+        "Der Metallbügel umfasst den Binderbalken von unten. Er trägt dessen mittleren Abschnitt und überträgt die Last auf die Hängesäule. Am oberen Knoten stützen zwei geneigte Streben die Säule ab. Die Streben drücken zu den äußeren Knoten, zwischen denen der untere Balken auch als Zugband wirkt. So bleibt der Raum darunter offen."
+      ],
+      [
+        "Bügel und Fuge am Binderbalken",
+        "Der Metallbügel greift unter den Balken. Die kleine Fuge unter der Hängesäule verdeutlicht die Aufhängung. Dargestellt ist ein einzelner Binder."
+      ],
+      [
+        "Zug in der Hängesäule",
+        "Die Hängesäule hält den Binderbalken von oben. Sie steht unter Zug und gibt die Last am Kopf an die beiden Druckstreben weiter."
+      ],
+      [
+        "Hängewerk über einem offenen Saal",
+        "Unter einem Saaldach würde eine Stütze in der Mitte den Blick verstellen. Die Aufhängung greift deshalb oberhalb des Balkens in den Dachraum ein. Dort beanspruchen Hängesäule und Streben wiederum Platz. Ein freier Raum unter dem Binder bedeutet daher keine freie Dachfläche für den Ausbau."
+      ]
+    ],
+    "faq": [
+      [
+        "Warum berührt die Säule den Balken im Modell nicht direkt?",
+        "Der Zwischenraum macht deutlich, dass die Last am Bügel hängt. Eine gewöhnliche Druckstütze würde sich mit ihrem Fuß auf dem Balken absetzen."
+      ],
+      [
+        "Woran erkennt man ein Sprengwerk?",
+        "Dort wird der zu tragende Bereich durch schräg von unten kommende Druckstreben unterstützt. Beim Hängewerk kommt die Unterstützung des Balkens von oben."
+      ]
+    ],
+    "use": "Tragwerk über einem stützenfreien Saal",
+    "principle": "Zug in der Hängesäule",
+    "aliases": [
+      "King-post truss",
+      "einfaches Hängewerk",
+      "Hängesäule"
+    ],
+    "related": [
+      "D07",
+      "D04",
+      "V16"
+    ]
+  },
+  "D07": {
+    "definition": "Ein Sprengwerk stützt einen höher liegenden Tragteil durch geneigte Druckstreben von unten. Im Modell tragen sie gemeinsam den kurzen Stiel unter der Firstpfette.",
+    "sections": [
+      [
+        "Was die Strebenfüße aufnehmen müssen",
+        "Am Treffpunkt der beiden Streben liegt die Last der Firstpfette über dem kurzen Stiel an. Von dort laufen die Druckkräfte schräg zu den Seiten. An den Strebenfüßen entstehen neben senkrechten auch nach außen gerichtete Kraftanteile. Tragfähige Widerlager sind deshalb ein wesentlicher Teil des Systems. Die freie Mitte wird mit schrägen Bauteilen an den Raumseiten erkauft."
+      ],
+      [
+        "Der kurze Stiel unter dem First",
+        "Der Stiel steht auf dem Strebenpaar. Beim Hängewerk hängt dagegen ein Balken von oben an einer Hängesäule."
+      ],
+      [
+        "Horizontale Kräfte am Widerlager",
+        "Zwei Druckstreben unterstützen den kurzen Firststiel von unten. Die äußeren Widerlager nehmen auch horizontale Kräfte auf."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist der kurze Stiel eine Hängesäule?",
+        "Der Stiel steht hier auf dem Strebenpaar und wird gedrückt. Eine Hängesäule zieht einen darunterliegenden Balken nach oben."
+      ],
+      [
+        "Welche Rolle spielt die Firstpfette?",
+        "Sie sammelt die Auflagerkräfte mehrerer Sparren und führt sie entlang des Firsts zu den unterstützenden Quertragwerken."
+      ]
+    ],
+    "use": "Pfettendach über einem Raum ohne Mittelauflager",
+    "principle": "Druckstreben zu äußeren Widerlagern",
+    "aliases": [
+      "Strutted purlin roof",
+      "einfaches Sprengwerk",
+      "Sprengstreben"
+    ],
+    "related": [
+      "D06",
+      "D02",
+      "V17"
+    ]
+  },
+  "D08": {
+    "definition": "Ein Satteldach hat zwei geneigte Dachflächen, die sich am First treffen. An den Stirnseiten schließen senkrechte Giebel den Dachraum ab.",
+    "sections": [
+      [
+        "Welche Flächen für Fenster bleiben",
+        "An den langen Seiten nimmt die Höhe unter dem Dach zu den Traufen hin ab. An den Giebelseiten bleibt dagegen eine aufrechte Wand bis unter die Dachspitze. Dort lassen sich Fenster in der Wand anordnen. Wie frei der Raum zwischen den Giebeln bleibt, hängt von den inneren Stützen und den tragenden Wänden ab."
+      ],
+      [
+        "Firstlinie und Dachflächen",
+        "Ein gerader First trennt die beiden Flächen. Aus der Außenform allein lässt sich das Tragwerk nicht ableiten."
+      ],
+      [
+        "Giebel und Wasserablauf",
+        "Zwei geneigte Dachflächen führen Niederschlag zu gegenüberliegenden Traufen. Die Stirnseiten bilden Giebel."
+      ]
+    ],
+    "faq": [
+      [
+        "Müssen die Dachflächen gleich steil sein?",
+        "Das Modell zeigt einen symmetrischen Querschnitt. Auch unterschiedliche Neigungen oder ein außermittiger First sind bei zwei am First zusammentreffenden Flächen möglich."
+      ],
+      [
+        "Wo kommen die Lasten an?",
+        "Beim Sparrendach führen Sparrenpaare zu den Fußpunkten. Beim Pfettendach können zusätzliche innere Auflager beteiligt sein. Die Giebelform allein verrät das System nicht."
+      ]
+    ],
+    "use": "Wohnhaus, Scheune",
+    "principle": "Zwei Dachflächen mit gemeinsamem First",
+    "aliases": [
+      "Gable roof",
+      "Giebeldach",
+      "zweiseitiges Dach"
+    ],
+    "related": [
+      "D09",
+      "D01",
+      "D02"
+    ]
+  },
+  "D09": {
+    "definition": "Ein Walmdach besitzt an beiden Stirnseiten geneigte Dachflächen anstelle der oberen Giebeldreiecke. Diese zusätzlichen Flächen heißen Walme.",
+    "sections": [
+      [
+        "Was sich am Ende des Firsts ändert",
+        "Von jedem Ende des Firsts laufen zwei Grate zu den Hausecken. In einem hölzernen Dach können dort Gratsparren die kürzeren anschließenden Sparren aufnehmen. Der weitere Weg der Lasten hängt von den Unterstützungen der Grate und der übrigen Dachflächen ab. Im Dachraum rücken die Schrägen von vier Seiten heran, besonders deutlich in den Ecken."
+      ],
+      [
+        "Wo beginnen die vier Grate?",
+        "Vier Grate führen von den Hausecken zu einem kurzen First. Der kurze First verläuft im Modell parallel zu den beiden langen Traufseiten."
+      ],
+      [
+        "Entwässerung auf vier Seiten",
+        "Auch die Stirnseiten sind überdacht. Alle vier Dachflächen leiten Niederschlag zu den Traufen."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist ein Walmdach ein Zeltdach?",
+        "Im Beispiel bleibt ein waagerechter First. Beim Zeltdach treffen sich die geneigten Kanten an einer Spitze."
+      ],
+      [
+        "Was unterscheidet den Vollwalm vom Krüppelwalm?",
+        "Der Vollwalm reicht hier bis zur Höhe der seitlichen Traufe. Der kürzere Krüppelwalm lässt einen Teil der senkrechten Giebelwand darunter frei."
+      ]
+    ],
+    "use": "Freistehende Wohn- und Wirtschaftsgebäude",
+    "principle": "Vier geneigte Seiten mit Graten",
+    "aliases": [
+      "Hip roof",
+      "Vollwalm",
+      "Vollwalmdach"
+    ],
+    "related": [
+      "D08",
+      "D10",
+      "D11"
+    ]
+  },
+  "D10": {
+    "definition": "Beim Krüppelwalmdach ersetzt eine kurze geneigte Dachfläche den oberen Teil des Giebels. Unter dem Walm bleibt eine senkrechte Stirnwand erhalten.",
+    "sections": [
+      [
+        "Warum die Stirnansicht entscheidend ist",
+        "Von der Längsseite kann der kurze Walm hinter der Hauptdachfläche fast verschwinden. Vom Giebel aus sieht man seine erhöhte Traufe und die beiden Grate. Die schräge Stirnfläche endet oberhalb möglicher Giebelfenster. Ihre Lasten müssen an den Graten und am unteren Rand des Walms in die angrenzende Konstruktion gelangen."
+      ],
+      [
+        "Walm über oder unter dem Giebel?",
+        "Die Unterkante des Walms liegt höher als die seitliche Traufe. Beim Fußwalm liegt die geneigte Fläche am unteren Giebel."
+      ],
+      [
+        "Wo Platz für Fenster bleibt",
+        "Der kurze Walm deckt die Giebelspitze ab. Darunter bleibt eine senkrechte Giebelwand für Fenster nutzbar."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie viel Fensterfläche bleibt übrig?",
+        "Entscheidend sind die Höhe der unteren Walmkante, die Breite der verbleibenden Wand und die dort angeordneten tragenden Hölzer. Der Name gibt keinen festen Anteil vor."
+      ],
+      [
+        "Was liegt bei einem Fußwalm anders?",
+        "Beim Fußwalm befindet sich das geneigte Dachstück am unteren Giebelbereich. Darüber bleibt die Giebelspitze sichtbar."
+      ]
+    ],
+    "use": "Wohnhäuser, historische Bauernhäuser",
+    "principle": "Verkürzter Walm über dem Giebel",
+    "aliases": [
+      "Half-hipped roof",
+      "Halbwalm",
+      "Schopfdach",
+      "Krüppelwalm"
+    ],
+    "related": [
+      "D09",
+      "D08"
+    ]
+  },
+  "D11": {
+    "definition": "Ein Mansarddach erkennt man am Knick zwischen zwei unterschiedlich geneigten Dachabschnitten. Der untere Abschnitt steigt steiler an als der obere.",
+    "sections": [
+      [
+        "Wie der Knick Fläche unter dem Dach gewinnt",
+        "Vergleichen Sie im Giebel eine gerade Linie von der Traufe zum First mit der gebrochenen Dachlinie. Der untere Teil rückt nach außen und lässt mehr Platz für aufrechtes Stehen entlang der Außenwände. Am Übergang treffen unterschiedlich geneigte Tragteile aufeinander. Wie sie sich abstützen, lässt sich erst an Pfetten, Rahmen und Anschlüssen hinter der Deckung erkennen."
+      ],
+      [
+        "Die Knicklinie im Giebel",
+        "Der Neigungswechsel verläuft parallel zum First. Das Beispiel zeigt senkrechte Giebel, keine abgewalmten Stirnseiten."
+      ],
+      [
+        "Raumhöhe an der Außenwand",
+        "Die steilen unteren Flächen schaffen mehr nutzbare Raumhöhe an den Außenwänden. Flachere obere Flächen schließen den Dachraum ab."
+      ]
+    ],
+    "faq": [
+      [
+        "Hat jedes Mansarddach vier geneigte Seiten?",
+        "Die dargestellte Sattelform hat zwei Giebel. Bei einem Mansardwalmdach setzt sich der Neigungswechsel über die Stirnseiten fort."
+      ],
+      [
+        "Warum genügt die äußere Knickhöhe für die Raumplanung nicht?",
+        "Der fertige Boden, die Innenbekleidung und die Lage der tragenden Hölzer verändern die innen verfügbare Höhe am Knick."
+      ]
+    ],
+    "use": "Ausgebautes Dachgeschoss, städtisches Wohnhaus",
+    "principle": "Neigungswechsel an der Mansardkante",
+    "aliases": [
+      "Mansard gable roof",
+      "Mansardendach",
+      "Mansardsatteldach"
+    ],
+    "related": [
+      "D08",
+      "D09"
+    ]
+  },
+  "D12": {
+    "definition": "Das Pultdach besteht aus einer einzigen geneigten Dachfläche zwischen einer hohen und einer tiefen Gebäudeseite.",
+    "sections": [
+      [
+        "Was eine einzige Neigung im Schnitt bedeutet",
+        "Vom hohen Rand zur Traufe fällt die verfügbare Raumhöhe in einer Richtung ab. Bei einem Anbau kann die hohe Kante am Bestandsgebäude liegen. Dann bestimmen vorhandene Fenster und der Anschluss an die Hauswand mit, wie viel Höhe am gegenüberliegenden Rand bleibt. Bei einer einfachen Sparrenlage gelangen die Lasten an die hohe und die tiefe Unterstützung, bei Zwischenauflagen auch ins Gebäudeinnere."
+      ],
+      [
+        "Eine durchgehende Dachfläche",
+        "Nur eine Dachfläche verbindet Hoch- und Tiefkante. Gegenüberliegende, versetzte Pultdächer wären eine andere Form."
+      ],
+      [
+        "Wasserablauf an einer Seite",
+        "Eine geneigte Fläche bündelt den Wasserablauf an der tiefen Seite. Die hohe Seite bietet Platz für zusätzliche Fenster."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist die hohe Kante ein First wie beim Satteldach?",
+        "Hier stößt keine zweite Dachfläche an. Für den oberen Abschluss ist auch die Bezeichnung Pultfirst gebräuchlich."
+      ],
+      [
+        "Wo sammelt sich der Regen?",
+        "Das Wasser der zusammenhängenden Dachfläche fließt zu einer einzigen Traufseite. Bei der Betrachtung eines Anbaus ist deren Lage zum Eingang besonders aufschlussreich."
+      ]
+    ],
+    "use": "Anbau, Werkstatt, Wohnhaus",
+    "principle": "Einseitiges Gefälle",
+    "aliases": [
+      "Mono-pitch roof",
+      "Pultfirst",
+      "einseitig geneigtes Dach"
+    ],
+    "related": [
+      "D08",
+      "D19"
+    ]
+  },
+  "D13": {
+    "definition": "Eine Schleppgaube hebt einen Abschnitt des Hauptdachs über einer senkrechten Fensterfront an. Ihr Dach fällt in dieselbe Richtung wie das Hauptdach, aber mit geringerer Neigung.",
+    "sections": [
+      [
+        "Warum die Breite am Schreibtisch zählt",
+        "Im Schnitt senkrecht zur Traufe sieht man, wie weit das Gaubendach nach hinten in die Hauptfläche reicht. In der Vorderansicht erkennt man dagegen die nutzbare Breite zwischen den seitlichen Wangen. Eine breite Schleppgaube kann so mehrere Arbeitsplätze nebeneinander belichten. Die Lasten des Aufbaus und die Umleitung an unterbrochenen Sparren gehören zur Tragwerksplanung der Öffnung."
+      ],
+      [
+        "Wie die Gaubenwangen auslaufen",
+        "Das Gaubendach fällt in Richtung der Haupttraufe ab. Seitlich entstehen annähernd dreieckige Wangen."
+      ],
+      [
+        "Licht über der Fensterfront",
+        "Die flachere Teilfläche schafft über einer senkrechten Fensterfront zusätzliche Kopfhöhe und Tageslicht."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie unterscheidet sie sich von der Satteldachgaube?",
+        "Das Schleppdach entwässert nach vorn. Eine Satteldachgaube besitzt einen eigenen First und zwei seitlich abfallende Flächen."
+      ],
+      [
+        "Ist die ganze Fensterbreite auch freie Innenbreite?",
+        "Fensterrahmen, seitlicher Wandaufbau und innere Trennwände können den nutzbaren Abschnitt einschränken. Aufschluss gibt die Innenansicht mit fertigen Oberflächen."
+      ]
+    ],
+    "use": "Dachgeschoss mit breiter Fensteröffnung",
+    "principle": "Flachere Fläche über der Fensterfront",
+    "aliases": [
+      "Shed dormer",
+      "Schleppdachgaube",
+      "Schleppgaupe"
+    ],
+    "related": [
+      "D14",
+      "D15",
+      "D12"
+    ]
+  },
+  "D14": {
+    "definition": "Eine Satteldachgaube trägt ein kleines Dach aus zwei geneigten Flächen. Über dem senkrechten Fenster entsteht ein Giebeldreieck.",
+    "sections": [
+      [
+        "Wo die Dachflächen zusammentreffen",
+        "Der kleine First führt von der Fensterfront zur Hauptfläche. An beiden Seiten treffen die geneigten Flächen in innenliegenden Kanten auf das Hauptdach. Diese Kehlen sammeln Wasser. Im Tragwerk braucht die Gaube zugleich seitliche Unterstützungen für die Dachlasten. Die äußere Kehllinie gibt noch keinen vollständigen Aufschluss über die Lage der tragenden Hölzer."
+      ],
+      [
+        "Kehlen zum Hauptdach",
+        "Zwei geneigte Flächen bilden einen eigenen First. Zwischen Gaubendach und Hauptdach entstehen Kehlen. Die Anschlussbleche sind ausgeblendet."
+      ],
+      [
+        "Wie sich der Wasserablauf teilt",
+        "Ein kleiner Giebel über dem Fenster öffnet den Dachraum nach außen. Das Gaubendach entwässert nach beiden Seiten."
+      ]
+    ],
+    "faq": [
+      [
+        "Wo gewinnt man am meisten Kopfhöhe?",
+        "Bei offener innerer Dachspitze liegt die größte Höhe mittig unter dem Gaubenfirst. Eine waagerechte Innenbekleidung kann den oberen Bereich abschließen."
+      ],
+      [
+        "Ist ein Zwerchgiebel dieselbe Konstruktion?",
+        "Eine Gaube sitzt innerhalb der Dachfläche. Ein Zwerchgiebel setzt die Außenwand über die Trauflinie hinaus fort. Die kleine Sattelform kann bei beiden ähnlich aussehen."
+      ]
+    ],
+    "use": "Dachausbau mit senkrechtem Fenster",
+    "principle": "Eigener First und zwei Kehlen",
+    "aliases": [
+      "Gable dormer",
+      "Giebelgaube",
+      "Sattelgaube"
+    ],
+    "related": [
+      "D13",
+      "D15",
+      "D08"
+    ]
+  },
+  "D15": {
+    "definition": "Bei der Fledermausgaube schwingt die Dachfläche über einer Öffnung nach oben und läuft auf beiden Seiten weich ins Hauptdach zurück.",
+    "sections": [
+      [
+        "Warum der Bogen mehr Platz als das Fenster braucht",
+        "In der Vorderansicht endet die Welle weit außerhalb der Fensteröffnung. Dort geht die gekrümmte Unterkonstruktion in die gewöhnliche Dachfläche über. Deckung und Unterbau müssen diesen Richtungswechsel mitmachen. Das beansprucht seitlich Dachfläche, obwohl der größte Höhengewinn innen auf die Mitte begrenzt bleibt. Die tragende Abfangung der Öffnung ist unter der Deckung verborgen."
+      ],
+      [
+        "Die Welle ohne Seitenwangen",
+        "Die Welle läuft seitlich ohne senkrechte Wangen aus. Die Deckstruktur veranschaulicht die Form und ist kein Verlegeplan."
+      ],
+      [
+        "Wo das Tageslicht eintritt",
+        "Die Dachfläche hebt sich in einem flachen Bogen über einer niedrigen Öffnung. So gelangt Licht in den Dachraum."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie erkennt man den Unterschied zu einer Rundgaube?",
+        "Der Bogen über dem Fenster genügt als Merkmal nicht. Bei der Fledermausgaube laufen die Seiten ohne senkrechte Gaubenwangen in die Dachfläche aus."
+      ],
+      [
+        "Warum sind die Dachsteinreihen gekrümmt?",
+        "Sie folgen im Modell der Welle. Die tatsächliche Einteilung hängt von der Geometrie und vom Deckmaterial ab und lässt sich aus dieser Darstellung nicht übernehmen."
+      ]
+    ],
+    "use": "Traditionelle Dächer mit geschwungener Deckung",
+    "principle": "Stetig auslaufende Dachwelle",
+    "aliases": [
+      "Eyebrow dormer",
+      "Fledermausgaupe",
+      "geschwungene Gaube"
+    ],
+    "related": [
+      "D13",
+      "D14"
+    ]
+  },
+  "D16": {
+    "definition": "Ein dreifach stehender Pfettendachstuhl hat drei längs laufende Stützenreihen unter den beiden Mittelpfetten und der Firstpfette. Die Sparren liegen quer dazu.",
+    "sections": [
+      [
+        "Die Bauteile vom Dachrand bis zum First",
+        "Beginnen Sie mit dem schrägen Sparren. Er sitzt unten auf der Fußpfette, weiter oben auf der Mittelpfette und am Dachscheitel auf der Firstpfette. Unter den beiden Mittelpfetten und unter dem First stehen die senkrechten Stiele. An ihrem unteren Ende liegen die Schwellen. Die kurzen schrägen Kopfbänder verbinden die Stiele mit den Längshölzern. In der statischen Illustration lassen sich die Bezeichnungen direkt am Bauteil ablesen."
+      ],
+      [
+        "Welche Reihen zählen mit?",
+        "Die beiden Mittelpfetten und die Firstpfette haben je eine eigene Stützenreihe. Die Fußpfetten am Dachrand zählen bei der Bezeichnung „dreifach stehend“ nicht mit."
+      ],
+      [
+        "Auflager im Längsschnitt",
+        "Die Tafel ordnet die Sparren, ihre Längsauflager und die stützenden Hölzer ein. An den Pfetten lässt sich der Weg der Lasten verfolgen."
+      ],
+      [
+        "Ein Bauteil im Dachstuhl finden",
+        "Betrachten Sie die Konstruktion vom Giebel aus. Die Firstpfette liegt unter dem höchsten Punkt. Gehen Sie an einer Dachseite nach unten, treffen Sie zuerst die Mittelpfette und am Dachrand die Fußpfette. Wählen Sie anschließend einen Stiel unter der Mittelpfette und blenden Sie ihn aus. In der Lücke ist zu erkennen, welches Längsholz über mehrere Sparrenpaare hinweg verläuft."
+      ]
+    ],
+    "faq": [
+      [
+        "Wie unterscheiden sich Pfette und Schwelle?",
+        "Beide können parallel zum First laufen. Die Pfette trägt hier die Sparren, die Schwelle nimmt die Stützenfüße auf. Das lässt sich beim Betrachten von unten gut verfolgen."
+      ],
+      [
+        "Warum sind die Stützen für den Grundriss wichtig?",
+        "Die drei Reihen teilen den Raum in mehrere Zonen. Für die Anordnung von Durchgängen zählt zusätzlich, wo schräge Kopfbänder in die freie Höhe hineinragen."
+      ]
+    ],
+    "use": "Unterricht und Orientierung am Dachstuhl",
+    "principle": "Drei Pfettenachsen auf Stielen",
+    "aliases": [
+      "Labelled purlin roof",
+      "Dachstuhl Aufbau",
+      "Dachstuhl Bezeichnungen",
+      "dreifach stehender Stuhl"
+    ],
+    "related": [
+      "D02",
+      "D04",
+      "D17",
+      "D18"
+    ]
+  },
+  "D17": {
+    "definition": "Der Sparrenfuß ist der untere Anschluss eines Sparrens. Im gezeigten Pfettendach liegt er mit einer Kerve auf der Fußpfette über der Mauerkrone.",
+    "sections": [
+      [
+        "Welche Teile zwischen Dach und Wand liegen",
+        "Betrachten Sie zuerst den Sparren ohne das Mauerwerk. Seine ebene Sitzfläche trifft auf ein längs laufendes Holz. Erst darunter folgen Trennlage und Mauerkrone. Die Trennlage gehört zum Übergang zwischen Holz und mineralischem Untergrund. Der Anschluss ist für die Raumplanung wichtig, weil an dieser Stelle auch Dachschräge, Außenwand und innerer Bodenaufbau zusammentreffen."
+      ],
+      [
+        "Schichten über dem Mauerwerk",
+        "Von unten nach oben folgen Mauerkrone, Trennlage, Fußpfette und Sparren mit Kerve. Verankerung und Windsogsicherung sind weggelassen."
+      ],
+      [
+        "Druckkontakt auf der Fußpfette",
+        "Am unteren Auflager gibt der Sparren Druck an die Fußpfette ab. Diese verteilt die Last auf den tragenden Unterbau."
+      ]
+    ],
+    "faq": [
+      [
+        "Sind Sparrenfuß und Kerve dasselbe?",
+        "Die Kerve bezeichnet nur den Ausschnitt im Sparren. Der Sparrenfuß umfasst den Bereich am unteren Auflager und kann je nach Dachsystem anders angeschlossen sein."
+      ],
+      [
+        "Warum ist kein Dachbalken zu sehen?",
+        "Das Modell zeigt einen Pfettenanschluss. Beim geschlossenen Sparrendreieck ist zusätzlich die Aufnahme des horizontalen Schubs an den Fußpunkten entscheidend."
+      ]
+    ],
+    "use": "Traufseitiger Anschluss im Pfettendach",
+    "principle": "Druckauflager am unteren Sparrenende",
+    "aliases": [
+      "Rafter foot on wall plate",
+      "Sparrenfußpunkt",
+      "Fußpfette"
+    ],
+    "related": [
+      "V18",
+      "D01",
+      "D19"
+    ]
+  },
+  "D18": {
+    "definition": "Beim stumpfen Firststoß auf einer Firstpfette enden zwei Sparren mit gegenüberliegenden Stirnflächen über einem gemeinsamen Längsträger.",
+    "sections": [
+      [
+        "Was unter der Firstlinie trägt",
+        "Der schmale Spalt zwischen den Sparrenköpfen lenkt den Blick auf die Schnittflächen. Für den Lastweg sind die Auflagen darunter entscheidend. Jedes Sparrenende kann sich auf der Firstpfette abstützen. Diese überspannt die Abstände zwischen den Stützen. Im obersten Bereich des Dachraums beansprucht sie deshalb Platz unter der äußeren Firstlinie."
+      ],
+      [
+        "Zwei lotrechte Stirnschnitte",
+        "Beide Sparren haben einen lotrechten Stirnschnitt und einen Sitz auf der Pfette. Der Scherzapfen ist eine andere Lösung für die Verbindung der Sparrenköpfe."
+      ],
+      [
+        "Warum die Pfette beide Köpfe trägt",
+        "Die Firstpfette unterstützt beide Sparrenköpfe und leitet die Auflagerkräfte in Längsrichtung zu ihren Unterstützungen."
+      ],
+      [
+        "Firstanschluss und Dachsystem auseinanderhalten",
+        "Bei einem Sparrendach ohne tragende Firstpfette wirken die gegenüberliegenden Sparren als Paar. Beim hier gezeigten Pfettendach kann jedes obere Ende für sich aufliegen. Erst die Ansicht von unten zeigt, ob unter der Fuge ein tragendes Längsholz liegt."
+      ]
+    ],
+    "faq": [
+      [
+        "Ist hier der Anschluss der Firstziegel dargestellt?",
+        "Der Ausschnitt reicht nur bis zum hölzernen Tragwerk. Firstziegel, Lüftung und Abdichtung gehören zum darüberliegenden Abschluss der Dachdeckung."
+      ],
+      [
+        "Wie unterscheidet sich der Scherzapfen?",
+        "Beim Scherzapfen greift ein ausgesägtes Mittelstück zwischen zwei Wangen des anderen Sparrens. Am stumpfen Stoß fehlt diese seitliche Verzahnung."
+      ]
+    ],
+    "use": "First eines Pfettendachs",
+    "principle": "Zwei Sparrensitze auf der Firstpfette",
+    "aliases": [
+      "Rafter butt joint on ridge purlin",
+      "Firststoß",
+      "Firstpunkt",
+      "Sparrenkopf"
+    ],
+    "related": [
+      "V06",
+      "D02",
+      "D17"
+    ]
+  },
+  "D19": {
+    "definition": "Die Traufe ist die tiefe Kante einer geneigten Dachfläche. Im gezeigten Detail treffen Dachziegel, Unterdeckung, Einlaufblech und Dachrinne zusammen.",
+    "sections": [
+      [
+        "Zwei Wege in dieselbe Rinne",
+        "An der unteren Ziegelkante tropft das Wasser der Dachdeckung in die Rinne. Darunter verläuft eine zweite wasserführende Ebene. Beide Wege enden im gezeigten Beispiel an der Rinne. Die quer liegenden Traglatten tragen die Ziegel, die Konterlatten laufen in Richtung der Dachneigung. Die darunterliegenden Sparren übernehmen die Dachlasten. Für die Entwässerung zählt der Verlauf der Schichten bis zur Außenkante."
+      ],
+      [
+        "Was unter den Ziegeln liegt",
+        "Der Ausschnitt legt Schalung, Unterdeckung, Konter- und Traglatten frei. Rinnenhalter, Überdeckungen und Befestigungen sind schematisch."
+      ],
+      [
+        "Wasserweg zum Einlaufblech",
+        "Wasser von der Deckung gelangt in die Dachrinne. Das Einlaufblech führt hier zusätzlich Wasser von der Unterdeckung zur Rinne."
+      ]
+    ],
+    "faq": [
+      [
+        "Mündet die Unterdeckung immer in der Rinne?",
+        "Die Darstellung zeigt eine mögliche Lösung. Es gibt auch Ausbildungen, bei denen Wasser aus der zweiten Ebene getrennt vor der Fassade abgeleitet wird."
+      ],
+      [
+        "Wie erkenne ich die Traufe am Giebel?",
+        "Die Traufe liegt unten am Ende des Gefälles. Der ansteigende Rand am Giebel heißt Ortgang."
+      ]
+    ],
+    "use": "Unterer Rand eines geneigten Ziegeldachs",
+    "principle": "Wasserführung an der unteren Dachkante",
+    "aliases": [
+      "Eaves and gutter detail",
+      "Dachtraufe",
+      "Traufanschluss",
+      "Rinneneinlaufblech"
+    ],
+    "related": [
+      "D20",
+      "D17"
+    ]
+  },
+  "D20": {
+    "definition": "Der Ortgang ist der seitliche, geneigte Abschluss einer Dachfläche am Giebel. Im Modell überdecken seitlich abgewinkelte Formziegel die offenen Enden der Dachlatten.",
+    "sections": [
+      [
+        "Warum die Latten am Giebel sichtbar werden",
+        "Die Traglatten laufen quer zur Dachneigung und enden deshalb in einer Reihe entlang des Ortgangs. Im geöffneten Ausschnitt erkennt man ihre Stirnseiten. Das Ortgangbrett begleitet diese Linie. Darüber greift der seitliche Schenkel des Formziegels nach unten. Die Traglatten führen die Lasten der Deckung zum Unterbau. Der Randabschluss allein zeigt nicht, wie der Dachüberstand getragen wird."
+      ],
+      [
+        "Brett, Lattung und Ziegelschenkel",
+        "Der Ortgang verläuft in Dachneigung. Die herabgezogenen Ziegelschenkel decken den Rand über dem Ortgangbrett ab. Befestigungen sind ausgeblendet."
+      ],
+      [
+        "Schutz an der Giebelseite",
+        "Seitlich abgewinkelte Ortgangziegel decken den geneigten Dachrand über der Giebelseite ab und schützen die Lattungsenden."
+      ]
+    ],
+    "faq": [
+      [
+        "Braucht ein Ortgang immer einen Ortgangziegel?",
+        "Der Begriff benennt die Lage der Kante. Je nach Dachdeckung und Bauweise kommen auch andere Abschlüsse wie eine Blechverwahrung infrage."
+      ],
+      [
+        "Wo endet der Ortgang unten?",
+        "An der Hausecke trifft die ansteigende Giebelkante auf die Traufe. Dort sind der seitliche Abschluss und die Wasserführung am Rinnenende zusammen zu betrachten."
+      ]
+    ],
+    "use": "Giebelseitiger Rand eines Ziegeldachs",
+    "principle": "Seitlicher Schutz der Dachkante",
+    "aliases": [
+      "Gable verge with verge tiles",
+      "Ortgang",
+      "Ortgangziegel",
+      "Ortgangbrett"
+    ],
+    "related": [
+      "D19",
+      "D08"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import HolzViewer from '@/components/HolzViewer.astro'
+import models from '@/data/modelle.json'
+import texts from '@/data/holztexte.json'
+import '@/styles/lexikon.css'
+export function getStaticPaths(){
+ return [undefined,'holzverbindungen','dachkonstruktionen',...models.map(m=>m.category+'/'+m.slug)].map(pfad=>({params:{pfad}}))
+}
+const site='https://www.dachgeschossausbauhamburg.de',home='/holzbau-lexikon/',media='/holzmodelle/',license='https://creativecommons.org/licenses/by/4.0/'
+const path=Astro.params.pfad||'',url=home+(path?path+'/':''),cat=path.split('/')[0]
+const labels={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen'}
+const all=models.map(m=>({...m,...texts[m.id]}))
+const m=all.find(x=>x.url===url)
+const list=all.filter(x=>!cat||x.category===cat).sort((a,b)=>a.title.localeCompare(b.title,'de'))
+const related=m?m.related.map(id=>all.find(x=>x.id===id)).filter(Boolean):[]
+const options=m?[...new Set([...related,...list])].filter(x=>x!==m&&x.category===cat):[]
+const title=m?.title||labels[cat]||'Holzbau-Lexikon'
+const description=m?.definition||(cat==='holzverbindungen'?'Entdecken Sie 20 Holzverbindungen vom Zapfen bis zum Versatz. Öffnen Sie die Fugen im Modell und vergleichen Sie die Kontaktflächen.':cat?'Wie unterscheiden sich Tragwerk, Dachform und Anschluss? 20 Modelle zeigen den Aufbau vom Sparrenfuß bis zum First.':'40 Modelle zum Drehen, Öffnen und Vergleichen. Erkunden Sie die Verbindungen und Konstruktionen des Zimmererhandwerks.')
+const hero=m||all.find(x=>x.id===(cat==='holzverbindungen'?'V15':'D16'))
+const photo=hero.images.at(-1)
+const crumbs=[['Startseite','/'],['Holzbau-Lexikon',home],...(cat?[[labels[cat],home+cat+'/']]:[]),...(m?[[title,url]]:[])]
+const credit=title+' · '+site+url+' · KI-unterstützte Modellierung · CC BY 4.0 · '+license
+const caption=(i)=>m.title+' – '+(m.images.length>1?(i?'geöffnete Verbindung':'gefügte Verbindung'):m.group)+' · '+m.principle
+const types=['Art','Prinzip','Anwendung','Erkennungsmerkmal']
+const facts=m?[m.group,m.principle,m.use,m.definition]:[]
+const base=site+url,ref=(u)=>({'@id':site+u+'#begriff'})
+const graph=[{'@type':'BreadcrumbList','@id':base+'#pfad',itemListElement:crumbs.map(([name,v],i)=>({'@type':'ListItem',position:i+1,name,item:site+v}))}]
+if(m){
+ const pics=m.images.map((img,i)=>({'@type':'ImageObject','@id':base+'#bild'+i,contentUrl:site+media+img.file+'.png',caption:caption(i),license,width:img.w,height:img.h}))
+ graph.push(...pics,{'@type':'DefinedTerm',...ref(url),name:title,description,url:base,inDefinedTermSet:{'@id':site+home+cat+'/#sammlung'},image:pics.map(i=>({'@id':i['@id']}))},
+ {'@type':'3DModel','@id':base+'#modell',name:title+' in 3D',about:ref(url),license,encodingFormat:'model/gltf-binary',contentUrl:site+media+m.slug+'.glb',image:pics[0].contentUrl})
+}else graph.push({'@type':'DefinedTermSet','@id':base+'#sammlung',name:title,url:base,description,hasDefinedTerm:list.map(x=>({...ref(x.url),'@type':'DefinedTerm',name:x.title,url:site+x.url}))})
+const more=!m?null:m.category==='holzverbindungen'?['Holzbau und Zimmererarbeiten','/leistungen/holzbau/']:m.group==='Gaube'?['Gaubenformen vergleichen','/ratgeber/gauben/']:m.group==='Anschlussdetail'?['Die Dachfläche sanieren','/leistungen/instandsetzung/dachsanierung/']:['Arbeiten am Dachstuhl','/leistungen/dachstuhl/']
+const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und Knoten':+x.id.slice(1)<=11?'Kreuzungen und Ecken':+x.id.slice(1)<=15?'Holz verlängern':+x.id.slice(1)<=18?'Auflager und Streben':'Fügen und sichern'):x.group==='Dachform'?'Gebäudeform':x.group==='Gaube'?'Raum und Tageslicht':x.group==='Anschlussdetail'?'Dachanschlüsse':'Lasten abtragen'
+---
+<BaseLayout title={m?title+' – '+(m.parts[0].move?'Aufbau und Fügeprinzip':'Aufbau und Funktion')+' in 3D':title+' – '+list.length+' Modelle im Überblick'} description={description} currentPath={home} ogImage={site+media+photo.file+'-1600.webp'}>
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
+<div class="frame lex">
+<noscript><style>.lex .compare,.lex #credit,.lex .viewer .bar{display:none}</style></noscript>
+<nav aria-label="Brotkrumen">{crumbs.map(([label,href],i)=>i===crumbs.length-1?<span aria-current="page">{label}</span>:<><a href={href}>{label}</a><span aria-hidden="true">/</span></>)}</nav>
+{!m?<Fragment>
+<header class="catalogue"><div><h1>{title}</h1><p>{description}</p>
+<nav aria-label="Fachgebiete">{[['Alle',home],...Object.entries(labels).map(([k,v])=>[v,home+k+'/'])].map(([label,v])=><a href={v} aria-current={url===v?'page':undefined}>{label}</a>)}</nav></div>
+<a href={hero.url}><img src={media+photo.file+'-960.webp'} width={photo.w} height={photo.h} alt={hero.title}/><span>{hero.title} ↗</span></a></header>
+<div class="filters" hidden>
+<label>Volltextsuche<input type="search" placeholder="Begriff oder Synonym"/></label>
+{[['group','Prinzip',x=>x.group],['use','Einsatz',purpose],['letter','A–Z',x=>x.title[0]]].map(([id,label,fn])=><label>{label}<select id={id}><option value="">Alle</option>{[...new Set(list.map(fn))].sort().map(v=><option>{v}</option>)}</select></label>)}
+<button>Zurücksetzen</button><output aria-live="polite"></output></div>
+<div class="lexgrid">{list.map((x,i)=><a href={x.url} class="lexitem" data-letter={x.title[0]} data-group={x.group} data-use={purpose(x)} data-search={[x.title,x.group,x.definition,x.principle,x.use,...x.aliases,...x.sections.flat(),...x.faq.flat()].join(' ')}>
+<img loading={i<3?'eager':'lazy'} src={media+x.images.at(-1).file+'-480.webp'} width={x.images[0].w} height={x.images[0].h} alt={x.title+' – '+x.principle}/>
+<h2>{x.title} ↗</h2><p>{x.definition}</p></a>)}</div>
+</Fragment>:<Fragment>
+<header class="term"><h1>{title}</h1><p data-fact="3">{description}</p></header>
+<div class="pair"><div><HolzViewer m={m}/></div><div id="second" hidden></div></div>
+<div class="compare"><label>Vergleichen mit <select id="partner">{options.map(o=><option value={o.url}>{o.title}</option>)}</select></label><button id="compare">Vergleichen</button></div>
+<div id="table" hidden><p id="common"></p><label><input id="sync" type="checkbox" checked/> Kameras koppeln</label><table><thead><tr><th>Merkmal</th><th>{title}</th><th>Vergleich</th></tr></thead><tbody>{types.map((t,i)=><tr data-row={i}><th>{t}</th><td>{facts[i]}</td><td></td></tr>)}</tbody></table></div>
+<noscript>Die interaktiven Ansichten erfordern JavaScript. Alle Zeichnungen und Texte folgen auf dieser Seite.</noscript>
+<div class="reading"><div>
+{m.sections.map(([head,body],i)=><section><h2>{head}</h2><p>{body}</p>
+{i===0&&<div class="plates">{m.images.map((img,i)=><figure><a href={media+img.file+'.png'}><img loading="lazy" src={media+img.file+'-480.webp'} srcset={[480,960,1600].map(w=>media+img.file+'-'+w+'.webp '+w+'w').join(',')} sizes="(max-width:680px) 90vw, 40vw" width={img.w} height={img.h} alt={caption(i)}/></a><figcaption>{caption(i)}</figcaption></figure>)}</div>}</section>)}
+<h2>Häufige Fragen</h2>{m.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
+</div><aside><h2>Im Überblick</h2><dl>{types.slice(0,3).map((t,i)=><><dt>{t}</dt><dd data-fact={i}>{facts[i]}</dd></>)}</dl>
+<h2>Weiterlesen</h2>{related.map(x=><a href={x.url}>{x.title} ↗</a>)}<a href={more[1]}>{more[0]} ↗</a></aside></div>
+<section class="downloads"><h2>Zeichnungen und Modelle</h2>
+<p>Die KI-unterstützt erstellten Lehrmodelle sind schematisch und ersetzen weder die statische Berechnung noch die Ausführungsplanung.</p>
+<div class="bar">{m.images.map((img,i)=><a download href={media+img.file+'.png'}>PNG · {m.images.length===1?'Illustration':i?'Offen':'Gefügt'} ↓</a>)}{['glb','stl'].map(ext=><a download href={media+m.slug+'.'+ext}>{ext.toUpperCase()} ↓</a>)}</div>
+<p>{title} · <a href={license}>CC BY 4.0</a> · Bei Weiterverwendung die Fundstelle verlinken, die Lizenz nennen und Änderungen kennzeichnen.</p>
+<button id="credit" data-credit={credit}>Quellenangabe kopieren</button></section>
+</Fragment>}
+</div>
+<script>import '@/lib/holzUI.js'</script>
+</BaseLayout>

@@ -1,0 +1,21 @@
+---
+const {m,slot='a'}=Astro.props
+const image=m.images.at(-1)
+const alt=m.title+' · '+(m.images.length>1?'Explosionszeichnung':'Schaubild')+' – '+m.description.split('. ').slice(-1)[0]
+---
+<div class="viewer" data-slot={slot} data-model={JSON.stringify({parts:m.parts,camera:m.camera,slug:m.slug,description:m.description})}>
+<div class="bar"><button class="launch" hidden>3D öffnen</button><button class="flat" hidden>Illustration</button><button class="full" hidden>Vollbild</button></div>
+<div class="stage">
+<img src={'/holzmodelle/'+image.file+'-960.webp'} srcset={[480,960,1600].map(w=>'/holzmodelle/'+image.file+'-'+w+'.webp '+w+'w').join(',')} sizes="(max-width:760px) 94vw, 780px" width={image.w} height={image.h} alt={alt} loading={slot==='a'?'eager':'lazy'}/>
+<canvas hidden tabindex="0" aria-label={m.title+' drehen mit Pfeiltasten'}></canvas>
+</div>
+<div class="tools" hidden>
+{m.parts[0].move&&<div class="slide"><label>Gefügt <input aria-label="Explosionsgrad" type="range" min="0" max="100" value="0"/> Offen</label><button data-act="play">Öffnen / Fügen</button><button data-act="step">Schritt</button></div>}
+<div class="bar"><select class="views" aria-label="Blickrichtung">{['Ausgangslage','Vorne','Seite','Oben','Isometrie'].map((x,i)=><option value={i}>{x}</option>)}</select>
+<button data-act="zoom" aria-label="Vergrößern">+</button><button data-act="out" aria-label="Verkleinern">−</button><button data-act="reset">Zurücksetzen</button></div>
+<div class="bar"><label><input type="checkbox" data-act="neutral"/> Technisch</label><label><input type="checkbox" data-act="spin"/> Rotation</label><label><input type="checkbox" id={'labels-'+slot}/> Namen</label></div>
+<div class="bar"><select class="parts" aria-label="Bauteil"><option value="-1">Bauteil wählen</option></select><button class="hidepart" data-act="hide">Ausblenden</button><button data-act="show">Alle zeigen</button></div>
+<p class="info" role="status"></p><small>Ziehen oder Pfeiltasten zum Drehen. Umschalt- und Pfeiltaste zum Verschieben. Mit zwei Fingern zoomen und verschieben, am Rechner mit Mausrad und rechter Maustaste.</small>
+</div>
+<p class="fallback" role="status"></p>
+</div>
