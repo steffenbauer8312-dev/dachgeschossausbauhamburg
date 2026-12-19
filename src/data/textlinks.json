@@ -29,7 +29,7 @@
       "after": "."
     },
     {
-      "start": "Wählen Sie einen Sparren zwischen zwei Stü",
+      "start": "Am Pfettendach lässt sich der Lastweg besonders gut",
       "href": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung/",
       "label": "Dachstuhlverstärkung",
       "before": "Soll eine Stütze aus einem Durchgang verschwinden, zeigt das Beispiel zur ",
@@ -241,7 +241,7 @@
   ],
   "/leistungen/dachstuhl/dachstuhlsanierung/": [
     {
-      "start": "Lassen Sie auf einem Übersichtsbild den be",
+      "start": "Auf dem Übersichtsfoto hilft eine Markieru",
       "href": "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/",
       "label": "Sparrenfuß",
       "before": "Liegt die Schadstelle am unteren Ende des Sparrens, hilft das Modell zum ",
@@ -271,7 +271,7 @@
   ],
   "/leistungen/fassade/fachwerksanierung/": [
     {
-      "start": "Lassen Sie die Balkenverbindungen und die ",
+      "start": "Bei der Untersuchung verdienen die Balkenv",
       "href": "/holzbau-lexikon/holzverbindungen/",
       "label": "Balkenverbindungen"
     }
@@ -410,7 +410,7 @@
   ],
   "/leistungen/dachausbau/dachanhebung/": [
     {
-      "start": "Zeichnen Sie im Schnitt die Oberkante des ",
+      "start": "Reicht die Höhe nur an der Bettkante nicht",
       "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
       "label": "Pfettendach",
       "before": "Tragen Sie beim ",
@@ -444,7 +444,7 @@
   ],
   "/leistungen/fassade/holzfassadenbau/": [
     {
-      "start": "Lassen Sie einen Ausschnitt mit Fenster, L",
+      "start": "Für die Aufteilung der Bretter reicht eine",
       "href": "/holzbau-lexikon/holzverbindungen/nut-und-feder/",
       "label": "Nut und Feder",
       "before": "Bei profilierten Brettern mit ",
@@ -462,7 +462,7 @@
   ],
   "/ratgeber/kniestock/": [
     {
-      "start": "Lassen Sie im Schnitt den geplanten Bodena",
+      "start": "Im Schnitt müssen der geplante Bodenaufbau",
       "href": "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/",
       "label": "Sparrenfuß",
       "before": "Wo der Sparren unten aufliegt, zeigt das Modell zum ",
@@ -480,7 +480,7 @@
   ],
   "/holzbau-lexikon/dachkonstruktionen/stehender-stuhl/": [
     {
-      "start": "Schauen Sie vom Giebel in den Dachraum. Links und re",
+      "start": "Vom Giebel aus sind die Stützenreihen gut zu erkenne",
       "href": "/holzbau-lexikon/dachkonstruktionen/liegender-stuhl/",
       "label": "liegenden Stuhl",
       "before": "Vergleichen Sie die Lage der Stuhlsäulen mit der beim ",
@@ -575,7 +575,7 @@
   ],
   "/glossar/": [
     {
-      "start": "Was ist ein Kniestock und was zeigt der U-Wert? Such",
+      "start": "Was ist ein Kniestock und was zeigt der U-Wert? Die ",
       "href": "/holzbau-lexikon/",
       "label": "Holzbau-Lexikon",
       "before": "Drehbare Modelle von Dachstühlen und Holzverbindungen finden Sie im ",

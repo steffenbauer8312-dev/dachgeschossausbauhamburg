@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/sitemap.mjs",
+    "build": "astro build && node scripts/sitemap.mjs && npm run check:texte",
+    "check:texte": "node scripts/redaktion.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
