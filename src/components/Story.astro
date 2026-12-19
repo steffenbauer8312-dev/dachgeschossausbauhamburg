@@ -17,8 +17,8 @@ const directoryType=path==='/faq/'?'Fragen':path==='/glossar/'?'Begriffe':'';
 const entries=directory.filter(d=>d.category===directoryType).sort((a,b)=>a.label.localeCompare(b.label,'de'));
 const parent=page.parent||path.split('/').slice(0,-2).join('/')+'/';
 const children=directoryType?[]:Object.entries(pages).filter(([url,item])=>url!==path && (item.parent||url.split('/').slice(0,-2).join('/')+'/')===path);
-const related=Array.from(new Map([...links,...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
 const parentLabel=pages[parent]?.h1 || 'Startseite';
+const related=Array.from(new Map([...links,...(parent==='/'?[]:[{href:parent,label:parentLabel}]),...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
 const base='https://www.dachgeschossausbauhamburg.de';
 const schema=[
 {'@type':'BreadcrumbList',itemListElement:[{name:'Startseite',url:'/'},...(parent==='/'?[]:[{name:parentLabel,url:parent}]),{name:h1,url:path}].map(({name,url},i)=>({'@type':'ListItem',position:i+1,name,item:base+url}))},
@@ -28,7 +28,7 @@ const schema=[
 <BaseLayout {title} {description} currentPath={path}>
 <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':schema})}/>
 <article class="story">
-<header class="paper"><div class:list={["frame", {"bildkopf": titelbild}]}><div><a class="kicker" href={parent}>← {parentLabel}</a>
+<header class="paper"><div class:list={["frame", {"bildkopf": titelbild}]}><div>
 <h1>{h1}</h1><p class="standfirst">{intro}</p>
 {service&&<p class="mt-4">Für die vereinbarten Arbeiten schließen Sie den Vertrag direkt mit uns als Generalunternehmer.</p>}
 </div>
