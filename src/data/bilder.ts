@@ -101,10 +101,15 @@ export const titelbilder: Partial<Record<string, Bild>> = {
   '/ratgeber/hitzeschutz/': bilder.schutz,
   '/prozess/': bilder.modell,
   '/projekte/': bilder.fenster,
-  '/standorte/': bilder.stadt,
 };
 
 export const detailbilder: Record<string, Record<string, { bild: Bild; text: string }>> = {
+  '/projekte/': {
+    stadtteile: {
+      bild: bilder.stadt,
+      text: 'Wie viel Platz eine Gaube schafft, zeigt der Schnitt durch den eigenen Dachraum.',
+    },
+  },
   '/leistungen/innenausbau/': {
     'kapitel-2': {
       bild: bilder.bad,

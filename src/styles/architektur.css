@@ -35,12 +35,6 @@ main :is(.cta-primary,.cta-secondary):not(#kontakt-formular *){border-radius:3px
   content:"";z-index:-1;
   background:linear-gradient(90deg,rgba(13,25,22,.80),rgba(17,29,25,.66) 46%,rgba(16,23,19,.12) 68%,rgba(16,23,19,.08));
 }
-.bildquelle{
-  position:absolute;bottom:12px;right:14px;color:#fff;
-  background:#15241fbc;padding:4px 9px;border-radius:2px;
-  font:500 11px/1.5 Werk,system-ui,sans-serif;letter-spacing:.025em
-}
-.hero>.bildquelle{bottom:14px;right:6%}
 .bildkopf{display:grid;align-items:center;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:6%}
 .story header.paper:has(.bildkopf){padding-block:clamp(36px,4.2vw,72px)}
 .story .bildkopf h1{font-size:clamp(2.4rem,4.05vw,4.3rem)}
@@ -106,7 +100,6 @@ main .hero h1{color:white;font-size:clamp(5rem,7.7vw,9rem);line-height:.96;font-
  .bild-hero,.hero:before{height:clamp(510px,79vw,660px)}
  .bild-hero{object-position:38% center}
  .hero:before{background:linear-gradient(to bottom,#0c171a42,#13211fe0 78%,#20332f),linear-gradient(90deg,#17211fcc,transparent 90%)}
- .hero>.bildquelle{bottom:auto;top:10px;right:5.5%}
 .copy{padding:110px 0 66px}.hero .intro{font-size:16px}.actions{gap:20px}
 main .hero h1{font-size:clamp(48px,12.9vw,84px)}
 .kicker{font-size:10px;letter-spacing:.13em}.kicker:before{width:22px}
@@ -131,3 +124,19 @@ main .hero h1{font-size:clamp(48px,12.9vw,84px)}
 .prosepart details[open] p{padding:0 12px 12px 0}
 .story .prosepart summary{gap:20px}
 @media print{.mast,.end,aside,.chapters,.linklist,.library input,.library label,#hits{display:none!important}.storygrid{display:block}.story .paper,.storygrid{padding:12px 0}.story h1{font-size:26pt}.story .prosepart h2{font-size:18pt;break-after:avoid}.prosepart p{font-size:11pt}}
+
+.vergleich{border-collapse:collapse;table-layout:fixed;width:100%;margin:24px 0 12px;color:var(--ink);font-size:16px;line-height:1.55}
+.vergleich th,.vergleich td{padding:16px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.vergleich th:first-child{width:26%}
+.vergleich thead{background:var(--ink);color:white}
+.vergleich tbody th{background:var(--paper)}
+.vergleich td span{display:none}
+.fachlinks{display:grid;gap:12px;margin:22px 0 8px}
+.fachlinks a{color:#883b22;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+@media(max-width:980px){
+  .vergleich,.vergleich tbody,.vergleich tr,.vergleich td,.vergleich tbody th{display:block}
+  .vergleich thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .vergleich tbody th:first-child{width:100%;background:var(--ink);color:white}
+  .vergleich td span{display:block;font-size:14px;color:#81381f;font-weight:700;margin-bottom:4px}
+  .vergleich tr{margin-bottom:20px;break-inside:avoid}
+}

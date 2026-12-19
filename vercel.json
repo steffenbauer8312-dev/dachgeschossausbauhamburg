@@ -808,22 +808,22 @@
     },
     {
       "source": "/faq/warum-ist-hamburg-besonders-geeignet-fr-dg-ausbau/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/faq/warum-ist-hamburg-besonders-geeignet-fr-dg-ausbau",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/faq/welche-hamburger-stadtteile-sind-besonders-beliebt-fr-dg-ausbau/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/faq/welche-hamburger-stadtteile-sind-besonders-beliebt-fr-dg-ausbau",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
@@ -1128,72 +1128,72 @@
     },
     {
       "source": "/standorte/altona/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/altona",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/bergedorf/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/bergedorf",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/eimsbuettel/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/eimsbuettel",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/eppendorf/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/eppendorf",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/harburg/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/harburg",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/vergleich/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/vergleich",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/winterhude/",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
       "source": "/standorte/winterhude",
-      "destination": "/standorte/",
+      "destination": "/projekte/",
       "statusCode": 301
     },
     {
@@ -1319,6 +1319,26 @@
     {
       "source": "/standorte/wandsbek",
       "destination": "/bezirke/#thema-9",
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte/",
+      "destination": "/projekte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/standorte",
+      "destination": "/projekte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/individuelle-zimmererarbeiten/",
+      "destination": "/leistungen/holzbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/individuelle-zimmererarbeiten",
+      "destination": "/leistungen/holzbau/",
       "statusCode": 301
     }
   ]

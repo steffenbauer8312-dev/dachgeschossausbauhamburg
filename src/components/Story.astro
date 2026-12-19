@@ -32,7 +32,6 @@ const schema=[
 </div>
 {titelbild && <figure>
   <AusbauBild bild={titelbild} platz="titel" />
-  <figcaption class="bildquelle">Visualisierung</figcaption>
 </figure>}
 </div></header>
 <div class="frame storygrid blockspace"><div class="prosepart">
@@ -45,10 +44,20 @@ const schema=[
 {entries.map(e=><details id={e.id} data-entry><summary>{e.label}</summary><p>{e.body}</p>{!e.href.startsWith(path+'#')&&<a href={e.href}>{e.topic} →</a>}</details>)}
 </section>}
 {children.length>0&&<section><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{p.h1}<span>↗</span></a>)}</div></section>}
-{sections.map(({id,heading,paragraphs})=><section id={id}><h2>{heading}</h2>{paragraphs.map(p=><p>{p}</p>)}
+{sections.map(({id,heading,paragraphs,table,references})=><section id={id}>
+<h2 id={id+'-titel'}>{heading}</h2>
+{paragraphs.map(p=><p>{p}</p>)}
+{table && <table class="vergleich" aria-labelledby={id+'-titel'}>
+  <thead><tr>{table.columns.map(c=><th scope="col">{c}</th>)}</tr></thead>
+  <tbody>{table.rows.map(([label,...cells])=><tr>
+    <th scope="row">{label}</th>
+    {cells.map((value,i)=><td><span aria-hidden="true">{table.columns[i+1]}</span>{value}</td>)}
+  </tr>)}</tbody>
+</table>}
+{references && <div class="fachlinks">{references.map(({href,label})=><a href={href}>{label} →</a>)}</div>}
 {details?.[id] && <figure class="detailmotiv">
   <AusbauBild bild={details[id].bild} platz="detail" />
-  <figcaption>Visualisierung · {details[id].text}</figcaption>
+  <figcaption>{details[id].text}</figcaption>
 </figure>}
 </section>)}
 {page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p>{t.body}</p></details>)}</section>}
