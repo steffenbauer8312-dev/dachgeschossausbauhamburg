@@ -140,3 +140,19 @@ main .hero h1{font-size:clamp(48px,12.9vw,84px)}
   .vergleich td span{display:block;font-size:14px;color:#81381f;font-weight:700;margin-bottom:4px}
   .vergleich tr{margin-bottom:20px;break-inside:avoid}
 }
+
+#kontakt-formular > h2,main > section.bg-primary.text-white h1 {color:#fff}
+#kontakt-formular :is(input,textarea)::placeholder{color:#e6e6e6;opacity:1}
+#kontakt-formular :is(input,textarea,select){border-color:#bdbdbd}
+#kontakt-formular :is(input,textarea,select):focus{border-color:white}
+.prosepart [data-copy]{color:#76331e;text-decoration:underline;text-underline-offset:4px;padding-block:10px;font-weight:650}
+.vorlage{background:var(--paper);padding:16px}
+.vergleich tr:target{outline:2px solid var(--rust);scroll-margin-top:6rem}
+.notizen{display:none}
+@media print{
+.notizen{display:block;min-height:42mm;break-inside:avoid;line-height:10mm;background:repeating-linear-gradient(transparent 0 9.6mm,#777 9.6mm 10mm);print-color-adjust:exact;border-bottom:1px solid #999}
+.prosepart [data-copy],#print-plan{display:none}
+}
+
+#kontakt-formular #leadgen-form > p.text-xs {color:#ebebeb}
+#kontakt-formular #leadgen-form > p.text-xs a {color:white}

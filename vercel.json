@@ -1340,6 +1340,276 @@
       "source": "/leistungen/holzbau/individuelle-zimmererarbeiten",
       "destination": "/leistungen/holzbau/",
       "statusCode": 301
+    },
+    {
+      "source": "/bezirke",
+      "destination": "/bezirke/",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/wie-lange-dauert-eine-dachsanierung-in-hamburg",
+      "destination": "/faq/wie-lange-dauert-eine-dachsanierung-in-hamburg/",
+      "statusCode": 301
+    },
+    {
+      "source": "/foerderrechner",
+      "destination": "/foerderrechner/",
+      "statusCode": 301
+    },
+    {
+      "source": "/fuer-investoren",
+      "destination": "/fuer-investoren/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/61-hbauo",
+      "destination": "/glossar/61-hbauo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/62-hbauo",
+      "destination": "/glossar/62-hbauo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/digitaler-bauantrag",
+      "destination": "/glossar/digitaler-bauantrag/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar/hbauo",
+      "destination": "/glossar/hbauo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossar",
+      "destination": "/glossar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone/balkonbau-holz",
+      "destination": "/leistungen/balkone/balkonbau-holz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone/carportbau",
+      "destination": "/leistungen/balkone/carportbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone/holzgaragenbau",
+      "destination": "/leistungen/balkone/holzgaragenbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone",
+      "destination": "/leistungen/balkone/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone/terrassenueberdachung",
+      "destination": "/leistungen/balkone/terrassenueberdachung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/balkone/vordachbau",
+      "destination": "/leistungen/balkone/vordachbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/dachanhebung",
+      "destination": "/leistungen/dachausbau/dachanhebung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/dachbalkonbau",
+      "destination": "/leistungen/dachausbau/dachbalkonbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/dachbodenausbau",
+      "destination": "/leistungen/dachausbau/dachbodenausbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/dachfenstereinbau",
+      "destination": "/leistungen/dachausbau/dachfenstereinbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachausbau/dachterrassenbau",
+      "destination": "/leistungen/dachausbau/dachterrassenbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/dachstuhlbau",
+      "destination": "/leistungen/dachstuhl/dachstuhlbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/dachstuhlsanierung",
+      "destination": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung",
+      "destination": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl",
+      "destination": "/leistungen/dachstuhl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/dachstuhl/kniestockerh%C3%B6hung",
+      "destination": "/leistungen/dachstuhl/kniestockerh%C3%B6hung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung/aufsparrendaemmung",
+      "destination": "/leistungen/daemmung/aufsparrendaemmung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung/dachboden-daemmen",
+      "destination": "/leistungen/daemmung/dachboden-daemmen/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/daemmung/zwischensparren",
+      "destination": "/leistungen/daemmung/zwischensparren/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/fachwerksanierung",
+      "destination": "/leistungen/fassade/fachwerksanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/holzfassadenbau",
+      "destination": "/leistungen/fassade/holzfassadenbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade/holzfassadensanierung",
+      "destination": "/leistungen/fassade/holzfassadensanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/fassade",
+      "destination": "/leistungen/fassade/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/anbau-holzbauweise",
+      "destination": "/leistungen/holzbau/anbau-holzbauweise/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/holzrahmenbau",
+      "destination": "/leistungen/holzbau/holzrahmenbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau",
+      "destination": "/leistungen/holzbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/holzbau/ingenieurholzbau",
+      "destination": "/leistungen/holzbau/ingenieurholzbau/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung/dachsanierung",
+      "destination": "/leistungen/instandsetzung/dachsanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung/dachueberstand",
+      "destination": "/leistungen/instandsetzung/dachueberstand/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung/holzbalkendecke-sanieren",
+      "destination": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leistungen/instandsetzung",
+      "destination": "/leistungen/instandsetzung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/materialien",
+      "destination": "/materialien/",
+      "statusCode": 301
+    },
+    {
+      "source": "/projekte",
+      "destination": "/projekte/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/brandschutz",
+      "destination": "/ratgeber/brandschutz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/dachsanierung",
+      "destination": "/ratgeber/dachsanierung/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/denkmalschutz",
+      "destination": "/ratgeber/denkmalschutz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/foerdermittel",
+      "destination": "/ratgeber/foerdermittel/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/gauben",
+      "destination": "/ratgeber/gauben/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/hitzeschutz",
+      "destination": "/ratgeber/hitzeschutz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber",
+      "destination": "/ratgeber/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/kniestock",
+      "destination": "/ratgeber/kniestock/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/schallschutz",
+      "destination": "/ratgeber/schallschutz/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratgeber/vermieter",
+      "destination": "/ratgeber/vermieter/",
+      "statusCode": 301
+    },
+    {
+      "source": "/rechner",
+      "destination": "/rechner/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ueber-uns",
+      "destination": "/ueber-uns/",
+      "statusCode": 301
     }
   ]
 }

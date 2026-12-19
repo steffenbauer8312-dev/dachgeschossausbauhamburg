@@ -25,7 +25,13 @@
           "Suchen Sie im Hamburger Behördenfinder mit Straße und Hausnummer des Baugrundstücks. Postanschrift des Eigentümers und Baustellenadresse können in verschiedenen Bezirken liegen. Für Sondergebiete kann eine andere Zuständigkeit ausgewiesen sein. Verwenden Sie für die Kontaktaufnahme den dort genannten Dienst und die aktuelle Verfahrensbezeichnung.",
           "Für die erste Anfrage genügen oft wenige präzise Angaben, um die Frage einzuordnen. Nennen Sie das Grundstück, die im letzten Bescheid genehmigte Nutzung, die gewünschte Änderung und die betroffene Gebäudeseite. Halten Sie das Aktenzeichen einer früheren Genehmigung bereit."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "https://www.hamburg.de/service/info/111280340/n0/",
+            "label": "Bauberatung vor Ort bei Hamburg Service finden"
+          }
+        ]
       },
       {
         "heading": "Stadtteil und Bezirk unterscheiden",
@@ -184,6 +190,15 @@
         ]
       },
       {
+        "heading": "Wie wirken sich zwei Regentage auf den Endtermin aus?",
+        "id": "bautage",
+        "paragraphs": [
+          "Ein Rechenbeispiel für einen Terminplan mit 120 m² Dachfläche und einem Team aus drei Personen. Die Fenster sollen fünf Arbeitstage vor dem Start eintreffen. Der Plan sieht zehn Arbeitstage bis zur geschlossenen Dachfläche und danach zwei Puffertage vor. Diese Annahmen dienen nur dazu, den Termin zu prüfen. Aus der Fläche allein lässt sich keine Bauzeit ableiten.",
+          "Fallen zwei Arbeitstage wetterbedingt vollständig aus, ist der Puffer verbraucht. Verschiebt sich zusätzlich der Start wegen einer fehlenden Lieferung um drei Arbeitstage, endet dieser Abschnitt drei Arbeitstage später als geplant. Das gilt, wenn sich die Verzögerungen nicht überschneiden und das Team verfügbar bleibt.",
+          "Bitten Sie für Ihr Haus um einen Wochenplan mit Lieferbestätigung, Mannschaftsstärke und dem letzten wetterfest abgeschlossenen Abschnitt. Notieren Sie daneben den tatsächlichen Stand. Liegt die Verzögerung nur beim Innenfutter eines Fensters, kann sich die Raumübergabe verschieben, obwohl das Gerüst schon abgebaut wird."
+        ]
+      },
+      {
         "heading": "Was passiert vor dem ersten Bautag?",
         "paragraphs": [
           "Zuerst muss feststehen, ob die Deckung allein erneuert wird oder ob Gauben, Fenster oder die Nutzung geändert werden. Vorbereitende Untersuchungen, Planung, erforderliche Freigaben und Lieferzeiten gehören in den Vorlauf. Für ein Sonderfenster kann der verbindliche Bestelltermin den Beginn der Arbeiten stärker bestimmen als die Dauer der Montage.",
@@ -213,7 +228,7 @@
       },
       {
         "href": "/leistungen/instandsetzung/dachsanierung/",
-        "label": "Arbeiten an Ihrem Dach"
+        "label": "Dachdeckung und Dämmung erneuern"
       },
       {
         "href": "/prozess/",
@@ -235,7 +250,7 @@
         "href": "/ratgeber/vermieter/"
       },
       {
-        "label": "Dachaufstockung",
+        "label": "Eine Etage aufstocken",
         "href": "/leistungen/dachaufstockung/"
       },
       {
@@ -269,9 +284,16 @@
         "heading": "Was bleibt von der zusätzlichen Miete?",
         "paragraphs": [
           "Ein frei gewähltes Rechenbeispiel macht die Unterschiede sichtbar. Bei einer Investition von 300.000 Euro und 1.200 Euro monatlicher Nettokaltmiete ergeben sich bei durchgehender Vermietung 14.400 Euro im Jahr. Geteilt durch die Investition entspricht das einer Bruttorendite von 4,8 Prozent. Die Zahlen dienen nur zur Erklärung des Rechenwegs.",
-          "Steht die Wohnung im ersten Jahr zwei Monate leer, fließen im ersten Jahr nur zehn Monatsmieten zu. Das sind 12.000 Euro insgesamt. Setzen Sie beispielhaft weitere 2.000 Euro für laufende Ausgaben an, die der Eigentümer selbst trägt, verbleiben 10.000 Euro vor Finanzierung und Steuern. Vergleichen Sie diesen Betrag mit dem Kapitaldienst für dasselbe Jahr."
+          "Steht die Wohnung im ersten Jahr zwei Monate leer, fließen im ersten Jahr nur zehn Monatsmieten zu. Das sind 12.000 Euro insgesamt. Setzen Sie beispielhaft weitere 2.000 Euro für laufende Ausgaben an, die der Eigentümer selbst trägt, verbleiben 10.000 Euro vor Finanzierung und Steuern. Vergleichen Sie diesen Betrag mit dem Kapitaldienst für dasselbe Jahr.",
+          "Schon ein Monat ohne Miete senkt die Einnahmen auf 13.200 Euro. Bezogen auf 300.000 Euro sind das 4,4 Prozent vor weiteren Kosten. Mit dieser Gegenrechnung sehen Sie, welchen Unterschied der erste Vermietungstermin macht."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "references": [
+          {
+            "href": "/rechner/#rendite",
+            "label": "Rendite selbst berechnen"
+          }
+        ]
       },
       {
         "heading": "Eine große oder zwei kleine Wohnungen?",
@@ -318,6 +340,22 @@
     "intro": "Prüfen Sie zuerst, welche Nutzung für das Dachgeschoss genehmigt ist. Ein Abstellboden, ein bestehendes Zimmer und eine neue Wohnung werfen unterschiedliche Fragen auf.",
     "sections": [
       {
+        "heading": "Speicher, vorhandenes Zimmer oder neue Wohnung?",
+        "paragraphs": [
+          "Ein Speicher soll mit der Wohnung darunter verbunden werden. Die neue Nutzung und der Durchbruch durch die Decke gehören in dieselbe Projektbeschreibung. Der Grundriss darunter zeigt, welche Räume von der Treppe betroffen sind.",
+          "Ein vorhandenes Dachzimmer soll ein Arbeitszimmer innerhalb derselben Wohnung werden. Prüfen Sie zuerst, ob der Raum bereits als Aufenthaltsraum genehmigt ist und welche baulichen Arbeiten hinzukommen.",
+          "Eine zusätzliche Wohnung soll entstehen. Zeichnen Sie den eigenen Zugang, den Weg bis ins Freie und die Lage der Aufenthaltsräume ein. Stellen Sie außerdem dar, wie sich die Anzahl der Nutzungseinheiten im Gebäude verändert.",
+          "Die folgenden Hinweise beziehen sich auf die seit Januar 2026 geltende Hamburger Bauordnung. Stand der Übersicht ist Dezember 2026. Bei älteren Anträgen ist die anwendbare Fassung gesondert zu klären."
+        ],
+        "id": "kapitel-5",
+        "references": [
+          {
+            "href": "/glossar/hbauo/#kapitel-2",
+            "label": "Das Verfahren im früheren Bescheid zuordnen"
+          }
+        ]
+      },
+      {
         "heading": "Was ist bereits genehmigt?",
         "paragraphs": [
           "Vergleichen Sie den letzten genehmigten Grundriss mit dem heutigen Zustand. Ein beheizter oder möblierter Raum allein belegt keine genehmigte Wohnnutzung. Bei fehlenden Unterlagen hilft eine Anfrage zur Bauakte."
@@ -351,15 +389,6 @@
           "Halten Sie Grundrisse, einen Schnitt mit Höhen und eine Beschreibung der künftigen Nutzung bereit. Markieren Sie Treppe, Wohnungseingang und mögliche Rettungswege. So lässt sich eingrenzen, wo eine fachliche Prüfung nötig ist."
         ],
         "id": "kapitel-4"
-      },
-      {
-        "heading": "Drei Fälle aus der Planung",
-        "paragraphs": [
-          "Ein vorhandenes Dachzimmer soll ein Arbeitszimmer innerhalb derselben Wohnung werden. Prüfen Sie zuerst, ob der Raum bereits als Aufenthaltsraum genehmigt ist und welche baulichen Arbeiten hinzukommen.",
-          "Ein Speicher soll mit der Wohnung darunter verbunden werden. Die neue Nutzung und der Durchbruch durch die Decke gehören in dieselbe Projektbeschreibung. Der Grundriss darunter zeigt, welche Räume von der Treppe betroffen sind.",
-          "Eine zusätzliche Wohnung soll entstehen. Zeichnen Sie den eigenen Zugang, den Weg bis ins Freie und die Lage der Aufenthaltsräume ein. Stellen Sie außerdem dar, wie sich die Anzahl der Nutzungseinheiten im Gebäude verändert."
-        ],
-        "id": "kapitel-5"
       },
       {
         "heading": "Welche Unterlagen fehlen noch?",
@@ -458,7 +487,13 @@
           "Seit dem 1. Januar 2026 findet sich das vereinfachte Baugenehmigungsverfahren in § 63 HBauO. Wer eine ältere Genehmigung nach § 61 liest, sollte deshalb zuerst das Bescheiddatum und die ausgeschriebene Verfahrensbezeichnung feststellen. Die frühere Genehmigung wird durch die neue Nummerierung nicht zum Nachweis einer Verfahrensfreiheit.",
           "Prüfen Sie auf dem genehmigten Plan auch die Bezeichnung des Dachraums. Ein Bescheid für ein Wohnhaus beantwortet allein noch nicht, ob der betreffende Speicher als Zimmer genehmigt wurde."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/glossar/hbauo/#kapitel-2",
+            "label": "Zum Paragraphenvergleich nach Bescheiddatum"
+          }
+        ]
       },
       {
         "heading": "Gaube und Nutzung getrennt betrachten",
@@ -564,7 +599,8 @@
       {
         "heading": "Ein Beispiel für einen Planwechsel",
         "paragraphs": [
-          "Der Grundriss zeigt eine Gaube mit zwei Fenstern. Im neuen Schnitt ist daraus eine breitere Öffnung geworden. Prüfen Sie vor der Abgabe, ob Straßenansicht, Grundriss und Baubeschreibung bereits dieselbe Lösung zeigen. Eine korrigierte Zeichnung kann auch Auswirkungen auf den Nachweis der betroffenen Fläche haben."
+          "Der Grundriss zeigt eine Gaube mit zwei Fenstern. Im neuen Schnitt ist daraus eine breitere Öffnung geworden. Prüfen Sie vor der Abgabe, ob Straßenansicht, Grundriss und Baubeschreibung bereits dieselbe Lösung zeigen. Eine korrigierte Zeichnung kann auch Auswirkungen auf den Nachweis der betroffenen Fläche haben.",
+          "Ein möglicher Dateiname für Ihre eigene Ablage ist DG_Grundriss_2026-12-15_Rev02.pdf. Tragen Sie in die Planliste ein, dass diese Fassung die Rev01 ersetzt, und notieren Sie die geänderte Fensterachse. Für die Einreichung gelten die Vorgaben des verwendeten Portals."
         ],
         "id": "kapitel-2"
       },
@@ -698,18 +734,30 @@
         "paragraphs": [
           "Beispiel für einen Aktenvermerk. Der Bescheid erlaubt die Gaube auf der Hofseite. Auf dem gestempelten Plan bleibt der Raum dahinter als Bodenraum bezeichnet. In der Akte fehlt ein Nachtrag zur Nutzung als Schlafzimmer. Fragen Sie deshalb gezielt nach der genehmigten Nutzung und geben Sie Aktenzeichen sowie Plannummer an."
         ],
-        "id": "thema-155"
+        "id": "thema-155",
+        "table": {
+          "columns": [
+            "Dokument",
+            "In die Aktenliste übernehmen"
+          ],
+          "rows": [
+            [
+              "Bescheid",
+              "Aktenzeichen, Datum und Bezeichnung des Verfahrens"
+            ],
+            [
+              "Genehmigter Plan",
+              "Plannummer, Geschoss, Raumbezeichnung und Freigabevermerk"
+            ],
+            [
+              "Nachtrag",
+              "Betroffene Räume, ersetzte Zeichnung und noch offene Fragen"
+            ]
+          ]
+        }
       }
     ],
     "links": [
-      {
-        "href": "/glossar/61-hbauo/",
-        "label": "§ 61 und das vereinfachte Verfahren"
-      },
-      {
-        "href": "/glossar/62-hbauo/",
-        "label": "§ 62 und Dachgauben"
-      },
       {
         "href": "/genehmigung/",
         "label": "Verfahren für Ihr Vorhaben"
@@ -811,6 +859,15 @@
         ]
       },
       {
+        "heading": "Ab welchem Gerüstpreis kippt der Vergleich?",
+        "id": "preisgrenze",
+        "paragraphs": [
+          "Setzen Sie für Angebot A den Bruttopreis aus Ihrer Gerüstanfrage ein. Beide Varianten enthalten in dieser Rechnung dieselben Malerarbeiten. Die 3.000 Euro dafür bleiben in der Gesamtsumme, ändern aber den Preisabstand nicht.",
+          "Fragen Sie in Hamburg bei einem Gerüst auf dem Gehweg, wer die Nutzung der öffentlichen Fläche klärt und welche Kosten dafür enthalten sind. Bei einem Hinterhaus lohnt eine eigene Position für den Transport vom Fahrzeug bis zum Aufstellort. Lassen Sie Standzeit und Verlängerung je Woche ausweisen, bevor Sie den Betrag übernehmen."
+        ],
+        "tool": "angebote"
+      },
+      {
         "heading": "Welche Positionen treiben die Kosten?",
         "paragraphs": [
           "Für ein zusätzliches Arbeitszimmer zählen vor allem der Zugang, die Fenster, der Bodenaufbau und die Elektroinstallation. Ein neues Bad benötigt zusätzlich Wasser, Abwasser, Lüftung und abgedichtete Flächen. Der Abstand zum vorhandenen Fallrohr kann den Leitungsweg entscheidend verändern.",
@@ -856,7 +913,13 @@
         "paragraphs": [
           "Nennen Sie die ungefähre Grundfläche, die Höhe am First und die derzeitige Nutzung. Wichtig ist auch, ob eine feste Treppe, Heizung und Leitungen vorhanden sind. Beschreiben Sie, was am Ende bezugsfertig sein soll."
         ],
-        "id": "kapitel-7"
+        "id": "kapitel-7",
+        "references": [
+          {
+            "href": "/materialien/",
+            "label": "Checkliste für die Dachbesichtigung"
+          }
+        ]
       },
       {
         "heading": "Angebote für unterschiedlich große Dachwohnungen vergleichen",
@@ -879,10 +942,6 @@
       {
         "href": "/ratgeber/foerdermittel/",
         "label": "Fördermöglichkeiten prüfen"
-      },
-      {
-        "href": "/materialien/",
-        "label": "Besichtigung vorbereiten"
       }
     ],
     "forms": [
@@ -917,6 +976,15 @@
           "Prüfen Sie unter dem künftigen Sitzplatz die Lage von Lichtschächten, Wegen und Leitungen. Wenn Stützen eine Durchfahrt blockieren würden, muss die Tragwerksplanung eine andere Anordnung oder Befestigung untersuchen."
         ],
         "id": "kapitel-1"
+      },
+      {
+        "heading": "Eine Balkontür, zwei mögliche Stützenpaare",
+        "id": "stuetzenplan",
+        "paragraphs": [
+          "Unter dem geplanten Balkon verläuft ein Weg zur Kellertür. Markieren Sie im Grundriss zuerst die volle Türbewegung, den Lichtschacht und die Breite, die Sie mit dem Fahrrad zum Rangieren brauchen. In Variante A steht die linke vordere Stütze in diesem Weg. In B liegt sie seitlich davon. Die Lage der Balkontür im Obergeschoss bleibt gleich.",
+          "Bei der verschobenen Stütze ändert sich, wie weit der Randträger über das Auflager hinausragt. Lassen Sie beide Anordnungen mit ihren Fundamenten prüfen. Für das Angebot zählen auch das Aufnehmen und Verlegen des Pflasters und die Frage, ob Regenwasser über dem Kellerzugang abtropfen könnte."
+        ],
+        "sketch": "balkon"
       },
       {
         "heading": "Balkon vor der Fassade oder Loggia im Dach?",
@@ -1024,6 +1092,37 @@
         ]
       },
       {
+        "heading": "Was gehört zum Preis für einen einzelnen Carport?",
+        "id": "einzelauftrag",
+        "paragraphs": [
+          "Beschreiben Sie eine separate Anfrage unter „Sonstiges / Beratung“ mit der Zahl der Stellplätze, dem vorhandenen Belag und der Richtung der Zufahrt. Geben Sie an, ob Sie nur den überdachten Stellplatz oder auch die Arbeiten am Boden anbieten lassen möchten. Ob wir den Einzelauftrag übernehmen können, klären wir anhand Ihrer Angaben."
+        ],
+        "table": {
+          "columns": [
+            "Position",
+            "Beispiel für die Anfrage",
+            "Offene Grenze im Angebot"
+          ],
+          "rows": [
+            [
+              "Fundamente",
+              "Der Hof ist gepflastert. Unter der linken Seite liegt eine Leitung.",
+              "Wer klärt den Verlauf, öffnet den Belag und entsorgt den Aushub?"
+            ],
+            [
+              "Entwässerung",
+              "Die Rinne soll zur Gartenseite führen.",
+              "Endet die Leistung am Fallrohr oder am geprüften Anschluss?"
+            ],
+            [
+              "Zufahrt",
+              "Nach der Montage soll das vorhandene Pflaster wieder eben liegen.",
+              "Sind Zuschnitte, Ersatzsteine und die Wiederherstellung enthalten?"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "Regenwasser und Abstellraum",
         "paragraphs": [
           "Planen Sie das Fallrohr außerhalb des Rangierbereichs. Wenn Sie einen Geräteraum ergänzen möchten, prüfen Sie, ob seine Tür auch bei abgestelltem Auto erreichbar ist."
@@ -1092,6 +1191,15 @@
         ]
       },
       {
+        "heading": "Wie beschreibe ich die Holzgarage im Angebot?",
+        "id": "garagenangebot",
+        "paragraphs": [
+          "Ein Beispiel für eine einzelne Garage mit Werkbank. Im Preis sollen die Außenwände mit fertiger Holzbekleidung, das gedeckte Dach mit Rinne, die Toranlage samt Montage und die Einstellung des Antriebs enthalten sein. Der Bauherr möchte die Werkbank und die Innenverkleidung später selbst montieren.",
+          "An der Grenze zwischen beiden Leistungen brauchen Sie einen Plan. Wo liegen hinter der künftigen Verkleidung die Befestigungspunkte? Lässt sich die Torschiene nach dem Einbau eines Regals noch erreichen? Lassen Sie die freie Toröffnung bei vollständig geöffnetem Tor und die fertige Innenbreite an der Werkbank eintragen.",
+          "Für eine eigenständige Anfrage wählen Sie „Sonstiges / Beratung“ und nennen die vorgesehenen Eigenleistungen. Klären Sie vor der Bestellung, ob Bodenplatte, Stromanschluss, Entwässerung und die Abnahme des Tors zum Auftrag gehören. Ein vorhandener Boden muss zur geplanten Konstruktion passen."
+        ]
+      },
+      {
         "heading": "Werkbank oder Fahrradraum?",
         "paragraphs": [
           "Legen Sie fest, was bei geparktem Auto erreichbar bleiben soll. Ein eigener Seiteneingang kann sinnvoll sein, wenn Fahrräder täglich genutzt werden. Besprechen Sie auch, wie Feuchtigkeit eines nassen Fahrzeugs abziehen kann."
@@ -1136,7 +1244,7 @@
     "h1": "Balkone, Überdachungen und Stellplätze in Hamburg",
     "title": "Holzbalkon, Terrassendach, Carport und Garage in Hamburg",
     "description": "Was passt an Ihr Haus? Vergleichen Sie Balkon, Vordach, Terrassendach, Carport und Holzgarage nach Platzbedarf, Anschluss und Nutzung.",
-    "intro": "Ein Sitzplatz im Obergeschoss, ein geschützter Eingang oder ein Stellplatz im Hof brauchen unterschiedliche Anschlüsse an das Haus.",
+    "intro": "Für einen Holzbalkon, ein Terrassendach, ein Vordach, einen Carport oder eine Holzgarage können Sie jeweils eine eigene Anfrage stellen. Nennen Sie bei einem Einzelvorhaben den vorhandenen Untergrund und die gewünschten Nebenarbeiten. Wir prüfen den möglichen Auftragsumfang für Ihr Grundstück.",
     "sections": [
       {
         "heading": "Welche Fläche soll frei bleiben?",
@@ -1251,6 +1359,15 @@
         ]
       },
       {
+        "heading": "Wo endet das Dach vor der Küche?",
+        "id": "fensterschnitt",
+        "paragraphs": [
+          "Im selben Schnitt liegt die Kante der längeren Überdachung 70 cm weiter im Garten. Bleiben Wandanschluss und Dachneigung gleich, fällt die vordere Kante auch tiefer aus. Von der Küchenarbeitsplatte aus kann die Rinne deshalb mehr vom Himmel verdecken.",
+          "Stellen Sie sich für beide Varianten an dieselbe Stelle in der Küche. Lassen Sie die geplante Unterkante von einem sicheren Standplatz aus mit einer Markierung am Haus oder an einer Messlatte zeigen. Klären Sie anschließend, ob der Tisch samt zurückgezogenem Stuhl unter die kürzere Variante passt."
+        ],
+        "sketch": "kueche"
+      },
+      {
         "heading": "Anschluss an die Rückfassade",
         "paragraphs": [
           "Prüfen Sie die Lage von Rollladenkästen, Außenleuchten und Fenstern im Obergeschoss. Lassen Sie bei einer gedämmten Fassade die Befestigung am Haus mit einer eigenständig getragenen Konstruktion vergleichen."
@@ -1308,7 +1425,8 @@
         "heading": "Wo wartet der Besuch, wenn die Tür aufgeht?",
         "paragraphs": [
           "Am Einfamilienhaus steht meist eine Person vor der Tür. Beim Mehrfamilienhaus kann gleichzeitig jemand mit einem Kinderwagen herausfahren, während ein Paket übergeben wird. Zeichnen Sie den Türflügel ganz geöffnet ein. Markieren Sie daneben den trockenen Wartebereich und den Weg zur Klingel.",
-          "Legen Sie anschließend fest, von welcher Seite das Licht kommen soll. Steht ein Besucher zwischen Leuchte und Schild, verdeckt sein Schatten die Namen. Zeigen Sie die gewünschte Leitungsführung und den Wandaufbau bei der Anfrage. So lassen sich Befestigung und Anschluss vor der Montage klären."
+          "Legen Sie anschließend fest, von welcher Seite das Licht kommen soll. Steht ein Besucher zwischen Leuchte und Schild, verdeckt sein Schatten die Namen. Zeigen Sie die gewünschte Leitungsführung und den Wandaufbau bei der Anfrage. So lassen sich Befestigung und Anschluss vor der Montage klären.",
+          "Bei einem einzelnen Vordach nutzen Sie im Formular „Sonstiges / Beratung“. Nennen Sie neben der Türbreite auch den Abstand zum nächsten Fenster und ob die Fassade gerade saniert wird. So lässt sich klären, welche Arbeiten Sie separat beauftragen können."
         ],
         "id": "eingang",
         "references": [
@@ -1317,6 +1435,32 @@
             "label": "Überdachungen am Haus vergleichen"
           }
         ]
+      },
+      {
+        "heading": "Woran kann das Vordach befestigt werden?",
+        "id": "wandvergleich",
+        "paragraphs": [
+          "Ein Foto von der Haustür zeigt, wie breit das Dach sein darf. Für die Befestigung zählt der Aufbau hinter der sichtbaren Oberfläche. Legen Sie vorhandene Fassadenpläne oder Fotos aus der Bauzeit zur Anfrage. Wenn die Wand unbekannt ist, sollte die Bestandsprüfung als eigener Schritt im Angebot stehen."
+        ],
+        "table": {
+          "columns": [
+            "Bestand",
+            "Was vor der Bestellung fehlt",
+            "Was ins Angebot gehört"
+          ],
+          "rows": [
+            [
+              "Gedämmte Massivwand",
+              "Dicke der Dämmung, tragender Untergrund und Lage der Leitungen",
+              "Geplanter Lastabtrag in die Wand, Abdichtung der Durchdringungen und Reparatur der Putzfläche"
+            ],
+            [
+              "Holzwand mit Bekleidung",
+              "Position der Ständer, Luftschicht und Verlauf der wasserführenden Ebene",
+              "Geprüfte Anschlusspunkte, Öffnen und Wiederschließen der Bekleidung, Schutz des Wandaufbaus"
+            ]
+          ]
+        }
       },
       {
         "heading": "Wasser vom Eingang wegführen",
@@ -1350,28 +1494,30 @@
     ],
     "links": [
       {
-        "label": "Holzbalkone und Überdachungen in Hamburg",
-        "href": "/leistungen/balkone/"
-      },
-      {
         "label": "Leistungsumfang vergleichen",
         "href": "/leistungen/"
       }
     ]
   },
   "/leistungen/dachaufstockung/": {
-    "title": "Dachaufstockung in Hamburg | Ein Geschoss mehr planen",
-    "description": "Ein zusätzliches Geschoss auf dem Bestandsgebäude planen. Was Tragwerk, Treppenhaus, Baustellenzugang und Wetterschutz für den Aufwand bedeuten.",
-    "h1": "Dachaufstockung in Hamburg",
+    "title": "Dachaufstockung Hamburg – ein weiteres Geschoss planen",
+    "description": "Dachaufstockung in Hamburg mit eigener Etage planen. Außenwände, Treppe, Lastabtrag und Montage im bewohnten Haus aufeinander abstimmen.",
+    "h1": "Ein zusätzliches Geschoss für Ihr Haus in Hamburg",
     "intro": "Wenn unter dem bestehenden Dach zu wenig Platz für die gewünschte Wohnung bleibt, kann ein zusätzliches Geschoss die Lösung sein. Ob es auf das Haus passt, hängt vom Tragwerk, der zulässigen Gebäudeform und dem Zugang zur neuen Etage ab.",
     "sections": [
       {
-        "heading": "Das Dach anheben oder ein Geschoss ergänzen?",
+        "heading": "Wie viel Fläche soll die neue Etage haben?",
         "paragraphs": [
-          "Fehlt hauptsächlich an den Rändern des Dachraums Höhe, lohnt sich ein Entwurf mit angehobenem Dach. Soll ein zusätzliches Geschoss mit eigener Raumaufteilung entstehen, vergleichen Sie diesen Entwurf mit einer Aufstockung.",
-          "Lassen Sie beide Varianten im Gebäudeschnitt darstellen. Tragen Sie den Treppenaustritt, die nutzbaren Raumhöhen und den neuen Dachabschluss ein. So erkennen Sie, welche Lösung die gewünschten Zimmer tatsächlich ermöglicht."
+          "Zeichnen Sie die Außenkante der neuen Etage in den Grundriss darunter. Bei einem zurückgesetzten Geschoss liegen die neuen Wände oft neben den vorhandenen tragenden Wänden. Lassen Sie den Übergang zwischen den Geschossen und die Fortsetzung der Treppe gemeinsam prüfen.",
+          "Reicht die heutige Grundfläche aus und fehlt nur Höhe unter den Schrägen, lohnt zuerst ein Blick auf den Erhalt des Dachstuhls."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/dachausbau/dachanhebung/",
+            "label": "Vorhandenes Dach anheben"
+          }
+        ]
       },
       {
         "heading": "Wie kommen die Lasten bis ins Fundament?",
@@ -1403,7 +1549,13 @@
           "Bei einem Staffelgeschoss rückt die Außenwand der neuen Etage gegenüber der Fassade zurück. Auf der Straßenseite kann das den Blick vom Gehweg auf das neue Geschoss verändern. Innen fehlt dann ein Streifen, der sich etwa bei zwei nebeneinanderliegenden Kinderzimmern bemerkbar macht. Prüfen Sie in der Ansicht von der Straße und im möblierten Grundriss, an welcher Seite der Rücksprung am wenigsten einschränkt.",
           "Soll auf dem verbleibenden Dachstreifen eine Terrasse entstehen, braucht sie einen eigenen Entwurf. Die Breite des Rücksprungs allein sagt wenig darüber aus, ob dort neben einem Austritt auch ein Sitzplatz möglich ist. Vergleichen Sie auch den verbleibenden Abstand zwischen der Terrassentür und der Außenkante, wenn die künftige Fassadenbekleidung bereits berücksichtigt ist."
         ],
-        "id": "kapitel-5"
+        "id": "kapitel-5",
+        "references": [
+          {
+            "href": "/leistungen/fassade/holzfassadenbau/#giebel",
+            "label": "Giebel mit Holz verkleiden"
+          }
+        ]
       },
       {
         "heading": "Was lässt sich vorfertigen?",
@@ -1411,7 +1563,13 @@
           "Einzelne Holzwände lassen sich im Werk mit Fensteröffnungen vorbereiten. Bei Raummodulen stehen ganze Raumabschnitte bereits vor der Anlieferung fest. Das hat Folgen für Ihre Entscheidungen. Wo die Badwand steht und auf welcher Seite die Leitungen ankommen, muss bei einem vorgefertigten Bad früh geklärt sein.",
           "Bitten Sie bei einem Vergleich mit einer vor Ort gemauerten Etage um zwei Termine je Variante. Wann müssen Sie den Grundriss verbindlich freigeben, und bis wann lassen sich die Anschlüsse noch ändern? Für ein Haus mit unregelmäßigen Außenwänden ist außerdem interessant, wann die tatsächlichen Anschlussmaße vorliegen und wie die Planung Abweichungen zwischen Bestand und Werkzeichnung berücksichtigt."
         ],
-        "id": "kapitel-6"
+        "id": "kapitel-6",
+        "references": [
+          {
+            "href": "/leistungen/holzbau/holzrahmenbau/#lieferzustand",
+            "label": "Lieferumfang der Holzrahmenwände abstimmen"
+          }
+        ]
       },
       {
         "heading": "Wohin mit den Bewohnern während der Arbeiten?",
@@ -1441,15 +1599,11 @@
     ],
     "links": [
       {
-        "label": "Dachanhebung als Alternative prüfen",
-        "href": "/leistungen/dachausbau/dachanhebung/"
-      },
-      {
         "label": "Genehmigung in Hamburg klären",
         "href": "/genehmigung/"
       },
       {
-        "label": "Wohnraum im vorhandenen Dach schaffen",
+        "label": "Maisonette oder separate Wohnung",
         "href": "/leistungen/dachgeschossausbau/"
       },
       {
@@ -1471,17 +1625,24 @@
     ]
   },
   "/leistungen/dachausbau/dachanhebung/": {
-    "h1": "Dachanhebung in Hamburg",
-    "title": "Dachanhebung in Hamburg | Was bleibt erhalten?",
-    "description": "Ein höheres Dach kann Platz entlang beider Außenwände schaffen. Entscheidend ist, ob der vorhandene Dachstuhl dafür weiterverwendet werden kann.",
+    "h1": "Vorhandenen Dachstuhl in Hamburg anheben",
+    "title": "Dachanhebung Hamburg – den vorhandenen Dachstuhl erhalten",
+    "description": "Lässt sich Ihr Dach als Ganzes anheben? Prüfen Sie Bestand, Anschlüsse und den Höhengewinn am fertigen Fußboden vor der Entscheidung.",
     "intro": "Ein höheres Dach kann Platz entlang beider Außenwände schaffen. Entscheidend ist, ob der vorhandene Dachstuhl dafür weiterverwendet werden kann.",
     "sections": [
       {
         "heading": "Was bleibt erhalten?",
         "paragraphs": [
-          "Lassen Sie Zustand, Verbindungen und Auflager des Dachstuhls untersuchen. Für den Variantenvergleich ist wichtig, welche Teile angehoben werden könnten und welche ohnehin zu erneuern wären."
+          "Lassen Sie Zustand, Verbindungen und Auflager des Dachstuhls untersuchen. Für den Variantenvergleich ist wichtig, welche Teile angehoben werden könnten und welche ohnehin zu erneuern wären.",
+          "Stellen Sie im Schnitt die heutige und die geplante Lage derselben Sparren übereinander. Markieren Sie den Schornstein und die Stelle, an der die Treppe oben ankommt. Dort lässt sich erkennen, welche Anschlüsse sich bei der Anhebung verändern. Ist der Dachstuhl ungeeignet und wird eine weitere Etage gebraucht, planen Sie den neuen Geschossgrundriss separat."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/dachaufstockung/",
+            "label": "Ein ganzes Geschoss ergänzen"
+          }
+        ]
       },
       {
         "heading": "Welche Höhe fehlt im fertigen Zimmer?",
@@ -1566,8 +1727,8 @@
     "parent": "/leistungen/dachgeschossausbau/"
   },
   "/leistungen/dachausbau/dachbalkonbau/": {
-    "h1": "Dachbalkon in Hamburg",
-    "title": "Dachbalkon in Hamburg | Sitzplatz und Türöffnung",
+    "h1": "Eine Dachloggia ins Hamburger Steildach einbauen",
+    "title": "Dachloggia in Hamburg – Balkon ins Steildach integrieren",
     "description": "Ein Einschnitt in die Dachfläche schafft einen geschützten Außenplatz. Prüfen Sie im Grundriss, wie viel Platz dem Zimmer dahinter bleibt.",
     "intro": "Ein Einschnitt in die Dachfläche schafft einen geschützten Außenplatz. Prüfen Sie im Grundriss, wie viel Platz dem Zimmer dahinter bleibt.",
     "sections": [
@@ -1576,14 +1737,26 @@
         "paragraphs": [
           "Zeichnen Sie Tisch, Stühle und den Schwenkbereich der Tür ein. Seitliche Dachschrägen können die Bewegungsfläche einschränken. Vergleichen Sie den Einschnitt mit einem vorgestellten Balkon, wenn Sie die Innenfläche behalten möchten."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/balkone/balkonbau-holz/",
+            "label": "Holzbalkon vor der Fassade"
+          }
+        ]
       },
       {
         "heading": "Wohin läuft das Regenwasser?",
         "paragraphs": [
           "Lassen Sie sich Türschwelle, Gefälle und Ablauf gemeinsam im Schnitt zeigen. Fragen Sie, wie der Ablauf zur Reinigung erreichbar bleibt und wohin Wasser bei einem verstopften Abfluss gelangen kann."
         ],
-        "id": "kapitel-2"
+        "id": "kapitel-2",
+        "references": [
+          {
+            "href": "/leistungen/dachausbau/dachterrassenbau/#terrassenschnitt",
+            "label": "Terrasse auf einer Dachfläche planen"
+          }
+        ]
       },
       {
         "heading": "Wie wirkt sich der Einschnitt auf das Tageslicht aus?",
@@ -1669,9 +1842,11 @@
         "heading": "Was passt überhaupt durch die Öffnung?",
         "paragraphs": [
           "Für den Transport zum Dachboden zählt neben der Größe der Luke auch der Platz darüber. Ein langer Gegenstand muss sich am oberen Ende drehen lassen, bevor er unter der Schräge anstößt. Notieren Sie die Maße des sperrigsten Gegenstands, den Sie unterbringen möchten. Vergleichen Sie diese mit der freien Öffnung und dem Abstand bis zum nächsten Balken.",
-          "Bei selten genutzter Ausrüstung kann es günstiger sein, einen Schrank aus einzelnen Teilen auf dem Speicher zusammenzusetzen. Prüfen Sie dann auch, wie sich die Teile bei späteren Arbeiten am Dach wieder entfernen lassen. Ein eigener Schalter am unteren Ende der Treppe erspart Ihnen den Rückweg nach oben, falls das Licht beim Verlassen des Speichers eingeschaltet bleibt."
+          "Bei selten genutzter Ausrüstung kann es günstiger sein, einen Schrank aus einzelnen Teilen auf dem Speicher zusammenzusetzen. Prüfen Sie dann auch, wie sich die Teile bei späteren Arbeiten am Dach wieder entfernen lassen. Ein eigener Schalter am unteren Ende der Treppe erspart Ihnen den Rückweg nach oben, falls das Licht beim Verlassen des Speichers eingeschaltet bleibt.",
+          "Nehmen wir eine freie Öffnung von 60 × 100 cm an. Eine Kiste mit 55 × 80 cm Grundfläche lässt quer nur 5 cm Spiel. Messen Sie auch vorstehende Griffe und prüfen Sie, ob der Platz zum Anheben und Drehen reicht."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "sketch": "luke"
       },
       {
         "heading": "Welche Flächen müssen zugänglich bleiben?",
@@ -1735,25 +1910,21 @@
         "id": "fenstertausch",
         "table": {
           "columns": [
-            "Bauteil",
-            "Austausch im Bestand",
-            "Größere Öffnung"
+            "Für die Anfrage",
+            "Was aufnehmen?"
           ],
           "rows": [
             [
-              "Fenster",
-              "Typenschild und Anschlussmaß aufnehmen",
-              "Breite und Lage im Sparrenfeld prüfen"
+              "Typenschild",
+              "Modell, Größe und Ausführungskennung lesbar fotografieren, soweit sicher erreichbar"
             ],
             [
-              "Außenseite",
-              "Eindeckrahmen und Zustand der Ziegel klären",
-              "Zusätzliche Dachfläche öffnen und eindecken"
+              "Innenansicht",
+              "Laibung, Griffposition und Bodenabstand zeigen"
             ],
             [
-              "Innenraum",
-              "Bestehendes Innenfutter auf Eignung prüfen",
-              "Neue Laibung, Dämmanschluss und Anstrich erfassen"
+              "Ziel",
+              "Mehr Licht, leichteres Öffnen oder zusätzlicher Platz zum Stehen?"
             ]
           ]
         },
@@ -1761,6 +1932,10 @@
           {
             "href": "/ratgeber/hitzeschutz/",
             "label": "Außenliegenden Sonnenschutz vergleichen"
+          },
+          {
+            "href": "/leistungen/dachgauben/",
+            "label": "Wenn Kopfhöhe fehlt, eine Gaube prüfen"
           }
         ]
       },
@@ -1778,7 +1953,13 @@
           "Bei einem Schwingfenster bewegt sich ein Teil des Flügels in den Raum. Lassen Sie sich die geöffnete Stellung im Schnitt zeigen. Gerade über einem Treppenlauf oder einem hohen Tisch kann der Bewegungsbereich wichtiger sein als die Größe des geschlossenen Fensters.",
           "Vergleichen Sie vor der Bestellung am konkreten Modell, wie sich die Außenscheibe von innen reinigen lässt. Bei einem hoch liegenden Fenster sollten auch der Zugang für Wartungsarbeiten und die Bedienung bei einem Antriebsausfall geklärt sein. Für den Austausch in einem bewohnten Zimmer gehört die Fläche unter der Öffnung in die Vorbereitung des Montagetermins."
         ],
-        "id": "kapitel-5"
+        "id": "kapitel-5",
+        "references": [
+          {
+            "href": "/ratgeber/schallschutz/#kapitel-3",
+            "label": "Fenster und Lüftung bei Außenlärm abstimmen"
+          }
+        ]
       },
       {
         "heading": "Sonnenschutz beim Modellvergleich",
@@ -1801,10 +1982,6 @@
       {
         "label": "Leistungsumfang vergleichen",
         "href": "/leistungen/"
-      },
-      {
-        "href": "/leistungen/dachgauben/",
-        "label": "Dachfenster und Gaube vergleichen"
       }
     ],
     "questions": [
@@ -1845,7 +2022,22 @@
         "paragraphs": [
           "Vergleichen Sie das Niveau im Wohnraum mit der Oberkante des vorgesehenen Terrassenbelags. Lassen Sie sich zeigen, wo Abdichtung, Gefälle und Wasserablauf zwischen diesen Höhen Platz finden."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/dachausbau/dachbalkonbau/",
+            "label": "Dachloggia im Steildach"
+          }
+        ]
+      },
+      {
+        "heading": "Von der Tür über den Belag bis zum Ablauf",
+        "id": "terrassenschnitt",
+        "paragraphs": [
+          "Unter der geplanten Terrasse liegt ein beheiztes Zimmer. Im Schnitt sind deshalb zwei Höhen wichtig. Oben entscheidet die fertige Belagskante, wie man aus der Wohnung tritt. Darunter muss Wasser, das durch die Fugen gelangt, auf der Abdichtung ablaufen können.",
+          "Zeichnen Sie im Türbereich auch den geöffneten Flügel ein. Wenn der Belag höher wird, können Tür, Schwelle und Anschluss der Abdichtung miteinander in Konflikt geraten. Lassen Sie die Entwässerung einschließlich des Wegs bei einem blockierten Ablauf planen. Ein abnehmbares Belagsteil hält die Kontrollstelle zugänglich."
+        ],
+        "sketch": "terrasse"
       },
       {
         "heading": "Pflanzkübel und Sitzplätze",
@@ -1889,9 +2081,9 @@
     "parent": "/leistungen/dachgeschossausbau/"
   },
   "/leistungen/dachgauben/": {
-    "title": "Dachgauben Hamburg | Gaubenbau, Einbau und Kosten",
-    "description": "Wo bringt eine Gaube mehr Platz als ein Dachfenster? Entscheiden Sie anhand von Kopfhöhe, Möblierung, Dachform und der Lage benachbarter Fenster.",
-    "h1": "Dachgauben für Hamburger Wohnhäuser",
+    "title": "Dachgauben in Hamburg – Einbau und Angebotsvergleich",
+    "description": "Vom Öffnen der Dachfläche bis zur fertigen Fensterlaibung. Erkennen Sie beim Gaubeneinbau, was im Angebot enthalten ist und welche Arbeiten hinzukommen.",
+    "h1": "Eine Dachgaube in Hamburg einbauen lassen",
     "intro": "Wo möchten Sie unter der Schräge aufrecht stehen? Am Waschbecken, neben dem Bett oder direkt vor dem Fenster? Von dieser Stelle aus lässt sich die Lage einer Dachgaube genauer bestimmen als von der Fassade allein.",
     "sections": [
       {
@@ -1903,12 +2095,53 @@
         "id": "kapitel-1"
       },
       {
-        "heading": "Welche Form passt zur Nutzung?",
+        "heading": "Wie breit soll die Öffnung nach dem Einbau sein?",
         "paragraphs": [
-          "Eine breite Schleppgaube kann entlang einer ganzen Schreibtischzeile zusätzliche Höhe schaffen. Bei einer Satteldachgaube prägt der kleine Giebel die Außenansicht. Prüfen Sie im Schnitt, wie viel Höhe an den Seiten verbleibt.",
-          "Bei einer Fledermausgaube läuft die Dachfläche geschwungen aus. Vergleichen Sie den nutzbaren Bereich in der Mitte mit der gesamten Breite, die die geschwungene Form auf dem Dach beansprucht."
+          "Geben Sie das gewünschte Innenmaß dort an, wo später der Schreibtisch oder das Waschbecken steht. Lassen Sie im Aufmaß den Abstand der Sparren, die geplanten Seitenwände und die fertige Bekleidung einzeichnen. Ein Außenmaß von 2,40 m lässt keine sichere Aussage darüber zu, ob innen zwei 1,20 m breite Tische Platz haben."
         ],
-        "id": "kapitel-2"
+        "id": "kapitel-2",
+        "references": [
+          {
+            "href": "/ratgeber/gauben/#formen",
+            "label": "Vier Gaubenformen im gleichen Schnitt vergleichen"
+          }
+        ]
+      },
+      {
+        "heading": "Wie weit reicht das Angebot für dieselbe Gaube?",
+        "id": "einbaupaket",
+        "paragraphs": [
+          "Vergleichen Sie beide Angebote mit demselben Fenstermaß, derselben Verglasung und demselben Innenausbau. Die Tabelle zeigt zwei mögliche Leistungsbeschreibungen. Welche Arbeiten in Ihrem Preis enthalten sind, ergibt sich aus dem Angebot."
+        ],
+        "table": {
+          "columns": [
+            "Position",
+            "Lieferung des Gaubenkörpers",
+            "Einbau bis zum fertigen Zimmer"
+          ],
+          "rows": [
+            [
+              "Transport",
+              "Lieferung an die Bordsteinkante",
+              "Anlieferung, Kran und Einheben bis zur Einbaustelle"
+            ],
+            [
+              "Dachöffnung",
+              "Öffnung und Anpassung der Sparren bauseits",
+              "Öffnung nach Tragwerksplanung, Sicherung und Wetterschutz"
+            ],
+            [
+              "Hülle",
+              "Fenster im Element montiert",
+              "Anschluss an Eindeckung, Dämmung und luftdichte Ebene"
+            ],
+            [
+              "Innenraum",
+              "Oberflächen offen",
+              "Laibungen verkleidet, gespachtelt und gestrichen"
+            ]
+          ]
+        }
       },
       {
         "heading": "Die Lage von innen und außen prüfen",
@@ -1922,15 +2155,21 @@
         "heading": "Was bestimmt die Kosten einer Dachgaube?",
         "paragraphs": [
           "Eine breite Gaube und zwei schmale können innen eine ähnliche Stellfläche schaffen. Zwei getrennte Gauben haben mehr seitliche Anschlüsse an die Dachfläche. Eine breite Öffnung kann dafür größere Eingriffe ins Tragwerk erfordern.",
-          "Lassen Sie beide Varianten mit denselben Fenstern, denselben Oberflächen und dem vollständigen Anschluss an die Dachdeckung kalkulieren. Prüfen Sie auch die Positionen für Gerüst und Kran."
+          "Lassen Sie beide Varianten mit denselben Fenstern, denselben Oberflächen und dem vollständigen Anschluss an die Dachdeckung kalkulieren. Prüfen Sie auch die Positionen für Gerüst und Kran.",
+          "Bei zwei benachbarten Gauben sollten die Angebote zwischen einmaligen und wiederkehrenden Arbeiten unterscheiden. Ein gemeinsamer Kraneinsatz kann beide Bauteile erreichen, wenn Standplatz, Ausladung und Gewichte das zulassen."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "references": [
+          {
+            "href": "/kosten/#preisgrenze",
+            "label": "Zusatzkosten mit dem Angebot abgleichen"
+          }
+        ]
       },
       {
-        "heading": "Was unterscheidet Trapezgaube und Segmentbogengaube?",
+        "heading": "Welche Anschlüsse sind im Einbau enthalten?",
         "paragraphs": [
-          "Bei einer Trapezgaube laufen die Seiten schräg vom Fenster zum Hauptdach. In der Vorderansicht zeichnet sich dadurch eine breite Basis ab. Wer links und rechts vom Fenster Regale einbauen möchte, braucht zusätzlich den Grundriss. Lassen Sie die freie Breite im Querschnitt auf Höhe des obersten Regalbodens einzeichnen.",
-          "Bei der Segmentbogengaube beschreibt das kleine Dach über dem Fenster einen flachen Bogen. Lassen Sie sich die Innenansicht mit dem vorgesehenen Fensterrahmen zeigen. Bei einer geraden Fensteroberkante bleibt darüber ein anderes Feld als bei einem Fenster, das dem Bogen folgt. Das beeinflusst auch die Wahl von Vorhängen und verdunkelnden Rollos. Auch bei der Beschattung lohnt sich diese Vorüberlegung. Zwei getrennt bedienbare Elemente erlauben es, ein Zimmer zu verdunkeln, während im anderen noch gelesen wird."
+          "Fragen Sie bei der Übergabe nach Fotos der verdeckten Anschlüsse. Im Bad braucht der Trockenbau die tatsächliche Lage der Fensterlaibung. Der Sonnenschutz muss sich auch nach Einbau der Trennwand bedienen lassen. Bei zwei Fenstern können getrennte Antriebe sinnvoll sein."
         ],
         "id": "kapitel-5"
       },
@@ -1976,7 +2215,7 @@
       },
       {
         "href": "/ratgeber/gauben/",
-        "label": "Gaubenarten im direkten Vergleich"
+        "label": "Gaubenarten nach Raumhöhe vergleichen"
       }
     ],
     "forms": [
@@ -2000,11 +2239,42 @@
     ]
   },
   "/leistungen/dachgeschossausbau/": {
-    "title": "Dachgeschoss zur Wohnung ausbauen | Hamburg",
-    "description": "Den Dachboden zur eigenen Wohnung ausbauen oder mit der Etage darunter verbinden? Vergleichen Sie Zugang, Bad, Grundriss und Leistungsumfang.",
-    "h1": "Eine Wohnung im Dachgeschoss ausbauen",
+    "title": "Maisonette oder eigene Dachwohnung in Hamburg?",
+    "description": "Zwei Grundrisse für dieselbe Treppenlage. Vergleichen Sie Zugang, Bad, Zähler und Platzbedarf für eine Maisonette oder eine separate Dachwohnung in Hamburg.",
+    "h1": "Das Dachgeschoss mit der Wohnung verbinden oder separat erschließen?",
     "intro": "Soll die Familie eine Etage hinzugewinnen oder oben eine eigene Wohnung entstehen? Legen Sie zuerst den Zugang fest. Die Treppe entscheidet mit darüber, wie viel Platz auf beiden Etagen für die eigentlichen Zimmer bleibt.",
     "sections": [
+      {
+        "heading": "Ein Treppenaustritt, zwei Grundrisse",
+        "id": "treppenlage",
+        "paragraphs": [
+          "In beiden Varianten endet die Treppe neben dem vorhandenen Bad. Die Zimmerfenster und der Leitungsschacht bleiben an derselben Stelle. Ändern Sie jetzt nur, wer die Treppe benutzt. Eine Familie kann den oberen Flur als Teil ihres Wohnraums nutzen. Bei einer zweiten Wohnung müssen die Wege der beiden Haushalte getrennt funktionieren."
+        ],
+        "table": {
+          "columns": [
+            "Im Grundriss",
+            "Maisonette",
+            "Separate Dachwohnung"
+          ],
+          "rows": [
+            [
+              "Unten",
+              "Die Treppe kann im eigenen Wohnbereich starten.",
+              "Der Zugang muss unabhängig von der unteren Wohnung geplant werden."
+            ],
+            [
+              "Oben",
+              "Eine offene Galerie verbindet die Zimmer.",
+              "Eine Wohnungstür mit Platz für Türflügel und Garderobe einzeichnen."
+            ],
+            [
+              "Am Bad",
+              "Die vorhandene Küche unten bleibt in Gebrauch.",
+              "Neben dem Bad einen Leitungsweg für die eigene Küche reservieren."
+            ]
+          ]
+        }
+      },
       {
         "heading": "Zwei Etagen zu einer Maisonette verbinden",
         "paragraphs": [
@@ -2019,7 +2289,13 @@
           "Für eine separate Wohnung stellt sich zuerst die Frage, wie Bewohner vom Hauseingang bis zu ihrer Tür gelangen. Lässt sich das gemeinsame Treppenhaus fortführen? Welche Bereiche der Etage darunter wären davon betroffen? Auch Rettungswege, Brand- und Schallschutz gehören in diesen Entwurf.",
           "Markieren Sie anschließend Küche und Bad der unteren Etage. Ein Bad darüber kann kurze Leitungswege ermöglichen. Ob die vorhandenen Anschlüsse dafür ausreichen, muss am Gebäude geprüft werden."
         ],
-        "id": "kapitel-2"
+        "id": "kapitel-2",
+        "references": [
+          {
+            "href": "/ratgeber/vermieter/",
+            "label": "Zugang und Bauarbeiten im vermieteten Haus planen"
+          }
+        ]
       },
       {
         "heading": "Was gehört zum Komplettausbau?",
@@ -2078,11 +2354,11 @@
       },
       {
         "href": "/leistungen/dachausbau/dachanhebung/",
-        "label": "Dachanhebung in Hamburg"
+        "label": "Bestehenden Dachstuhl anheben"
       },
       {
         "href": "/leistungen/dachausbau/dachbalkonbau/",
-        "label": "Dachbalkon in Hamburg"
+        "label": "Loggia im Steildach"
       },
       {
         "href": "/leistungen/dachausbau/dachbodenausbau/",
@@ -2142,7 +2418,8 @@
       {
         "heading": "Wo darf eine Stütze stehen?",
         "paragraphs": [
-          "Eine Stütze kann sich in eine Trennwand einfügen, am Treppenaustritt aber den Weg versperren. Legen Sie die geplanten Zimmer über den Tragwerksplan und prüfen Sie beide Zeichnungen gemeinsam."
+          "Eine Stütze kann sich in eine Trennwand einfügen, am Treppenaustritt aber den Weg versperren. Legen Sie die geplanten Zimmer über den Tragwerksplan und prüfen Sie beide Zeichnungen gemeinsam.",
+          "Lassen Sie die vorübergehende Abdeckung während der Montage und die endgültige Eindeckung getrennt beziffern. Aus dem Angebot sollte hervorgehen, wer zwischen beiden Terminen den Wetterschutz kontrolliert."
         ],
         "id": "kapitel-1"
       },
@@ -2206,17 +2483,24 @@
     ]
   },
   "/leistungen/dachstuhl/dachstuhlsanierung/": {
-    "h1": "Dachstuhlsanierung in Hamburg",
-    "title": "Dachstuhlsanierung in Hamburg | Bestand nach Bauteilen ordnen",
-    "description": "Wenn mehrere Hölzer betroffen sind oder zugleich der Dachraum ausgebaut werden soll, lohnt ein gemeinsamer Plan für Tragwerk, Dämmung und Eindeckung.",
-    "intro": "Wenn mehrere Hölzer betroffen sind oder zugleich der Dachraum ausgebaut werden soll, lohnt ein gemeinsamer Plan für Tragwerk, Dämmung und Eindeckung.",
+    "h1": "Schäden am Dachstuhl in Hamburg instand setzen",
+    "title": "Dachstuhl sanieren in Hamburg – Schäden an Sparren und Pfetten",
+    "description": "Feuchte Sparren, geschädigte Pfetten oder ein auffälliges Auflager? Den Holzbefund dokumentieren und den Reparaturumfang am Dachstuhl festlegen.",
+    "intro": "Bei einem Schaden am Dachstuhl zählt, welches Holz betroffen ist und wo es aufliegt. Ein Fleck auf der Verkleidung zeigt die Ursache noch nicht. Für die Reparatur brauchen Sie eine Zuordnung zum Bauteil und eine Beurteilung seiner Tragfähigkeit.",
     "sections": [
       {
         "heading": "Bestand nach Bauteilen ordnen",
         "paragraphs": [
-          "Lassen Sie im Dachplan markieren, welche Sparren, Pfetten und Stützen erhalten bleiben können. Offene Befunde an verdeckten Auflagern sollten als solche im Angebot erkennbar sein."
+          "Lassen Sie im Dachplan markieren, welche Sparren, Pfetten und Stützen erhalten bleiben können. Offene Befunde an verdeckten Auflagern sollten als solche im Angebot erkennbar sein.",
+          "Lassen Sie auf einem Übersichtsbild den betroffenen Sparren und auf einem zweiten Bild die Anschlussstelle kennzeichnen. Soll die Öffnung für die Untersuchung später wieder geschlossen werden, gehört auch diese Arbeit ins Angebot. Ist das Holz intakt, kann sich die Sanierung auf die Schichten darüber beschränken."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/instandsetzung/dachsanierung/",
+            "label": "Deckung und Dämmung sanieren"
+          }
+        ]
       },
       {
         "heading": "Arbeiten am offenen Dach bündeln",
@@ -2299,9 +2583,16 @@
       {
         "heading": "Wie viel Raum bleibt danach?",
         "paragraphs": [
-          "Lassen Sie mögliche Verstärkungen in den Raumschnitt eintragen. Prüfen Sie die verbleibende Durchgangshöhe und ob neben den geänderten Bauteilen Platz für Dämmung, Verkleidung und Leitungen bleibt."
+          "Lassen Sie mögliche Verstärkungen in den Raumschnitt eintragen. Prüfen Sie die verbleibende Durchgangshöhe und ob neben den geänderten Bauteilen Platz für Dämmung, Verkleidung und Leitungen bleibt.",
+          "Zeichnen Sie in Plan A die vorhandene Stütze im Durchgang ein. In Plan B soll der Durchgang frei bleiben und ein neues Auflager neben der Tür liegen. Die Tragwerksplanung prüft, wo die Kräfte darunter ankommen. Erst mit dieser Vorgabe kann der Zimmerer den Einbau und die nötigen Zwischenzustände anbieten."
         ],
-        "id": "kapitel-2"
+        "id": "kapitel-2",
+        "references": [
+          {
+            "href": "/leistungen/holzbau/ingenieurholzbau/#tragwerksplanung",
+            "label": "Große Spannweiten planen"
+          }
+        ]
       },
       {
         "heading": "Ein schwereres Bauteil an einer bestimmten Stelle",
@@ -2357,7 +2648,21 @@
         "paragraphs": [
           "Bei sichtbaren Schäden hilft die Angabe, seit wann sie auffallen und ob sich die Stellen nach Regen verändern. Bei einem Umbau markieren Sie die gewünschte Öffnung oder die störende Stütze in einer Skizze."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/dachstuhl/dachstuhlsanierung/",
+            "label": "Schaden an Sparren oder Pfette untersuchen"
+          },
+          {
+            "href": "/leistungen/dachstuhl/dachstuhlverstärkung/",
+            "label": "Neue Lasten oder Öffnungen berücksichtigen"
+          },
+          {
+            "href": "/leistungen/dachstuhl/dachstuhlbau/",
+            "label": "Einen neuen Dachstuhl planen"
+          }
+        ]
       },
       {
         "heading": "Welche Teile können bleiben?",
@@ -2433,7 +2738,17 @@
         "paragraphs": [
           "Zeichnen Sie die heutige und die geplante Schräge über demselben Fußboden ein. Stellen Sie im Plan das Bett an die Wand und markieren Sie die Stelle, an der Sie aufstehen. Dort zählt die freie Höhe nach dem Ausbau."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/ratgeber/kniestock/",
+            "label": "Raumhöhe unter der Schräge messen"
+          },
+          {
+            "href": "/rechner/#kniestock",
+            "label": "Abstand des Schranks zur Wand berechnen"
+          }
+        ]
       },
       {
         "heading": "Welche Außenansicht entsteht?",
@@ -2485,13 +2800,18 @@
       {
         "heading": "Was passiert am Dachrand?",
         "paragraphs": [
-          "Der zusätzliche Aufbau kann die Höhe der Dachfläche verändern. Lassen Sie Traufe, Giebelrand und den Übergang zu angrenzenden Dächern im Schnitt darstellen. Bei Reihenhäusern verdient der Anschluss zum Nachbardach besondere Aufmerksamkeit."
+          "Der zusätzliche Aufbau kann die Höhe der Dachfläche verändern. Lassen Sie Traufe, Giebelrand und den Übergang zu angrenzenden Dächern im Schnitt darstellen. Bei Reihenhäusern verdient der Anschluss zum Nachbardach besondere Aufmerksamkeit.",
+          "Legen Sie zwei Querschnitte nebeneinander. In der ersten Variante liegt die neue Schicht über den Sparren und verändert den äußeren Dachrand. In der zweiten füllt sie die Zwischenräume. Wird innen eine Zusatzschicht benötigt, rückt die fertige Schräge in den Raum."
         ],
         "id": "kapitel-1",
         "references": [
           {
             "href": "/leistungen/instandsetzung/dachueberstand/#fassadenstaerke",
             "label": "Dachüberstand an die Fassade anpassen"
+          },
+          {
+            "href": "/leistungen/daemmung/zwischensparren/",
+            "label": "Sparrentiefe für die Innendämmung prüfen"
           }
         ]
       },
@@ -2555,7 +2875,14 @@
         "paragraphs": [
           "Ein Zugang zum Schornstein und eine vollflächige Nutzung als Lager stellen unterschiedliche Anforderungen an den Belag. Zeichnen Sie regelmäßig genutzte Wege und die Standorte der Regale ein."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "sketch": "lager",
+        "references": [
+          {
+            "href": "/leistungen/dachausbau/dachbodenausbau/#lagerplan",
+            "label": "Lagerflächen und Wege von der Luke aus planen"
+          }
+        ]
       },
       {
         "heading": "Die Bodenluke mitplanen",
@@ -2608,7 +2935,45 @@
         "paragraphs": [
           "Bleibt der Dachboden ungenutzt und unbeheizt, kommt die oberste Geschossdecke als Grenze infrage. Soll der Dachraum beheizt werden, müssen die Dachflächen und die angrenzenden Bauteile zusammen betrachtet werden."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "table": {
+          "columns": [
+            "Ausgangslage",
+            "Dämmebene",
+            "Zuerst klären"
+          ],
+          "rows": [
+            [
+              "Kalter Speicher",
+              "Oberste Geschossdecke",
+              "Laufwege und Bodenluke"
+            ],
+            [
+              "Genutzter Raum bei intakter Deckung",
+              "Zwischen den Sparren",
+              "Sparrentiefe und verbleibende Raumhöhe"
+            ],
+            [
+              "Geplante Neueindeckung",
+              "Oberhalb der Sparren",
+              "Dachränder und Höhen der Nachbardächer"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/leistungen/daemmung/dachboden-daemmen/",
+            "label": "Speicherboden dämmen"
+          },
+          {
+            "href": "/leistungen/daemmung/zwischensparren/",
+            "label": "Zwischenräume nutzen"
+          },
+          {
+            "href": "/leistungen/daemmung/aufsparrendaemmung/",
+            "label": "Dämmung über den Sparren planen"
+          }
+        ]
       },
       {
         "heading": "Wie bleiben die Räume während der Arbeiten zugänglich?",
@@ -2715,9 +3080,16 @@
       {
         "heading": "Wie viel Tiefe ist verfügbar?",
         "paragraphs": [
-          "Bei älteren Dachstühlen können die Abstände und Tiefen der Sparren variieren. Lassen Sie mehrere Stellen aufnehmen und klären, welcher Bereich für den vorgesehenen Aufbau tatsächlich genutzt werden kann."
+          "Bei älteren Dachstühlen können die Abstände und Tiefen der Sparren variieren. Lassen Sie mehrere Stellen aufnehmen und klären, welcher Bereich für den vorgesehenen Aufbau tatsächlich genutzt werden kann.",
+          "Vor dem Ausbau messen Sie am geplanten Schrankrücken 1,98 m. Im Schnitt bleiben nach Boden und Innenbekleidung an genau dieser Stelle noch 1,89 m. Ein 1,90 m hoher Schrank passt dort selbst ohne Montagespiel nicht mehr. Prüfen Sie den Abstand zur Wand erneut."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/daemmung/aufsparrendaemmung/",
+            "label": "Bei neuer Deckung die Außendämmung vergleichen"
+          }
+        ]
       },
       {
         "heading": "Eine weitere Lage unter den Sparren?",
@@ -2893,7 +3265,8 @@
             "href": "/leistungen/instandsetzung/dachueberstand/",
             "label": "Übergang zum Dachüberstand"
           }
-        ]
+        ],
+        "sketch": "fassade"
       },
       {
         "heading": "Wie soll das Holz altern?",
@@ -2947,7 +3320,33 @@
         "paragraphs": [
           "Vergleichen Sie die Bereiche unter Fensterbänken mit den übrigen Flächen. Wiederkehrende Feuchtespuren an derselben Stelle geben Anlass, den Wasserablauf und die Anschlüsse dahinter zu untersuchen."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "table": {
+          "columns": [
+            "Befund",
+            "Welche Arbeit prüfen?"
+          ],
+          "rows": [
+            [
+              "Gleichmäßig verwitterte, feste Bretter",
+              "Oberfläche beurteilen und Pflege auf die Beschichtung abstimmen"
+            ],
+            [
+              "Einzelne schadhafte Brettenden",
+              "Ursache der Feuchte und Möglichkeit eines profilgleichen Ersatzes klären"
+            ],
+            [
+              "Mehrere lose Reihen",
+              "Unterkonstruktion und Befestigung vor einer neuen Bekleidung untersuchen lassen"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/leistungen/fassade/holzfassadenbau/",
+            "label": "Eine neue Fassadenbekleidung planen"
+          }
+        ]
       },
       {
         "heading": "Einzelne Bretter oder ganze Hausseite?",
@@ -3002,7 +3401,7 @@
     "h1": "Fassadenarbeiten am Holzhaus in Hamburg",
     "title": "Fassadenarbeiten am Holzhaus in Hamburg | Bekleidung oder Tragwerk?",
     "description": "Eine neue Bekleidung, eine verwitterte Holzfassade und freiliegendes Fachwerk verlangen unterschiedliche Vorarbeiten. Entscheidend ist die Funktion der sichtbaren Hölzer.",
-    "intro": "Eine neue Bekleidung, eine verwitterte Holzfassade und freiliegendes Fachwerk verlangen unterschiedliche Vorarbeiten. Entscheidend ist die Funktion der sichtbaren Hölzer.",
+    "intro": "Bestand erhalten oder Giebel neu verkleiden? Freiliegendes Fachwerk, einzelne beschädigte Bretter und eine neue Holzfassade brauchen unterschiedliche Vorarbeiten. Wählen Sie den Aufbau, den Sie am Haus vorfinden oder planen.",
     "sections": [
       {
         "heading": "Bekleidung oder Tragwerk?",
@@ -3054,7 +3453,13 @@
         "paragraphs": [
           "Ein bestehender Gartenausgang kann die Lage des Anbaus vorgeben. Für einen breiten Übergang zum Wohnzimmer ist zu untersuchen, wie die Wand darüber getragen wird und welche Leitungen durch diesen Bereich laufen."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/holzbau/holzrahmenbau/#lieferzustand",
+            "label": "Lieferzustände der Holzrahmenwand"
+          }
+        ]
       },
       {
         "heading": "Was bleibt vom Gartenblick?",
@@ -3251,7 +3656,13 @@
           "Ein Arbeitszimmer darf vielleicht eine Treppe entfernt liegen. Ein größerer Essbereich soll meist unmittelbar an die Küche anschließen. Zeichnen Sie für jede Variante den Weg durch die bestehenden Räume ein.",
           "Ziehen Sie gedanklich die Fläche für neue Flure und Treppen ab. Prüfen Sie beim Anbau zusätzlich, ob ein bisheriges Fenster entfällt oder die Terrasse verlegt werden muss. So werden die Varianten im Alltag vergleichbar."
         ],
-        "id": "thema-140"
+        "id": "thema-140",
+        "references": [
+          {
+            "href": "/leistungen/balkone/terrassenueberdachung/",
+            "label": "Terrasse am Haus überdachen"
+          }
+        ]
       },
       {
         "heading": "Zimmererarbeiten nach Maß",
@@ -3342,6 +3753,15 @@
         ]
       },
       {
+        "heading": "Wer liefert den Träger und wer gibt die Maße frei?",
+        "id": "auftrag",
+        "paragraphs": [
+          "Teilen Sie uns mit, ob Sie bereits eine Tragwerksplanung für die Öffnung beauftragt haben. Für die vereinbarten Arbeiten koordinieren wir die Übergabe der Planunterlagen an Fertigung und Montage. Eine Berechnung oder Prüfung ist nur dann Teil unseres Auftrags, wenn sie ausdrücklich aufgeführt ist.",
+          "Beispiel für eine Rückfrage vor der Fertigung. Der Plan zeigt den Abstand der Rohbauwände. Für den Esstisch zählt die Breite zwischen den fertigen Oberflächen. Ändert sich die Bekleidung an beiden Seiten um je 3 cm nach innen, fehlen am Ende 6 cm. Halten Sie das gewünschte lichte Maß und die Planversion gemeinsam fest.",
+          "Vergleichen Sie bei der Montage auch den Transportweg. Passt der vorgesehene Träger nicht durch das Treppenhaus, braucht das Angebot eine abgestimmte Einbringung samt Öffnen und Schließen der betroffenen Bauteile. Eine Änderung am Träger selbst erfordert eine erneute Abstimmung mit der Tragwerksplanung."
+        ]
+      },
+      {
         "heading": "Freie Spannweite und Durchgangshöhe",
         "paragraphs": [
           "Kennzeichnen Sie im Grundriss, welche Bereiche ohne Stützen bleiben sollen. Zeichnen Sie im Schnitt die erforderliche lichte Höhe ein. Die Tragwerksplanung kann daran unterschiedliche Trägeranordnungen untersuchen."
@@ -3393,7 +3813,7 @@
     "h1": "Leistungen für Ihr Dach in Hamburg",
     "title": "Dachausbau Hamburg | Leistungen und Gewerke",
     "description": "Sie wollen eine Wohnung schaffen, die Dachfläche öffnen oder das Tragwerk erneuern? Wählen Sie zuerst das Bauziel. Die einzelnen Gewerke finden Sie unter dem jeweiligen Bereich.",
-    "intro": "Sie wollen eine Wohnung schaffen, die Dachfläche öffnen oder das Tragwerk erneuern? Wählen Sie zuerst das Bauziel. Die einzelnen Gewerke finden Sie unter dem jeweiligen Bereich.",
+    "intro": "Möchten Sie ein zusätzliches Zimmer gewinnen, das Haus um eine Etage erweitern oder eine beschädigte Dachfläche reparieren? Wählen Sie zuerst Ihr Bauziel. Geben Sie bei einem einzelnen Gewerk an, welche Vorarbeiten bereits vergeben sind und welche Anschlüsse wir mit anbieten sollen.",
     "sections": [
       {
         "heading": "Zuerst den Bestand klären",
@@ -3433,11 +3853,11 @@
       },
       {
         "href": "/leistungen/dachausbau/dachanhebung/",
-        "label": "Dachanhebung in Hamburg"
+        "label": "Bestehenden Dachstuhl anheben"
       },
       {
         "href": "/leistungen/dachausbau/dachbalkonbau/",
-        "label": "Dachbalkon in Hamburg"
+        "label": "Loggia im Steildach"
       },
       {
         "href": "/leistungen/dachausbau/dachbodenausbau/",
@@ -3466,7 +3886,13 @@
           "Tragen Sie zuerst hohe Möbel und Türen in den Plan ein. Unter niedrigen Schrägen bieten sich Auszüge oder Einbauschränke an. Zeichnen Sie deren Tiefe auch im geöffneten Zustand ein, damit der Weg zum Bett frei bleibt.",
           "Denken Sie bei einer Trockenbauwand an spätere Lasten. Wo ein Waschtisch, ein Hängeschrank oder eine Schiebetür befestigt werden soll, braucht die ausführende Firma vorab die Position und das gewählte System."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/holzbau/#zimmererarbeiten",
+            "label": "Einbaumöbel und Zimmererarbeiten nach Maß"
+          }
+        ]
       },
       {
         "heading": "Wo passen Dusche und Waschbecken hin?",
@@ -3488,7 +3914,31 @@
         "paragraphs": [
           "Ein gespachtelter Raum und ein fertig gestrichenes Zimmer unterscheiden sich im Arbeitsumfang. Halten Sie auch Bodenbeläge, Sockelleisten, Innentüren und die Montage der Sanitärobjekte einzeln fest. Teilen Sie uns bei der Anfrage mit, welche Arbeiten bereits abgeschlossen sind und welche Sie selbst übernehmen möchten."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "table": {
+          "columns": [
+            "Zeitpunkt",
+            "Gemeinsam prüfen",
+            "Festhalten"
+          ],
+          "rows": [
+            [
+              "Bei offener Wand",
+              "Leitungswege, Absperrventile und Verstärkungen",
+              "Maßbezug zu Tür oder Ecke auf einem Foto"
+            ],
+            [
+              "Nach der Verkleidung",
+              "Zugänglichkeit der Revisionsöffnung und Lage der Anschlüsse",
+              "Abgleich mit dem Installationsplan"
+            ],
+            [
+              "Bei Übergabe",
+              "Fugen, Laibungen, Anstrich und Bodenübergänge",
+              "Raum, genaue Stelle und Termin für Restarbeiten"
+            ]
+          ]
+        }
       },
       {
         "heading": "Wie passen Heizung und Boden zusammen?",
@@ -3523,11 +3973,11 @@
         "href": "/leistungen/daemmung/"
       },
       {
-        "label": "Mehr Kopfhöhe mit einer Gaube",
+        "label": "Gaubeneinbau und Angebot",
         "href": "/leistungen/dachgauben/"
       },
       {
-        "label": "Den gesamten Dachausbau planen",
+        "label": "Maisonette oder separate Wohnung",
         "href": "/leistungen/dachgeschossausbau/"
       },
       {
@@ -3549,10 +3999,10 @@
     ]
   },
   "/leistungen/instandsetzung/dachsanierung/": {
-    "h1": "Dachsanierung in Hamburg",
-    "title": "Dachsanierung in Hamburg | Welche Schichten sind betroffen?",
-    "description": "Soll nur die Eindeckung erneuert werden oder stehen auch Dämmung und Holzarbeiten an? Eine Bestandsaufnahme trennt sichtbare Schäden von noch offenen Befunden.",
-    "intro": "Soll nur die Eindeckung erneuert werden oder stehen auch Dämmung und Holzarbeiten an? Eine Bestandsaufnahme trennt sichtbare Schäden von noch offenen Befunden.",
+    "h1": "Dachsanierung in Hamburg von der Traufe bis zum First",
+    "title": "Dachsanierung Hamburg – Eindeckung, Dämmung und Anschlüsse",
+    "description": "Welche Dachflächen müssen neu gedeckt werden? Reparatur, Dämmung, Fensteranschlüsse und die Hamburger PV-Pflicht für die Sanierung abklären.",
+    "intro": "Beginnen Sie mit einem Dachplan. Markieren Sie je Dachseite, wo die Eindeckung schadhaft ist, welche Fenster bleiben und wie die Dämmung an Traufe und Giebel anschließt. So lässt sich eine örtliche Reparatur mit der Erneuerung einer ganzen Fläche vergleichen.",
     "sections": [
       {
         "heading": "Welche Schichten sind betroffen?",
@@ -3621,6 +4071,14 @@
           "Bitten Sie bei einem größeren Sanierungsvorschlag um eine Skizze der betroffenen Dachflächen. Markieren Sie darin auch die intakten Bereiche. Muss eine ganze Dachseite abgedeckt werden, sollte sich aus der Beschreibung ergeben, ob der Schaden selbst so weit reicht oder ob der Zugang zu einer tieferen Schicht den Umfang bestimmt. Diese Unterscheidung hilft auch beim Einholen eines zweiten Angebots."
         ],
         "id": "teilreparatur"
+      },
+      {
+        "heading": "Gilt die Hamburger Photovoltaikpflicht für Ihr Dach?",
+        "id": "photovoltaik",
+        "paragraphs": [
+          "Bei wesentlichen Umbauten an Bestandsdächern greift in Hamburg seit 2024 grundsätzlich die Photovoltaikpflicht. Maßgeblich sind dann mindestens 30 Prozent der Nettodachfläche. Ob die geplanten Arbeiten darunterfallen, welche Flächen abgezogen werden dürfen und ob eine Ausnahme greift, ist am Gebäude zu klären.",
+          "Beispiel für die Flächenplanung. Bleiben nach den zulässigen Abzügen 80 m² Nettodachfläche, ergeben sich daraus 24 m² für Photovoltaik. Lassen Sie die geplanten Fenster und Gauben im selben Belegungsplan zeigen. Klären Sie vor dem Decken auch Leitungswege, Befestigung und die Zuständigkeit für den elektrischen Anschluss."
+        ]
       },
       {
         "heading": "Den Ausbau vorbereiten",
@@ -3704,7 +4162,8 @@
             "href": "/leistungen/daemmung/aufsparrendaemmung/",
             "label": "Zusätzliche Aufbauhöhe auf den Sparren berücksichtigen"
           }
-        ]
+        ],
+        "sketch": "ueberstand"
       },
       {
         "heading": "Was bleibt nach der Dämmung sichtbar?",
@@ -3755,7 +4214,8 @@
       {
         "heading": "Von oben oder von unten öffnen?",
         "paragraphs": [
-          "Ein erhaltenswerter Dielenboden spricht für eine andere Prüfung als eine historische Stuckdecke im Raum darunter. Klären Sie, welche Oberfläche erhalten bleiben soll und wo eine kleine Öffnung Einblick in den Aufbau geben kann."
+          "Ein erhaltenswerter Dielenboden spricht für eine andere Prüfung als eine historische Stuckdecke im Raum darunter. Klären Sie, welche Oberfläche erhalten bleiben soll und wo eine kleine Öffnung Einblick in den Aufbau geben kann.",
+          "Am Wandanschluss verschwindet das Ende des Balkens im Mauerwerk. Ob dieser Balkenkopf intakt ist, lässt sich an der sichtbaren Oberseite allein nicht erkennen. Lassen Sie die Stelle im Raumplan markieren, bevor über eine Öffnung entschieden wird."
         ],
         "id": "kapitel-1"
       },
@@ -3780,7 +4240,13 @@
           "Schritte aus dem Zimmer darüber, deutlich hörbare Gespräche und das Knarren einzelner Dielen haben unterschiedliche Übertragungswege. Beschreiben Sie, was in welchem Raum zu hören ist und wo die Geräusche entstehen. Bei einem geplanten Bad gehört auch die Lage der Wasserleitungen dazu.",
           "Für einen Vergleich zweier Bodenaufbauten zählen neben dem gewünschten Schallschutz ihr Gewicht und die verfügbare Höhe. Fragen Sie nach den Übergängen zu den Wänden und zu durchgehenden Rohren. Dort können starre Verbindungen die Wirkung einer ansonsten entkoppelten Bodenschicht beeinträchtigen. Soll lediglich das Knarren einzelner Bretter untersucht werden, markieren Sie deren Lage auf einem Foto. Vermerken Sie, ob es bei jedem Schritt oder nur gelegentlich auftritt."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "references": [
+          {
+            "href": "/ratgeber/schallschutz/",
+            "label": "Trittschall und andere Geräuschquellen unterscheiden"
+          }
+        ]
       },
       {
         "heading": "Verstärkung einer Holzbalkendecke",
@@ -3818,7 +4284,21 @@
         "paragraphs": [
           "Notieren Sie den betroffenen Raum und die Lage zur Außenwand. Bei einem Wasserfleck ist hilfreich, ob er nach Regen, bei Wind aus einer bestimmten Richtung oder unabhängig vom Wetter auftritt."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/instandsetzung/dachsanierung/",
+            "label": "Feuchtestelle unter der Dachfläche"
+          },
+          {
+            "href": "/leistungen/instandsetzung/dachueberstand/",
+            "label": "Die neue Fassade ragt nahe an die Dachkante"
+          },
+          {
+            "href": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
+            "label": "Dielen geben an einer Stelle nach"
+          }
+        ]
       },
       {
         "heading": "Was soll wiederhergestellt werden?",
@@ -3877,7 +4357,8 @@
           "Vergeben Sie kurze Bezeichnungen wie „Hofseite links“ und übernehmen Sie sie in die Grundrissskizze. Notieren Sie zu jeder Messung den Anfangs- und Endpunkt. Bei einem unfertigen Boden gehört der Hinweis dazu, ob Sie auf Dielen oder auf der sichtbaren Rohdecke gemessen haben. Lassen Sie unzugängliche Bereiche im Messblatt offen.",
           "Für ein Fenster helfen vier Einträge. Wie breit ist die Öffnung? Wie hoch liegt die Unterkante über dem Boden? Auf welcher Seite sitzt der Griff? Wie weit ragt der geöffnete Flügel in den Raum? Fotografieren Sie das Fenster einmal mit der gesamten Wand und einmal mit den seitlichen Anschlüssen."
         ],
-        "id": "kapitel-3"
+        "id": "kapitel-3",
+        "printLines": true
       },
       {
         "heading": "Eine Liste für offene Angebotspositionen",
@@ -3885,7 +4366,8 @@
           "Legen Sie pro Bauteil eine Zeile an. Schreiben Sie daneben, was bleiben soll, welche Änderung Sie wünschen, welche Angaben fehlen und wer sie beschaffen kann. Ein Eintrag für die Treppe könnte so aussehen. „Vorhandene Öffnung über dem Flur. Feste Treppe gewünscht. Richtung der Deckenbalken unbekannt. Bestandsplan bei der Hausverwaltung anfragen.“",
           "Ergänzen Sie nach dem Termin zu jeder Zeile das Datum der nächsten Entscheidung. Vermerken Sie beim späteren Angebotsvergleich die Nummer der passenden Position. Bleibt das Feld leer, haben Sie eine konkrete Rückfrage an den Anbieter. Für Arbeiten in Eigenleistung tragen Sie zusätzlich ein, in welchem Zustand Sie das Bauteil übernehmen. Ein Foto der betreffenden Stelle erleichtert später die Zuordnung."
         ],
-        "id": "kapitel-4"
+        "id": "kapitel-4",
+        "printLines": true
       },
       {
         "heading": "Leitfaden für die erste Planung",
@@ -3925,6 +4407,27 @@
     "h1": "Planungsbeispiele für den Dachausbau in Hamburg",
     "intro": "Zwei Kinderzimmer unter einer Gaube, eine Wohnung über einem alten Treppenraum oder ein Büro unter dem Dach? Die folgenden Beispiele zeigen, wie sich derselbe Grundriss auf verschiedene Arten nutzen lässt.",
     "sections": [
+      {
+        "heading": "Welches Hindernis kennen Sie aus Ihrem Haus?",
+        "id": "engpass",
+        "paragraphs": [
+          "Für den Vergleich zählt die Stelle, an der der Entwurf scheitern könnte. Wählen Sie den Engpass, der auf Ihr Gebäude zutrifft."
+        ],
+        "references": [
+          {
+            "href": "#thema-178",
+            "label": "Das Bauteil passt kaum durch den Hof"
+          },
+          {
+            "href": "#thema-180",
+            "label": "Die Treppe kostet ein Zimmer"
+          },
+          {
+            "href": "#thema-185",
+            "label": "Das Bad liegt weit vom Schacht entfernt"
+          }
+        ]
+      },
       {
         "heading": "Ein Arbeitszimmer unter der Schräge",
         "paragraphs": [
@@ -4048,11 +4551,11 @@
     "links": [
       {
         "href": "/leistungen/dachgauben/",
-        "label": "Gauben vergleichen"
+        "label": "Gaubeneinbau und Angebot"
       },
       {
         "href": "/leistungen/dachaufstockung/",
-        "label": "Aufstockung prüfen"
+        "label": "Eine Etage aufstocken"
       }
     ],
     "forms": [
@@ -4092,6 +4595,46 @@
     ],
     "sections": [
       {
+        "heading": "Wer entscheidet in welcher Phase?",
+        "id": "phasen",
+        "paragraphs": [],
+        "table": {
+          "columns": [
+            "Phase",
+            "Wer ist gefragt?",
+            "Ergebnis"
+          ],
+          "rows": [
+            [
+              "Bestand",
+              "Eigentümer und Planungsbüro",
+              "Bauakte, Aufmaß und offene Untersuchungen"
+            ],
+            [
+              "Angebot",
+              "Bauherr und Generalunternehmer",
+              "Ausbaustandard, Zuständigkeiten und Preise"
+            ],
+            [
+              "Ausführung",
+              "Beauftragte Bauleitung und Gewerke",
+              "Termine, Planstände und Freigaben"
+            ],
+            [
+              "Abnahme",
+              "Vertragspartner",
+              "Protokoll mit Restarbeiten, Fristen und Zuständigkeit"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/ratgeber/",
+            "label": "Planungsfragen vor der Beauftragung klären"
+          }
+        ]
+      },
+      {
         "heading": "Vom Raumwunsch zum Entwurf",
         "paragraphs": [
           "Nennen Sie uns Stadtteil, Gebäudeart und die geplante Nutzung. Bei der Bestandsaufnahme betrachten wir unter anderem Dachform, Zugang und Leitungswege. Daraus ergeben sich die Fragen, die vor einem belastbaren Angebot noch zu klären sind."
@@ -4108,7 +4651,8 @@
       {
         "heading": "Ausführung und Abnahme",
         "paragraphs": [
-          "Vor dem Schließen von Wänden lassen sich Leitungswege gut dokumentieren. Halten Sie bei der Abnahme offene Punkte und Zuständigkeiten im Protokoll fest."
+          "Vor dem Schließen von Wänden lassen sich Leitungswege gut dokumentieren. Halten Sie bei der Abnahme offene Punkte und Zuständigkeiten im Protokoll fest.",
+          "Beispiel für einen Eintrag ins Protokoll. Bad im Dachgeschoss, rechte Fensterlaibung, Anstrich an der unteren Ecke offen. Malerarbeiten bis zum vereinbarten Freitag nachholen. Gemeinsame Sichtkontrolle am folgenden Montag."
         ],
         "id": "kapitel-3"
       },
@@ -4174,9 +4718,42 @@
         "id": "kapitel-1"
       },
       {
+        "heading": "Beispiel für eine Dachwohnung zum Innenhof",
+        "id": "hofwohnung",
+        "paragraphs": [
+          "Eine neue Wohnung soll über das bestehende Treppenhaus erreichbar sein. Das einzige Fenster zur Hofseite liegt hinter einem niedrigeren Anbau. Im Grundriss wirkt der Weg zum Fenster kurz. Im Gebäudeschnitt ist zu sehen, dass der Anbau den Zugang von außen erschweren kann.",
+          "Für Nutzungseinheiten sind in Hamburg grundsätzlich zwei unabhängige Rettungswege je Geschoss mit Aufenthaltsraum zu berücksichtigen. Ob die Feuerwehr die vorgesehene Stelle erreichen kann oder ein weiterer baulicher Weg nötig ist, muss für das Haus geklärt werden. Ein Fenster im Plan allein belegt diese Eignung nicht."
+        ],
+        "table": {
+          "columns": [
+            "Unterlage",
+            "Wer bereitet sie vor?",
+            "Welche Frage bleibt zu klären?"
+          ],
+          "rows": [
+            [
+              "Grundriss vom Dach bis zum Ausgang",
+              "Entwurfsplanung mit den vorhandenen Bauakten",
+              "Ist der erste Weg über Treppe und Ausgang durchgehend nutzbar?"
+            ],
+            [
+              "Hofschnitt mit Anbau und Fenster",
+              "Planungsbüro mit Höhen und Öffnungsmaßen",
+              "Welche Stelle kommt für eine Rettung von außen infrage?"
+            ],
+            [
+              "Lageplan mit Zufahrt und Hof",
+              "Brandschutzplanung in Abstimmung mit den zuständigen Stellen",
+              "Lässt sich diese Stelle mit den erforderlichen Rettungsgeräten erreichen?"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "Das Fenster vom Hof aus betrachten",
         "paragraphs": [
-          "Ein Fenster im Dach ist noch kein nachgewiesener Rettungsweg. Legen Sie der Fachplanung auch Außenansichten vor. Ein Hinterhof mit engem Tor, ein Vordach oder eine zurückgesetzte Gaube können die Erreichbarkeit beeinflussen."
+          "Ein Fenster im Dach ist noch kein nachgewiesener Rettungsweg. Legen Sie der Fachplanung auch Außenansichten vor. Ein Hinterhof mit engem Tor, ein Vordach oder eine zurückgesetzte Gaube können die Erreichbarkeit beeinflussen.",
+          "Bleibt die Hofseite ungeklärt, sollte die Planung vor der Fensterbestellung eine Alternative zur Straße oder einen weiteren baulichen Rettungsweg untersuchen. Stand der rechtlichen Einordnung für Hamburg ist Dezember 2026. Der Musterfall ersetzt keinen Brandschutznachweis."
         ],
         "id": "kapitel-2"
       },
@@ -4241,7 +4818,7 @@
       },
       {
         "href": "/leistungen/instandsetzung/dachsanierung/",
-        "label": "Dachsanierung beauftragen"
+        "label": "Dachdeckung und Dämmung erneuern"
       }
     ],
     "sections": [
@@ -4299,7 +4876,8 @@
             "href": "/leistungen/instandsetzung/dachsanierung/#schadensaufnahme",
             "label": "Reparatur und Sanierungsumfang bestimmen"
           }
-        ]
+        ],
+        "tool": "geruest"
       },
       {
         "heading": "Das offene Dach sinnvoll nutzen",
@@ -4354,7 +4932,7 @@
         "href": "/genehmigung/"
       },
       {
-        "label": "Welche Gaube passt zu Ihrem Dach?",
+        "label": "Gaubenarten nach Raumhöhe vergleichen",
         "href": "/ratgeber/gauben/"
       }
     ],
@@ -4362,9 +4940,16 @@
       {
         "heading": "Die Dachansicht dokumentieren",
         "paragraphs": [
-          "Fotografieren Sie die Straßen- und Hofseite aus einiger Entfernung. Tragen Sie First, Schornsteine und vorhandene Öffnungen in eine Ansicht ein. So lässt sich erkennen, ob eine neue Gaube die vorhandene Gliederung unterbricht."
+          "Fotografieren Sie die Straßen- und Hofseite aus einiger Entfernung. Tragen Sie First, Schornsteine und vorhandene Öffnungen in eine Ansicht ein. So lässt sich erkennen, ob eine neue Gaube die vorhandene Gliederung unterbricht.",
+          "Bei einem geschützten Gebäude ist das Hamburger Denkmalschutzamt die Anlaufstelle für die denkmalrechtliche Abstimmung. Zeigen Sie am Fachwerk, welche Hölzer erhalten bleiben sollen, und legen Sie für Ersatzstücke ein Muster mit Profil und Oberflächenbehandlung vor."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "references": [
+          {
+            "href": "/leistungen/fassade/fachwerksanierung/#befundbogen",
+            "label": "Befund am Fachwerk aufnehmen"
+          }
+        ]
       },
       {
         "heading": "Zwei Varianten zum Gespräch mitnehmen",
@@ -4446,17 +5031,14 @@
       {
         "label": "Kosten des Dachausbaus",
         "href": "/kosten/"
-      },
-      {
-        "href": "/foerderrechner/",
-        "label": "Modellbeträge berechnen"
       }
     ],
     "sections": [
       {
         "heading": "Welche Unterlagen gehören zu welchem Förderweg?",
         "paragraphs": [
-          "Bei einer Dachwohnung können in derselben Rechnung eine energetische Verbesserung, eine Reparatur und der neue Innenausbau stehen. Bitten Sie den Betrieb um Teilbeträge mit Mengen und Flächen. So kann die Energieberatung jede Arbeit dem passenden Förderweg zuordnen."
+          "Bei einer Dachwohnung können in derselben Rechnung eine energetische Verbesserung, eine Reparatur und der neue Innenausbau stehen. Bitten Sie den Betrieb um Teilbeträge mit Mengen und Flächen. So kann die Energieberatung jede Arbeit dem passenden Förderweg zuordnen.",
+          "Die Modellrechnungen beruhen auf den Programmdaten für Dezember 2026. Prüfen Sie vor der Beauftragung, welche Konditionen am Antragstag gelten und wann Sie mit den Arbeiten beginnen dürfen."
         ],
         "id": "foerderwege",
         "table": {
@@ -4493,6 +5075,12 @@
             "href": "/foerderrechner/",
             "label": "Getrennte Fördermodelle berechnen"
           }
+        ],
+        "rowIds": [
+          "bafa",
+          "kfw",
+          "ifb",
+          "steuer"
         ]
       },
       {
@@ -4622,14 +5210,14 @@
     ]
   },
   "/ratgeber/gauben/": {
-    "title": "Gaubenarten im Vergleich – welche Dachgaube passt?",
-    "description": "Eine breite Arbeitsfläche unter der Schräge stellt andere Anforderungen als ein einzelner Platz zum Stehen.",
-    "h1": "Welche Gaube passt zu Ihrem Dach?",
+    "title": "Gaubenarten im Vergleich – Breite, Höhe und Dachform",
+    "description": "Schleppgaube, Satteldachgaube, Trapezgaube und Fledermausgaube am selben Dach vergleichen. Wo bleibt die gewünschte Höhe erhalten?",
+    "h1": "Welche Gaubenform passt zum Raum?",
     "intro": "Eine breite Arbeitsfläche unter der Schräge stellt andere Anforderungen als ein einzelner Platz zum Stehen. Zeichnen Sie zuerst ein, wo die zusätzliche Kopfhöhe gebraucht wird.",
     "links": [
       {
         "href": "/leistungen/dachgauben/",
-        "label": "Gaubeneinbau planen"
+        "label": "Gaubeneinbau und Angebot"
       },
       {
         "label": "Wie viel Platz bleibt unter der Dachschräge?",
@@ -4637,6 +5225,43 @@
       }
     ],
     "sections": [
+      {
+        "heading": "Vier Formen am selben Dach vergleichen",
+        "id": "formen",
+        "paragraphs": [
+          "Zeichnen Sie in alle vier Entwürfe dieselbe Fensterachse, Fußbodenhöhe und verfügbare Breite im Hauptdach ein. Nehmen Sie einen Schnitt parallel zur Fassade an der Stelle, an der Sie tatsächlich stehen. Markieren Sie beispielsweise 2 m über dem Boden. Die Länge der freien Linie zeigt, wie viel Platz auf dieser Höhe bleibt."
+        ],
+        "sketch": "gauben",
+        "table": {
+          "columns": [
+            "Form",
+            "Nutzbare Höhe und Breite",
+            "Anschluss an die Dachfläche"
+          ],
+          "rows": [
+            [
+              "Schleppgaube",
+              "Über eine längere Strecke ähnlich viel Kopfhöhe möglich",
+              "Neigung des flacheren Dachs und seitliche Wangen prüfen"
+            ],
+            [
+              "Satteldachgaube",
+              "Größte Höhe unter dem kleinen First, seitlich abhängig von der Neigung",
+              "Zwei Dachseiten mit Kehlen zum Hauptdach abstimmen"
+            ],
+            [
+              "Trapezgaube",
+              "Schräge Seiten können die Breite auf Regalhöhe einengen",
+              "Seitliche Übergänge brauchen Platz neben dem Fenster"
+            ],
+            [
+              "Fledermausgaube",
+              "Höhengewinn konzentriert sich auf die Mitte",
+              "Auslaufende Rundungen und passende Deckung gemeinsam entwerfen"
+            ]
+          ]
+        }
+      },
       {
         "heading": "Schleppgaube für eine längere Raumzone",
         "paragraphs": [
@@ -4674,11 +5299,17 @@
         "id": "kapitel-5"
       },
       {
-        "heading": "Was kostet die fertige Fensteröffnung?",
+        "heading": "Was zeigt die Fensteransicht beim Vergleich?",
         "paragraphs": [
-          "Ein Angebot für eine vorgefertigte Gaube kann an der Baustelle mit der Lieferung enden. Fragen Sie getrennt nach Transport aufs Dach, Anpassung der Sparren, Einbau der Fenster und Anschlüssen an die Dachdeckung. Lassen Sie auch angeben, wer innen die luftdichte Schicht anschließt, die Fensterlaibung verkleidet und nach dem Einbau die Wand streicht. So können Sie den Aufwand bis zum nutzbaren Zimmer vergleichen. Bei zwei benachbarten Gauben sollten die Angebote außerdem zwischen einmaligen und wiederkehrenden Arbeiten unterscheiden. Ein gemeinsamer Kraneinsatz kann beide Bauteile erreichen, wenn Standplatz, Ausladung und Gewichte das zulassen."
+          "Bei einer Segmentbogengaube bildet die Dachkante einen flachen Bogen. Legen Sie die Ansicht eines rechteckigen Fensters über den Entwurf und vergleichen Sie das Feld oberhalb des Rahmens mit einem gebogenen Fenster. Für Verdunkelung und Vorhänge zählt, wie viel gerade Wand neben und über der Öffnung bleibt."
         ],
-        "id": "kapitel-6"
+        "id": "kapitel-6",
+        "references": [
+          {
+            "href": "/leistungen/dachgauben/#einbaupaket",
+            "label": "Montage und Leistungen einer Gaube vergleichen"
+          }
+        ]
       },
       {
         "heading": "Vier Angaben für einen vergleichbaren Entwurf",
@@ -4746,7 +5377,31 @@
         "paragraphs": [
           "Ein nach Westen gerichtetes Dachfenster kann noch kurz vor dem Schlafengehen Sonne ins Zimmer lassen. Prüfen Sie bei einem geplanten Schlafzimmer die Verschattung zu dieser Tageszeit und berücksichtigen Sie auch benachbarte Gebäude."
         ],
-        "id": "kapitel-1"
+        "id": "kapitel-1",
+        "table": {
+          "columns": [
+            "Tageszeit",
+            "Arbeitszimmer",
+            "Schlafzimmer"
+          ],
+          "rows": [
+            [
+              "Vormittag",
+              "Licht am Bildschirm und Blendung prüfen",
+              "Bei kühler Außenluft lüften"
+            ],
+            [
+              "Nachmittag",
+              "Sonnenschutz vor direkter Einstrahlung nutzen",
+              "Wärmeeintrag vor der abendlichen Nutzung begrenzen"
+            ],
+            [
+              "Vor dem Schlafen",
+              "Gespeicherte Wärme und Außenluft vergleichen",
+              "Lüftungsmöglichkeit bei Straßenlärm ausprobieren"
+            ]
+          ]
+        }
       },
       {
         "heading": "Verschattung mit dem Fenster bestellen",
@@ -4803,7 +5458,7 @@
         "href": "/ratgeber/kniestock/"
       },
       {
-        "label": "Welche Gaube passt zu Ihrem Dach?",
+        "label": "Gaubenarten nach Raumhöhe vergleichen",
         "href": "/ratgeber/gauben/"
       },
       {
@@ -4892,11 +5547,11 @@
     "intro": "Der Kniestock ist die Außenwand, die oberhalb der Geschossdecke das Dach trägt. Beginnt die Schräge fast am Boden, hängt die Möblierung besonders stark von der Dachneigung ab.",
     "links": [
       {
-        "label": "Welche Gaube passt zu Ihrem Dach?",
+        "label": "Gaubenarten nach Raumhöhe vergleichen",
         "href": "/ratgeber/gauben/"
       },
       {
-        "label": "Dachaufstockung",
+        "label": "Eine Etage aufstocken",
         "href": "/leistungen/dachaufstockung/"
       }
     ],
@@ -4904,7 +5559,8 @@
       {
         "heading": "Vom fertigen Boden aus messen",
         "paragraphs": [
-          "Lassen Sie im Schnitt den geplanten Bodenaufbau und die Verkleidung unter den Sparren eintragen. Markieren Sie dann, in welcher Entfernung von der Außenwand Sie aufrecht stehen können. Die Messung im Rohbau überschätzt den späteren Platz."
+          "Lassen Sie im Schnitt den geplanten Bodenaufbau und die Verkleidung unter den Sparren eintragen. Markieren Sie dann, in welcher Entfernung von der Außenwand Sie aufrecht stehen können. Die Messung im Rohbau überschätzt den späteren Platz.",
+          "Übertragen Sie die Punkte für 1 m und 2 m lichte Höhe als Linien in denselben Grundriss. Zeichnen Sie das Bett mit dem Kopfende zur niedrigen Wand ein. Verschieben Sie es, bis neben der Aufstehseite die für Sie nötige Höhe bleibt. Am Schrank zählt die hintere obere Kante."
         ],
         "id": "kapitel-1"
       },
@@ -5012,7 +5668,8 @@
             "href": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
             "label": "Holzbalkendecke untersuchen und sanieren"
           }
-        ]
+        ],
+        "copyLine": "Uhrzeit ____ · Geräusch ____ · vermutete Quelle ____ · hörbar im Raum ____ · Dauer ____"
       },
       {
         "heading": "Geräusche aus Bad und Küche",
@@ -5026,7 +5683,13 @@
         "paragraphs": [
           "Ein gut schließendes Fenster hilft wenig gegen Straßenlärm, wenn es nachts für den Luftwechsel offenstehen muss. Besprechen Sie die gewünschte Nutzung bei geschlossenem Fenster und lassen Sie die Lüftung dazu passend auslegen."
         ],
-        "id": "kapitel-3"
+        "id": "kapitel-3",
+        "references": [
+          {
+            "href": "/leistungen/dachausbau/dachfenstereinbau/",
+            "label": "Griff und Öffnungsweg am Fenster prüfen"
+          }
+        ]
       },
       {
         "heading": "Warum hört man Schritte trotz gedämmtem Boden?",
@@ -5075,7 +5738,8 @@
       {
         "heading": "Informationen verlässlich weitergeben",
         "paragraphs": [
-          "Vereinbaren Sie eine feste Ansprechperson für das Haus. Geben Sie Änderungen an Lieferzeiten und geplanten Unterbrechungen früh weiter. Welche formalen Mitteilungen erforderlich sind, ist für das jeweilige Mietverhältnis gesondert zu prüfen."
+          "Vereinbaren Sie eine feste Ansprechperson für das Haus. Geben Sie Änderungen an Lieferzeiten und geplanten Unterbrechungen früh weiter. Welche formalen Mitteilungen erforderlich sind, ist für das jeweilige Mietverhältnis gesondert zu prüfen.",
+          "Beispiel für den Aushang im Haus. „Am Dienstag, 12. Januar, werden von 8 bis 12 Uhr Fenster über den Hof angeliefert. Bitte halten Sie die markierte Fläche frei. Der Hauseingang bleibt zugänglich. Bei Fragen erreichen Sie die Bauleitung unter [Telefonnummer]. Änderungen hängen wir hier aus.“"
         ],
         "id": "kapitel-2"
       },
@@ -5101,7 +5765,13 @@
           "Trennen Sie die vermietbare Wohnfläche von der Grundfläche des Dachbodens. Prüfen Sie im Vergleich auch Geschosslage, Aufzug, Außenfläche, Baualter und Modernisierungsstand.",
           "Halten Sie die Wohnfläche konstant und rechnen Sie mit zwei unterschiedlichen Nettokaltmieten je Quadratmeter. Die Differenz zeigt den Einfluss Ihrer Annahme. Der Rechner ermittelt keine zulässige Miethöhe."
         ],
-        "id": "thema-150"
+        "id": "thema-150",
+        "references": [
+          {
+            "href": "/fuer-investoren/#kapitel-4",
+            "label": "Mieteinnahmen und Leerstand gegenüberstellen"
+          }
+        ]
       },
       {
         "heading": "Dachwohnung und Mietenspiegel",
@@ -5141,7 +5811,7 @@
       {
         "heading": "So erreichen Sie Steffen Bauer Baukoordination",
         "paragraphs": [
-          "Sie erreichen uns unter 0152 161 174 39 oder per E-Mail an info@dachgeschossausbauhamburg.de. Für ein erstes Gespräch reichen der Hamburger Stadtteil, die heutige Nutzung des Dachraums und Ihr Ziel. Falls Sie bereits mit einem Architekturbüro arbeiten, nennen Sie bitte auch den aktuellen Planstand.",
+          "Sie erreichen Steffen Bauer Baukoordination unter 0152 161 174 39 oder per E-Mail an info@dachgeschossausbauhamburg.de. Für ein erstes Gespräch reichen der Hamburger Stadtteil, die heutige Nutzung des Dachraums und Ihr Ziel. Falls Sie bereits mit einem Architekturbüro arbeiten, nennen Sie bitte auch den aktuellen Planstand.",
           "Wenn Ihnen zwei Entwürfe vorliegen, erläutern Sie die offene Entscheidung. Zum Beispiel kann eine Treppe im Flur oben mehr Platz lassen, während eine Treppe im Wohnraum unten weniger Umbauten erfordert. Wir besprechen mit Ihnen, welche Gewerke der jeweilige Entwurf berührt und welche Fragen vor einem Angebot offen sind."
         ],
         "id": "ansprechpartner",
@@ -5149,8 +5819,44 @@
           {
             "href": "/kontakt/",
             "label": "Rückruf zum Bauvorhaben anfragen"
+          },
+          {
+            "href": "/impressum/",
+            "label": "Anbieter und Postanschrift"
           }
         ]
+      },
+      {
+        "heading": "Welche Zusage lässt sich vor der Unterschrift prüfen?",
+        "id": "vereinbarung",
+        "paragraphs": [
+          "Für Ihr Vorhaben in Hamburg ist Steffen Bauer Baukoordination der Ansprechpartner für den vereinbarten Ausbau. Post an die Verwaltung richten Sie bitte an die im Impressum angegebene Anschrift in Stuttgart. Für die Baustelle benötigen wir dagegen die Hamburger Objektadresse, bei einem Hinterhaus auch die Lage des Zugangs.",
+          "Fragen Sie im Gespräch nach der Person, die Änderungen für Ihren Auftrag entgegennimmt. Lassen Sie sich an einem Detail erklären, wo unsere Leistung endet. Bei einer Gaube kann das Fenster bereits eingebaut sein, während innen noch die Laibung und der Anstrich fehlen."
+        ],
+        "table": {
+          "columns": [
+            "Zeitpunkt",
+            "Was Sie vorlegen",
+            "Was Sie abgleichen können"
+          ],
+          "rows": [
+            [
+              "Vor dem Angebot",
+              "Plan mit Datum und Raumwunsch",
+              "Ist der gleiche Plan im Angebot genannt?"
+            ],
+            [
+              "Bei einer Änderung",
+              "Betroffene Position und Wunschmaß",
+              "Sind Kosten, Ausführungsfrist und Freigabe schriftlich festgehalten?"
+            ],
+            [
+              "Bei der Übergabe",
+              "Vereinbarter Endzustand je Raum",
+              "Wer behebt welchen offenen Punkt bis wann?"
+            ]
+          ]
+        }
       },
       {
         "heading": "Wer koordiniert die Gewerke?",
@@ -5170,7 +5876,8 @@
       {
         "heading": "Wie grenzen wir die Leistungen ab?",
         "paragraphs": [
-          "Wenn Sie den Boden selbst verlegen, muss vorab feststehen, in welchem Zustand wir den Untergrund übergeben. Solche Übergänge klären wir mit Ihnen anhand Ihres Projekts."
+          "Wenn Sie den Boden selbst verlegen, muss vorab feststehen, in welchem Zustand wir den Untergrund übergeben. Solche Übergänge klären wir mit Ihnen anhand Ihres Projekts.",
+          "Für eine Referenz ist entscheidend, wer damals welche Arbeiten übernommen hat. Fragen Sie bei einem Vergleichsobjekt nach der Ausgangslage, dem Vertragsumfang und dem Zustand bei Übergabe. Eine Abbildung des fertigen Raums allein beantwortet diese Fragen nicht."
         ],
         "id": "kapitel-2"
       },
@@ -5197,16 +5904,8 @@
         "label": "So läuft der Ausbau ab"
       },
       {
-        "href": "/impressum/",
-        "label": "Unternehmensangaben"
-      },
-      {
         "href": "/prozess/#thema-160",
         "label": "So läuft Ihr Dachausbau ab"
-      },
-      {
-        "href": "/kontakt/",
-        "label": "Erstgespräch anfragen"
       }
     ],
     "forms": [],

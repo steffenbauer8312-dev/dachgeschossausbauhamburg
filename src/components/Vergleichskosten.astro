@@ -1,0 +1,41 @@
+---
+const {mode} = Astro.props;
+const gemeinsam = mode === 'geruest';
+const preis = gemeinsam ? 2600 : 5000;
+---
+<div class="preisvergleich" data-vergleich={mode}>
+  <label>{gemeinsam?'Zweiter Gerüstaufbau':'Gerüst für Angebot A'} in Euro brutto
+    <input type="text" inputmode="decimal" maxlength="12" value={preis} autocomplete="off"/>
+  </label>
+  <small>Euro und Cent ohne Tausendertrennzeichen eingeben.</small>
+  <output aria-live="polite">{gemeinsam?'Getrennt 87.800 € · Gemeinsam 85.800 €':'Angebot A 90.000 € · Angebot B 89.000 €'}</output>
+  <button type="button">Beispielwert einsetzen</button>
+</div>
+<script>
+ const euro = new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'});
+ document.querySelectorAll<HTMLElement>('[data-vergleich]').forEach(el=>{
+   const etappen=el.dataset.vergleich==='geruest';
+   const field=el.querySelector('input')!;
+   const out=el.querySelector('output')!;
+   function update(){
+     const v=field.value.trim();
+     const valid=/^\d+([.,]\d{1,2})?$/.test(v);
+     field.setAttribute('aria-invalid',String(!valid));
+     if(!valid){out.value='Bitte einen Betrag ab 0 Euro mit höchstens zwei Nachkommastellen eintragen.';return}
+     const betrag=Math.round(100*Number(v.replace(',','.')));
+     const a=(etappen?8520000:8500000)+betrag,b=etappen?8580000:8900000;
+     const [one,two]=etappen?['Getrennte Ausführung','Gemeinsame Ausführung']:['Angebot A','Angebot B'];
+     out.value=one+' '+euro.format(a/100)+' · '+two+' '+euro.format(b/100)+'\n'+(a===b?'Beide Varianten kosten gleich viel.':(a<b?one:two)+' ist um '+euro.format(Math.abs(a-b)/100)+' günstiger.');
+   }
+   field.addEventListener('input',update);
+   el.querySelector('button')!.addEventListener('click',()=>{field.value=field.defaultValue;update()});
+   update()
+ });
+</script>
+<style>
+.preisvergleich{background:var(--paper);padding:clamp(16px,3vw,32px);border-left:3px solid var(--rust);margin:24px 0}
+label,output{display:block;font-weight:650}
+input{display:block;width:100%;margin:12px 0 6px;padding:12px;background:white;border:1px solid var(--ink)}
+output{white-space:pre-line;line-height:1.75;margin:18px 0}
+button{text-decoration:underline;text-underline-offset:4px;color:#7a311b;min-height:42px}
+</style>

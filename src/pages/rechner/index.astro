@@ -2,6 +2,13 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LeadGenForm from '@/components/forms/LeadGenForm.astro';
 
+const examples = {
+  kosten: '60 m² × 1.500 €/m² + 3.000 € = 93.000 €.',
+  rendite: '1.200 € je Monat × 12 Monate ÷ 300.000 € × 100 = 4,8 % pro Jahr.',
+  miete: '55 m² × 16 €/m² im Monat = 880 € Monatsmiete.',
+  kniestock: 'Bei 90 cm Wandhöhe, 45° Neigung und 150 cm Zielhöhe beträgt der Abstand 60 cm.',
+  'u-wert': '12 cm und 8 cm mit jeweils 0,04 W/(m·K) ergeben im Modell 0,20 W/(m²·K).'
+};
 const tools = [
   {id:'kosten', name:'Ausbaukosten', title:'Wie groß ist das Gesamtbudget?', fields:['Ausbaufläche (m²)','Kosten je m² (€)','Zusatzkosten (€)'], result:'Gesamtbetrag', unit:'€', note:'Fläche × Preis je Quadratmeter plus Zusatzkosten. Verwenden Sie die Flächendefinition und den Steuerstand Ihres Angebots. Tragen Sie für bereits enthaltene Extras 0 ein.', href:'/kosten/', more:'Angebote vergleichen'},
   {id:'rendite', name:'Rendite', title:'Was bringt der Ausbau vor laufenden Kosten?',fields:['Gesamte Investition (€)','Zusätzliche Nettokaltmiete pro Monat (€)'], result:'Bruttorendite pro Jahr',unit:'%',note:'Monatlicher Mietzuwachs × 12 geteilt durch die Investition × 100. Gerechnet wird mit durchgehender Vermietung, ohne Finanzierung, Steuern, Instandhaltung oder Leerstand.',href:'/fuer-investoren/',more:'Ausbau zur Vermietung'},
@@ -29,7 +36,7 @@ const tools = [
           <div class="estimate">
             <strong>{t.result}</strong>
             <output data-unit={t.unit} aria-live="polite">Bitte alle Werte eintragen.</output>
-            <p>{t.note}</p>
+            <p>{t.note}</p><p class="mt-4"><b>Rechenbeispiel</b><br/>{examples[t.id]}</p>
             <a href={t.href}>{t.more} →</a>
           </div>
         </div>
