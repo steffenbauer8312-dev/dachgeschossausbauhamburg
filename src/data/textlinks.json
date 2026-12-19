@@ -1,0 +1,427 @@
+{
+  "/holzbau-lexikon/dachkonstruktionen/firstanschluss/": [
+    {
+      "start": "Der schmale Spalt zwischen den Sparrenköpf",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sparrendach/",
+      "label": "Sparrendach",
+      "before": "Beim ",
+      "after": " stützen sich die beiden Sparren am First gegenseitig ab."
+    },
+    {
+      "start": "Bei einem Sparrendach ohne tragende Firstp",
+      "href": "/leistungen/daemmung/aufsparrendaemmung/",
+      "label": "Aufsparrendämmung",
+      "before": "Bei einer ",
+      "after": " verändert sich der Schichtenaufbau oberhalb der Sparren bis hinauf zum First."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/pfettendach/": [
+    {
+      "start": "Die dargestellte Variante hat Fußpfetten u",
+      "href": "/holzbau-lexikon/holzverbindungen/kerve/",
+      "label": "Kerve",
+      "before": "Eine mögliche Ausnehmung am Sparren über der Pfette heißt ",
+      "after": "."
+    },
+    {
+      "start": "Wählen Sie einen Sparren zwischen zwei Stü",
+      "href": "/leistungen/dachstuhl/dachstuhlverst%C3%A4rkung/",
+      "label": "Dachstuhlverstärkung",
+      "before": "Soll eine Stütze aus einem Durchgang verschwinden, zeigt das Beispiel zur ",
+      "after": ", wie sich zwei Auflagervarianten vergleichen lassen."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/satteldach/": [
+    {
+      "start": "Zwei geneigte Dachflächen führen Niedersch",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
+      "label": "Traufen"
+    },
+    {
+      "start": "Zwei geneigte Dachflächen führen Niedersch",
+      "href": "/holzbau-lexikon/dachkonstruktionen/ortgangdetail/",
+      "label": "Ortgang",
+      "before": "Die geneigte Dachkante am Giebel heißt ",
+      "after": "."
+    },
+    {
+      "start": "An den langen Seiten nimmt die Höhe unter ",
+      "href": "/leistungen/dachausbau/dachfenstereinbau/",
+      "label": "Einbau eines Dachfensters",
+      "before": "Für den ",
+      "after": " ist neben der Dachfläche auch der Abstand zwischen den Sparren wichtig."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/sparrendach/": [
+    {
+      "start": "Die Lasten der Dachfläche gelangen über di",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/",
+      "label": "Sparrenfuß",
+      "before": "Die Einzelteile am unteren Auflager zeigt das Modell zum ",
+      "after": "."
+    },
+    {
+      "start": "Die Lasten der Dachfläche gelangen über di",
+      "href": "/leistungen/dachstuhl/kniestockerh%C3%B6hung/",
+      "label": "Kniestockerhöhung",
+      "before": "Bei einer ",
+      "after": " müssen die Fußpunkte auch in ihrer neuen Lage die auftretenden Kräfte aufnehmen können."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/doppelversatz/": [
+    {
+      "start": "Stirn- und Fersenversatz bieten zwei Konta",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sprengwerk/",
+      "label": "Sprengwerk",
+      "before": "Wie schräg stehende Druckstreben ein Tragwerk unterstützen, zeigt das ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/gerader-zapfen/": [
+    {
+      "start": "Ein einzelner Zapfen greift in ein unten g",
+      "href": "/holzbau-lexikon/holzverbindungen/schlitz-und-zapfen/",
+      "label": "Schlitz und Zapfen",
+      "before": "Bei der Verbindung mit ",
+      "after": " ist die Aufnahme zum Holzende hin offen."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/stirnversatz/": [
+    {
+      "start": "Die Druckstrebe stützt sich mit ihrer Stir",
+      "href": "/holzbau-lexikon/dachkonstruktionen/haengewerk/",
+      "label": "Hängewerk",
+      "before": "Ein Anwendungsbeispiel für eine druckbeanspruchte Strebe zeigt das ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/dreifach-stehender-pfettendachstuhl/": [
+    {
+      "start": "Die Tafel ordnet die Sparren, ihre Längsau",
+      "href": "/leistungen/dachstuhl/dachstuhlbau/",
+      "label": "Dachstuhlbau mit sichtbaren Hölzern",
+      "before": "Beim ",
+      "after": " lohnt es sich, die Stützen schon im Grundriss neben Türen und Möbeln einzuzeichnen."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/mansarddach/": [
+    {
+      "start": "Die steilen unteren Flächen schaffen mehr ",
+      "href": "/ratgeber/kniestock/",
+      "label": "Ratgeber zum Kniestock",
+      "before": "Wie sich die nutzbare Höhe vom fertigen Fußboden aus ermitteln lässt, erklärt der ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/ortgangdetail/": [
+    {
+      "start": "Seitlich abgewinkelte Ortgangziegel decken",
+      "href": "/leistungen/instandsetzung/dachueberstand/",
+      "label": "Verlängerung des Dachüberstands",
+      "before": "Soll der Abstand zwischen Dachkante und Giebelwand größer werden, geht es um eine ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/satteldachgaube/": [
+    {
+      "start": "Der kleine First führt von der Fensterfron",
+      "href": "/leistungen/dachgauben/",
+      "label": "Planung einer Dachgaube",
+      "before": "Bei der ",
+      "after": " zählt auch die Höhe neben der Mitte, etwa an den Seiten eines Waschtischs."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/schleppgaube/": [
+    {
+      "start": "Im Schnitt senkrecht zur Traufe sieht man,",
+      "href": "/leistungen/dachgauben/",
+      "label": "Dachgaube einbauen lassen",
+      "before": "Wer eine ",
+      "after": " möchte, kann die gewünschte Breite zuerst am späteren Arbeitsplatz markieren."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/": [
+    {
+      "start": "Am unteren Auflager gibt der Sparren Druck",
+      "href": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "label": "Sanierung eines geschädigten Dachstuhls",
+      "before": "Für die ",
+      "after": " helfen ein Übersichtsbild des Sparrens und eine Nahaufnahme seiner Auflagerstelle."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/traufdetail/": [
+    {
+      "start": "Wasser von der Deckung gelangt in die Dach",
+      "href": "/leistungen/instandsetzung/dachueberstand/",
+      "label": "Dachüberstand verändern",
+      "before": "Wer den ",
+      "after": " möchte, sollte die künftige Lage von Rinne und Fallrohr mit einzeichnen."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/holznagelverbindung/": [
+    {
+      "start": "Ein quer eingesetzter Holznagel durchdring",
+      "href": "/leistungen/fassade/fachwerksanierung/",
+      "label": "Fachwerksanierung",
+      "before": "Bei der ",
+      "after": " lohnt ein Blick auf das gesamte Gefüge rund um die gesicherte Verbindung."
+    }
+  ],
+  "/": [
+    {
+      "start": "Auf dem Papier passt ein Bett unter jede S",
+      "href": "/holzbau-lexikon/dachkonstruktionen/",
+      "label": "3D-Modellen der Dachkonstruktionen",
+      "before": "Wie viel Platz Stützen und Querbalken beanspruchen, sehen Sie in den ",
+      "after": "."
+    }
+  ],
+  "/leistungen/dachstuhl/": [
+    {
+      "start": "Die schrägen Hölzer unter den Dachflächen ",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
+      "label": "Pfettendach",
+      "before": "Am ",
+      "after": " lässt sich der Weg vom Sparren über die Pfette zur Stütze verfolgen."
+    }
+  ],
+  "/leistungen/dachstuhl/dachstuhlbau/": [
+    {
+      "start": "Bei einer offenen Decke prägen Sparren, Pf",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
+      "label": "Pfettendach im Modell",
+      "before": "Wie die Pfetten unter den Sparren verlaufen, zeigt das ",
+      "after": "."
+    }
+  ],
+  "/leistungen/dachstuhl/dachstuhlsanierung/": [
+    {
+      "start": "Lassen Sie auf einem Übersichtsbild den be",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/",
+      "label": "Sparrenfuß",
+      "before": "Liegt die Schadstelle am unteren Ende des Sparrens, hilft das Modell zum ",
+      "after": " bei der Orientierung."
+    }
+  ],
+  "/leistungen/dachstuhl/dachstuhlverstärkung/": [
+    {
+      "start": "Zeichnen Sie in Plan A die vorhandene Stüt",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
+      "label": "Pfettendach",
+      "before": "Das ",
+      "after": " zeigt, wie die Lasten der Dachfläche über Pfetten zu den Stützen gelangen."
+    }
+  ],
+  "/leistungen/daemmung/aufsparrendaemmung/": [
+    {
+      "start": "Der zusätzliche Aufbau kann die Höhe der D",
+      "href": "/holzbau-lexikon/dachkonstruktionen/ortgangdetail/",
+      "label": "Giebelrand"
+    },
+    {
+      "start": "Der zusätzliche Aufbau kann die Höhe der D",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
+      "label": "Traufe"
+    }
+  ],
+  "/leistungen/fassade/fachwerksanierung/": [
+    {
+      "start": "Lassen Sie die Balkenverbindungen und die ",
+      "href": "/holzbau-lexikon/holzverbindungen/",
+      "label": "Balkenverbindungen"
+    }
+  ],
+  "/leistungen/holzbau/": [
+    {
+      "start": "Für eine Sitzbank in der Fensternische bra",
+      "href": "/holzbau-lexikon/holzverbindungen/",
+      "label": "Holzverbindungen",
+      "before": "Die Übersicht der ",
+      "after": " zeigt, wie sich Zapfen, Blätter und Versätze unterscheiden."
+    }
+  ],
+  "/leistungen/instandsetzung/dachsanierung/": [
+    {
+      "start": "Beginnen Sie mit einem Dachplan. Markieren",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
+      "label": "Traufe"
+    }
+  ],
+  "/leistungen/instandsetzung/dachueberstand/": [
+    {
+      "start": "An der Traufe gehören Rinne, Fallrohr und ",
+      "href": "/holzbau-lexikon/dachkonstruktionen/ortgangdetail/",
+      "label": "seitlichen Dachrand"
+    }
+  ],
+  "/ratgeber/gauben/": [
+    {
+      "start": "Unter dem kleinen Giebel liegt der höchste",
+      "href": "/holzbau-lexikon/dachkonstruktionen/satteldachgaube/",
+      "label": "Satteldachgaube",
+      "match": "dem kleinen Giebel",
+      "before": "dem kleinen Giebel der "
+    },
+    {
+      "start": "Eine Schleppgaube kann über eine größere B",
+      "href": "/holzbau-lexikon/dachkonstruktionen/schleppgaube/",
+      "label": "Schleppgaube"
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/kehlbalkendach/": [
+    {
+      "start": "In jedem Gespärre liegt ein Kehlbalken übe",
+      "href": "/holzbau-lexikon/dachkonstruktionen/firstanschluss/",
+      "label": "Firstanschluss",
+      "before": "Wie sich die beiden Sparren oben treffen, zeigt der ",
+      "after": "."
+    },
+    {
+      "start": "Eine niedrige Kehlbalkenlage vergrößert de",
+      "href": "/leistungen/dachausbau/dachbodenausbau/",
+      "label": "Dachbodenausbau",
+      "before": "Ob sich die Fläche über den Balken als Stauraum eignet, hängt beim ",
+      "after": " auch vom Zugang ab."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/liegender-stuhl/": [
+    {
+      "start": "Im Querschnitt bilden die beiden schrägen ",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
+      "label": "Pfettendach",
+      "before": "Beim ",
+      "after": " tragen die längs verlaufenden Pfetten die Sparren."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/pultdach/": [
+    {
+      "start": "Nur eine Dachfläche verbindet Hoch- und Ti",
+      "href": "/holzbau-lexikon/dachkonstruktionen/schleppgaube/",
+      "label": "Schleppgaube",
+      "before": "Eine einzelne geneigte Fläche findet sich im kleineren Maßstab auch auf einer ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/kerve/": [
+    {
+      "start": "Die waagerechte Schnittfläche des Sparrens",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
+      "label": "Traufdetail",
+      "before": "Wie die Dachschichten über dem Auflager enden, ist im ",
+      "after": " zu sehen."
+    },
+    {
+      "start": "Die Ausnehmung befindet sich im Sparren. D",
+      "href": "/leistungen/dachstuhl/dachstuhlbau/",
+      "label": "Dachstuhlbau",
+      "before": "Beim ",
+      "after": " wird die Lage solcher Auflager schon beim Abbund berücksichtigt."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/scherzapfen/": [
+    {
+      "start": "Der Scherzapfen führt die Sparrenköpfe sei",
+      "href": "/holzbau-lexikon/holzverbindungen/holznagelverbindung/",
+      "label": "Holznagelverbindung",
+      "before": "Wie ein quer geführter Stift die Verbindung sichert, zeigt die ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/schraegzapfen/": [
+    {
+      "start": "In der Seitenansicht kreuzt die Strebenach",
+      "href": "/holzbau-lexikon/holzverbindungen/doppelversatz/",
+      "label": "Doppelversatz",
+      "before": "Beim ",
+      "after": " überträgt die Strebe Druck über zwei versetzte Kontaktflächen."
+    }
+  ],
+  "/holzbau-lexikon/dachkonstruktionen/fledermausgaube/": [
+    {
+      "start": "Die Welle läuft seitlich ohne senkrechte W",
+      "href": "/ratgeber/denkmalschutz/",
+      "label": "Denkmalschutz beim Dachausbau",
+      "before": "Bei geschützten Gebäuden gehört die Gaubenform zur frühen Abstimmung über den ",
+      "after": "."
+    }
+  ],
+  "/holzbau-lexikon/holzverbindungen/nut-und-feder/": [
+    {
+      "start": "Die Feder greift längs in die Nut und begr",
+      "href": "/leistungen/fassade/holzfassadenbau/",
+      "label": "Holzfassade",
+      "before": "Bei einer ",
+      "after": " bestimmt die sichtbare Brettbreite, wo die Fugen neben einem Fenster liegen."
+    }
+  ],
+  "/leistungen/balkone/terrassenueberdachung/": [
+    {
+      "start": "Im selben Schnitt liegt die Kante der läng",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pultdach/",
+      "label": "Pultdach",
+      "before": "Eine durchgehend in eine Richtung geneigte Dachfläche heißt ",
+      "after": "."
+    }
+  ],
+  "/leistungen/dachausbau/dachanhebung/": [
+    {
+      "start": "Zeichnen Sie im Schnitt die Oberkante des ",
+      "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
+      "label": "Pfettendach",
+      "before": "Tragen Sie beim ",
+      "after": " auch die Stützen ein, damit die Wege neben dem Bett frei bleiben."
+    }
+  ],
+  "/leistungen/dachausbau/dachbodenausbau/": [
+    {
+      "start": "Überlegen Sie auch, wann Sie den Dachboden",
+      "href": "/holzbau-lexikon/dachkonstruktionen/stehender-stuhl/",
+      "label": "stehender Stuhl",
+      "before": "Wie Stützen den Raum unterteilen, zeigt ein ",
+      "after": "."
+    }
+  ],
+  "/leistungen/dachgauben/": [
+    {
+      "start": "Markieren Sie auf einem Foto die gewünscht",
+      "href": "/holzbau-lexikon/dachkonstruktionen/satteldachgaube/",
+      "label": "Satteldachgaube",
+      "before": "Bei einer ",
+      "after": " entstehen dort, wo die beiden Dachflächen auf das Hauptdach treffen, zwei Kehlen."
+    }
+  ],
+  "/leistungen/dachstuhl/kniestockerhöhung/": [
+    {
+      "start": "Eine andere Wandhöhe kann den Übergang von",
+      "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
+      "label": "Traufe"
+    }
+  ],
+  "/leistungen/fassade/holzfassadenbau/": [
+    {
+      "start": "Lassen Sie einen Ausschnitt mit Fenster, L",
+      "href": "/holzbau-lexikon/holzverbindungen/nut-und-feder/",
+      "label": "Nut und Feder",
+      "before": "Bei profilierten Brettern mit ",
+      "after": " greifen die Längskanten ineinander."
+    }
+  ],
+  "/ratgeber/denkmalschutz/": [
+    {
+      "start": "Auch Änderungen an der Dachlandschaft könn",
+      "href": "/holzbau-lexikon/dachkonstruktionen/fledermausgaube/",
+      "label": "Fledermausgaube",
+      "before": "Bei der ",
+      "after": " läuft die Dachfläche in einer Welle über das Fenster hinweg."
+    }
+  ],
+  "/ratgeber/kniestock/": [
+    {
+      "start": "Lassen Sie im Schnitt den geplanten Bodena",
+      "href": "/holzbau-lexikon/dachkonstruktionen/sparrenfuss/",
+      "label": "Sparrenfuß",
+      "before": "Wo der Sparren unten aufliegt, zeigt das Modell zum ",
+      "after": "."
+    }
+  ]
+}

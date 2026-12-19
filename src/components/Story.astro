@@ -1,4 +1,5 @@
 ---
+import Absatz from '@/components/Absatz.astro';
 import PlanSkizze from './PlanSkizze.astro';
 import Vergleichskosten from './Vergleichskosten.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -29,7 +30,7 @@ const schema=[
 <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':schema})}/>
 <article class="story">
 <header class="paper"><div class:list={["frame", {"bildkopf": titelbild}]}><div>
-<h1>{h1}</h1><p class="standfirst">{intro}</p>
+<h1>{h1}</h1><p class="standfirst"><Absatz text={intro}/></p>
 </div>
 {titelbild && <figure>
   <AusbauBild bild={titelbild} platz="titel" />
@@ -47,7 +48,7 @@ const schema=[
 {children.length>0&&<section><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{p.h1}<span>↗</span></a>)}</div></section>}
 {sections.map(({id,heading,paragraphs,table,references,sketch,tool,rowIds,copyLine,printLines})=><section id={id}>
 <h2 id={id+'-titel'}>{heading}</h2>
-{paragraphs.map(p=><p>{p}</p>)}
+{paragraphs.map(p=><p><Absatz text={p}/></p>)}
 {page.fach?.id===id&&<p>{page.fach.before}<a class="underline" href={page.fach.href}>{page.fach.label}</a>{page.fach.after}</p>}
 {sketch && <PlanSkizze name={sketch} />}
 {tool && <Vergleichskosten mode={tool} />}
@@ -66,7 +67,7 @@ const schema=[
   <figcaption>{details[id].text}</figcaption>
 </figure>}
 </section>)}
-{page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p>{t.body}</p></details>)}</section>}
+{page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p><Absatz text={t.body}/></p></details>)}</section>}
 {(faq.length>0||page.questions?.length>0)&&<section><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
 {related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
 </div>

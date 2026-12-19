@@ -1,4 +1,5 @@
 ---
+import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import HolzViewer from '@/components/HolzViewer.astro'
 import models from '@/data/modelle.json'
@@ -57,7 +58,7 @@ const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und 
 <div id="table" hidden><p id="common"></p><label><input id="sync" type="checkbox" checked/> Kameras koppeln</label><table><thead><tr><th>Merkmal</th><th>{title}</th><th>Vergleich</th></tr></thead><tbody>{types.map((t,i)=><tr data-row={i}><th>{t}</th><td>{facts[i]}</td><td></td></tr>)}</tbody></table></div>
 <noscript>Die interaktiven Ansichten erfordern JavaScript. Alle Zeichnungen und Texte folgen auf dieser Seite.</noscript>
 <div class="reading"><div>
-{m.sections.map(([head,body],i)=><section><h2>{head}</h2><p>{body}</p>
+{m.sections.map(([head,body],i)=><section><h2>{head}</h2><p><Absatz text={body}/></p>
 {i===0&&<div class="plates">{m.images.map((img,i)=><figure><a href={media+img.file+'.png'}><img loading="lazy" src={media+img.file+'-480.webp'} srcset={[480,960,1600].map(w=>media+img.file+'-'+w+'.webp '+w+'w').join(',')} sizes="(max-width:680px) 90vw, 40vw" width={img.w} height={img.h} alt={caption(i)}/></a><figcaption>{caption(i)}</figcaption></figure>)}</div>}</section>)}
 <h2>Häufige Fragen</h2>{m.faq.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}
 </div><aside><h2>Im Überblick</h2><dl>{types.slice(0,3).map((t,i)=><><dt>{t}</dt><dd data-fact={i}>{facts[i]}</dd></>)}</dl>

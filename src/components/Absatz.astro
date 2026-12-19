@@ -1,0 +1,27 @@
+---
+import links from '@/data/textlinks.json';
+const { text } = Astro.props;
+const path = decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
+type Link = { start:string; href:string; label:string; match?:string; before?:string; after?:string };
+const rules: Link[] = (links as Record<string, Link[]>)[path] ?? [];
+const parts: { value:string; href?:string }[] = [{value:text}];
+for (const rule of rules) {
+  if (!text.startsWith(rule.start)) continue;
+  const link = {value:rule.label, href:rule.href};
+  if (rule.after) {
+    parts.push({value:' '+rule.before},link,{value:rule.after});
+    continue;
+  }
+  const match = rule.match ?? rule.label;
+  const i = parts.findIndex(part => !part.href && part.value.includes(match));
+  if (i < 0) throw new Error('Linktext fehlt in '+path+': '+match);
+  const value = parts[i].value;
+  const at = value.indexOf(match);
+  parts.splice(i,1,{value:value.slice(0,at)+(rule.before ?? '')},link,{value:value.slice(at+match.length)});
+}
+---
+{parts.map(({href,value}) => href ? <a href={href}>{value}</a> : value)}
+<style>
+a { color:inherit; font-weight:600; text-decoration:underline; text-underline-offset:.18em }
+a:hover { text-decoration-thickness:2px }
+</style>

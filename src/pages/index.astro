@@ -1,4 +1,5 @@
 ---
+import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import LeadGenForm from '@/components/forms/LeadGenForm.astro';
 import AusbauBild from '@/components/AusbauBild.astro';
@@ -18,7 +19,7 @@ const choices=[
 </section>
 <section class="frame blockspace" id="wege"><div class="rowtitle"><h2>Was soll unter Ihrem Dach entstehen?</h2><a class="line" href="/leistungen/">Alle Leistungen →</a></div>
 <div class="options">{choices.map(([label,body,slug,bild])=><a href={'/leistungen/'+slug+'/'}><AusbauBild bild={bild} platz="auswahl" /><h3>{label} ↗</h3><p>{body}</p></a>)}</div></section>
-<section class="paper"><div class="frame blockspace split"><div><h2>Was der Grundriss allein nicht zeigt.</h2><p>Auf dem Papier passt ein Bett unter jede Schräge. Ob Sie daneben aufrecht stehen können, zeigt erst der Schnitt durchs Dach. Markieren Sie darin auch die geplante Dämmung und den fertigen Fußboden.</p></div><div class="linklist">{[['01','Was kostet der Ausbau?','kosten'],['02','Welche Genehmigung brauche ich?','genehmigung'],['03','Wie läuft die Baustelle ab?','prozess'],['04','Sanieren und ausbauen oder in Etappen bauen?','ratgeber/dachsanierung']].map(([n,l,s])=><a href={'/'+s+'/'}><small>{n}</small>{l}<span>↗</span></a>)}</div></div></section>
+<section class="paper"><div class="frame blockspace split"><div><h2>Was der Grundriss allein nicht zeigt.</h2><p><Absatz text="Auf dem Papier passt ein Bett unter jede Schräge. Ob Sie daneben aufrecht stehen können, zeigt erst der Schnitt durchs Dach. Markieren Sie darin auch die geplante Dämmung und den fertigen Fußboden."/></p></div><div class="linklist">{[['01','Was kostet der Ausbau?','kosten'],['02','Welche Genehmigung brauche ich?','genehmigung'],['03','Wie läuft die Baustelle ab?','prozess'],['04','Sanieren und ausbauen oder in Etappen bauen?','ratgeber/dachsanierung']].map(([n,l,s])=><a href={'/'+s+'/'}><small>{n}</small>{l}<span>↗</span></a>)}</div></div></section>
 <section class="frame blockspace split">
 <div><h2>Ein Zimmer mehr oder eine zweite Wohnung?</h2>
 <p>Für ein Arbeitszimmer unter dem Dach kann die neue Treppe einen Teil des bisherigen Flurs beanspruchen. Für eine eigene Wohnung muss der Zugang auch dann funktionieren, wenn die Wohnung darunter abgeschlossen ist. Deshalb lohnt sich der erste Blick in das Geschoss unter dem Dach.</p>
