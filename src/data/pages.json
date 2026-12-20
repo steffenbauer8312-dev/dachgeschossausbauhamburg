@@ -5164,7 +5164,7 @@
         "heading": "Welche Unterlagen gehören zu welchem Förderweg?",
         "paragraphs": [
           "Bei einer Dachwohnung können in derselben Rechnung eine energetische Verbesserung, eine Reparatur und der neue Innenausbau stehen. Bitten Sie den Betrieb um Teilbeträge mit Mengen und Flächen. So kann die Energieberatung jede Arbeit dem passenden Förderweg zuordnen.",
-          "Die Modellrechnungen beruhen auf den Programmdaten für Dezember 2026. Prüfen Sie vor der Beauftragung, welche Konditionen am Antragstag gelten und wann Sie mit den Arbeiten beginnen dürfen."
+          "Stand der Modellrechnungen vom 20. Dezember 2026. Prüfen Sie vor der Beauftragung, welche Konditionen am Antragstag gelten und wann Sie mit den Arbeiten beginnen dürfen."
         ],
         "id": "foerderwege",
         "table": {
@@ -5187,7 +5187,7 @@
             [
               "Hamburger Gebäudehülle",
               "IFB Hamburg zum Wärmeschutz im Gebäudebestand",
-              "Adresse, Gebäudenutzung und gedämmte Flächen an Dach und Gauben"
+              "Baugenehmigung, getrennte Flächen für Bestand und Erweiterung, Dämmverfahren und Nachweis zum hydraulischen Abgleich"
             ],
             [
               "Selbst genutztes Eigentum",
@@ -5208,6 +5208,87 @@
           "ifb",
           "steuer"
         ]
+      },
+      {
+        "id": "ifb-dach",
+        "heading": "Welche Dachflächen fallen bei der IFB heraus?",
+        "paragraphs": [
+          "Eine Familie möchte aus einem kalten Speicher eine Wohnung machen. Die dafür energetisch verbesserten Flächen sind im Hamburger Programm Wärmeschutz im Gebäudebestand ausgeschlossen. Das gilt auch bei einer Aufstockung. Wird zugleich über einer vorhandenen Wohnung ein anderer Dachabschnitt saniert, lassen Sie die Flächen im Aufmaß trennen.",
+          "Für ein bestehendes Wohngebäude muss die Baugenehmigung älter als 20 Jahre sein. Für 80 m² förderfähiges Steildach ergeben sich bei 44,80 €/m² insgesamt 3.584 €. Für eine Einblasdämmung gelten 10,70 €/m², also 856 €. Abschnitt 4.3.2 sieht die zusätzlichen 18,50 €/m² für bestimmte andere Bauteile vor. Steildächer und Einblasverfahren erhalten diesen Zuschlag nicht.",
+          "Die Zuschüsse zur Gebäudehülle müssen mindestens 750 € je Wohneinheit erreichen. Bei sechs Wohnungen reicht der Dachanteil von 3.584 € allein deshalb nicht aus. Die gesamte Förderung ist auf 50.000 € je Wohnung begrenzt. Planen Sie den hydraulischen Abgleich nach Verfahren B samt Nachweis ein.",
+          "Bei höchstens drei Wohnungen oder einer Gemeinschaft der Wohnungseigentümer kann sich der Grundbetrag um 20 % für drei oder 30 % für mindestens vier gleichzeitig modernisierte Bauteilgruppen erhöhen. Die Energieberatung muss die vollständigen Bestandsflächen der Gruppen bestätigen. Für den Plus-Bonus kommt ein Luftdichtheitsnachweis hinzu. Vermietende und Eigentümergemeinschaften sollten die beihilferechtlichen Bedingungen vorab mit der IFB klären."
+        ],
+        "references": [
+          {
+            "href": "https://www.ifbhh.de/foerderprogramm/waermeschutz-im-gebaeudebestand",
+            "label": "IFB Hamburg · Richtlinie und Antrag"
+          }
+        ]
+      },
+      {
+        "id": "bafa-kosten",
+        "heading": "Wie viel der Dämmkosten erkennt das BAFA an?",
+        "paragraphs": [
+          "Bei 60.000 € Gesamtkosten gehören beispielsweise 18.000 € zur förderfähigen Dämmung. Die übrigen 42.000 € entfallen auf andere Arbeiten. Der Grundzuschuss von 15 % ergibt dann 2.700 €. Für die Gebäudehülle müssen die förderfähigen Bruttoausgaben mindestens 300 € betragen. Bauantrag oder Bauanzeige müssen mindestens fünf Jahre zurückliegen.",
+          "Die reguläre Kostengrenze beginnt bei 30.000 € für die erste Wohnung. Für die zweite bis sechste kommen jeweils 15.000 € hinzu, ab der siebten jeweils 8.000 €. Die erhöhte Grenze staffelt sich entsprechend mit 60.000 €, 30.000 € und 15.000 €. Sie kann auch bei fehlender Antragsberechtigung nach Nr. 5.2 der EBW-Richtlinie gelten. Diese Ausnahme allein bringt keinen Bonus.",
+          "Bei einer Wohnung und 40.000 € anerkannten Ausgaben in einem Antrag mit bonusfähigem Sanierungsfahrplan ergeben sich 6.000 € Grundzuschuss. Die zusätzlichen fünf Prozentpunkte gelten nur für die 10.000 € über der Schwelle. Zusammen sind das 6.500 €. Bei drei Wohnungen liegt die Schwelle bei 60.000 €. Mehrere Anträge lassen sich dafür nicht zusammenzählen.",
+          "Fragen Sie nach dem verbleibenden Jahresbudget und lassen Sie bei neu geschaffenen Wohnungen die maßgebliche Zahl der Einheiten bestätigen. Der für 2027 angekündigte WPB-Bonus ist im BAFA-Beispiel noch nicht enthalten."
+        ],
+        "references": [
+          {
+            "href": "https://www.bafa.de/DE/Energie/Effiziente_Gebaeude/Sanierung_Wohngebaeude/Gebaeudehuelle/gebaeudehuelle_node.html",
+            "label": "BAFA · Einzelmaßnahmen an der Gebäudehülle"
+          }
+        ]
+      },
+      {
+        "id": "kfw-klassen",
+        "heading": "Wie stark sinkt die Restschuld bei KfW 261?",
+        "paragraphs": [
+          "Für den Förderkredit zählt der nachgewiesene Standard des gesamten Gebäudes. Die EE-Klasse steht für erneuerbare Energien, die NH-Klasse für Nachhaltigkeit. Lassen Sie vor dem Kreditgespräch klären, welche Klasse erreichbar ist und welche Nachweise dafür erforderlich sind.",
+          "Bei einem Effizienzhaus 85 mit NH-Klasse und 100.000 € förderfähigem Kredit sinkt die Restschuld nach Nachweis um 5.000 €. Bei EH 85 EE entfällt der reguläre Tilgungszuschuss. Für das Modell zählt der niedrigste Betrag aus anrechenbaren Kosten, geplantem Kredit und 150.000 € je Wohneinheit.",
+          "Die Tabelle zeigt die Grundwerte. Prüfen Sie mit dem Finanzierungspartner zusätzliche Boni für besonders ineffiziente Gebäude und für serielle Sanierungen. Eine neue Wohnung im Dach erhöht die anrechenbare Zahl der Wohnungen nicht automatisch."
+        ],
+        "references": [
+          {
+            "href": "https://www.kfw.de/261",
+            "label": "KfW 261 · Kredit und Tilgungszuschuss"
+          }
+        ],
+        "table": {
+          "columns": [
+            "Effizienzhaus",
+            "EE-Klasse",
+            "NH-Klasse"
+          ],
+          "rows": [
+            [
+              "EH 40",
+              "10 %",
+              "15 %"
+            ],
+            [
+              "EH 55",
+              "5 %",
+              "10 %"
+            ],
+            [
+              "EH 70",
+              "0 %",
+              "5 %"
+            ],
+            [
+              "EH 85",
+              "0 %",
+              "5 %"
+            ],
+            [
+              "Denkmal",
+              "5 %",
+              "10 %"
+            ]
+          ]
+        }
       },
       {
         "heading": "Kosten nachvollziehbar aufteilen",

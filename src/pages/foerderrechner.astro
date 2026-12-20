@@ -2,7 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import BreadcrumbList from '@/components/seo/BreadcrumbList.astro';
-import '@/styles/foerderrechner.css';
+
 
 const currentPath = '/foerderrechner/';
 
@@ -31,201 +31,99 @@ const breadcrumbItems = [
         </h1>
         <div class="space-y-6 text-text-secondary">
           <p class="text-lg leading-relaxed font-medium text-text-primary">
-            Der Rechner zeigt zwei Fälle. Im ersten geht es um eine einzelne Maßnahme, im zweiten um die Sanierung zum Effizienzhaus. Die Beträge dürfen Sie nicht zusammenzählen. Lassen Sie vor der Beauftragung die aktuellen Bedingungen, die Kombination der Programme und die Förderfähigkeit Ihres Vorhabens prüfen.
+            Dämmen Sie eine bewohnte Dachwohnung oder entsteht unter dem Dach erstmals Wohnraum? Wählen Sie Ihr Vorhaben und vergleichen Sie die Förderwege für das Dach und das ganze Haus. Die Beträge dürfen Sie nicht zusammenzählen. Lassen Sie vor der Beauftragung die aktuellen Bedingungen, die Kombination der Programme und die Förderfähigkeit Ihres Vorhabens prüfen.
           </p>
         </div>
       </div>
     </Container>
   </section>
 
-  <!-- Förderrechner Widget – CSS in src/styles/foerderrechner.css -->
-  <section class="pb-20">
-    <Container>
-
-      <div class="max-w-3xl mx-auto">
-        <div class="fr-wrap">
-
-          <div class="fr-header">
-            <h2>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-              Förderrechner – Dachgeschossausbau Hamburg
-            </h2>
-            <p>Stand Dezember 2026 · Bundesförderung (BAFA / KfW) + IFB Hamburg (WSG)</p>
-          </div>
-
-          <div class="fr-info-banner">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            <span>Modellrechnung mit Stand Dezember 2026. Die angezeigten Werte sind keine Förderzusage.</span>
-          </div>
-
-          <div class="fr-card">
-            <div class="fr-section-label">Ihr Vorhaben</div>
-            <div class="fr-field-row">
-              <span class="fr-field-label">Baukosten gesamt</span>
-              <input type="range" min="15000" max="150000" step="1000" value="60000" id="sliderKosten" class="fr-slider" oninput="recalcFR()">
-              <span class="fr-field-val" id="valKosten">60.000 €</span>
-            </div>
-            <div class="fr-field-row">
-              <span class="fr-field-label">Steildachfläche gesamt (m²)</span>
-              <input type="range" min="30" max="300" step="5" value="80" id="sliderFlaeche" class="fr-slider" oninput="recalcFR()">
-              <span class="fr-field-val" id="valFlaeche">80 m²</span>
-            </div>
-            <div class="fr-field-row">
-              <span class="fr-field-label">Dämmkosten in % der Baukosten</span>
-              <input type="range" min="0" max="100" step="5" value="30" id="sliderDaemmAnt" class="fr-slider" oninput="recalcFR()">
-              <span class="fr-field-val" id="valDaemmAnt">30 %</span>
-            </div>
-            <div class="fr-field-row">
-              <span class="fr-field-label">Wohneinheiten im Gebäude</span>
-              <input type="range" min="1" max="6" step="1" value="1" id="sliderWE" class="fr-slider" oninput="recalcFR()">
-              <span class="fr-field-val" id="valWE">1</span>
-            </div>
-          </div>
-
-          <div class="fr-card">
-            <div class="fr-section-label">Voraussetzungen &amp; Optionen</div>
-            <div id="toggles"></div>
-          </div>
-
-          <div class="fr-divider"></div>
-          <div class="fr-section-label">Modellwerte je Förderweg</div>
-          <div class="fr-results" id="results"></div>
-          <div id="warnBox"></div>
-
-          <div class="fr-section-label" style="margin-top:8px">Förderprogramme im Detail</div>
-          <div class="fr-tab-bar">
-            <button class="fr-tab active" onclick="setTabFR('alle',this)">Alle</button>
-            <button class="fr-tab" onclick="setTabFR('bund',this)">Bundesebene</button>
-            <button class="fr-tab" onclick="setTabFR('hamburg',this)">IFB Hamburg</button>
-          </div>
-          <div class="fr-prog-list" id="progList"></div>
-
-          <p class="fr-footnote">Die Werte vergleichen unterschiedliche Rechenwege. Eine Kombination kann für bestimmte Maßnahmen infrage kommen. Der Rechner prüft keine Kumulierungsgrenzen, förderfähigen Kostenpositionen oder individuellen Ansprüche. Stimmen Sie den Ablauf vor Beauftragung mit der Energieberatung ab.</p>
-
-        </div>
+<section id="foerderung" class="frame" aria-label="Förderung berechnen">
+  <div class="panel">
+    <div class="top"><strong>Fördercheck Hamburg</strong><small>Rechenbeispiel · Stand 20. Dezember 2026</small></div>
+    <label>Was planen Sie?
+      <select id="vorhaben"><option value="bestand">Dach im Bestand sanieren</option><option value="ausbau">Dachboden zu Wohnraum ausbauen</option><option value="aufstockung">Gebäude aufstocken</option></select>
+    </label>
+    <p id="hinweis"></p>
+    <div class="switch" aria-label="Förderweg" role="group">
+      <button type="button" aria-controls="ifb">IFB Hamburg</button>
+      <button type="button" aria-controls="bafa">BAFA</button>
+      <button type="button" aria-controls="kfw">KfW 261</button>
+    </div>
+    <noscript>Für die Berechnung aktivieren Sie JavaScript. Die Beispiele und den Ratgeber finden Sie unter dem Rechner.</noscript>
+    <div class="grid2">
+      <label>Wohneinheiten im Bestand<input id="we" type="number" min="1" step="1" value="1"/></label>
+      <label>Energieeffizienz-Experte eingebunden?
+        <select id="eee"><option value="ja">Ja, im Beispiel angenommen</option><option value="nein">Nein oder noch offen</option></select>
+      </label>
+    </div>
+    <div id="ifb">
+      <div class="grid2">
+        <label>Steildach mit Gauben im Bestand (m²)<input id="flaeche" type="number" step="0.01" min="0" value="80"/></label>
+        <label>Dämmverfahren<select id="art"><option value="normal">Steildachdämmung · 44,80 €/m²</option><option value="einblas">Einblasdämmung · 10,70 €/m²</option></select></label>
+        <label>Kosten der Dachdämmung (€)<input id="dachkosten" type="number" step="0.01" min="0" value="18000"/></label>
+        <label>Vollständig modernisierte Bauteilgruppen<select id="bonus"><option value="0">Eine oder zwei</option><option value="20">Drei gleichzeitig · Basis</option><option value="30">Vier oder mehr gleichzeitig · Plus</option></select></label>
       </div>
-    </Container>
-  </section>
-
-  <section class="frame blockspace"><h2 class="text-4xl mb-5">Wie belastbar ist das Ergebnis?</h2>
-  <p class="max-w-3xl mb-6">Das Modell rechnet mit festen Annahmen für einzelne Bauteile. Die anrechenbare Fläche kann von der Wohnfläche abweichen. Vergleichen Sie die Angaben mit Ihrem Angebot und klären Sie die aktuellen Förderbedingungen vor Vertragsschluss.</p>
-  <div class="max-w-3xl space-y-4 mb-8"><h2 class="text-3xl">Wie lese ich die drei Werte?</h2>
-<p>Bei angenommenen 60.000 Euro Baukosten und 30 Prozent Dämmanteil sind 18.000 Euro die Rechenbasis für die Einzelmaßnahme. Mit 15 Prozent ergibt das 2.700 Euro. Eine höhere Kostensumme für das Bad erhöht die förderfähigen Dämmkosten nicht automatisch. Passen Sie deshalb auch den Anteil an.</p>
-<p>Für die Hamburger Modellrechnung zählt die Fläche des bearbeiteten Dachs. Bei 80 Quadratmetern und 44,80 Euro je Quadratmeter ergibt sich ein rechnerischer Grundbetrag von 3.584 Euro. Geben Sie die gesamte betroffene Fläche nur einmal ein, auch wenn im Gebäude mehrere Wohnungen liegen. Für die tatsächliche Förderung müssen weitere Anforderungen wie der hydraulische Abgleich geprüft werden.</p>
-<p>Bei einer Sanierung zum Effizienzhaus geht es um das Gebäude als Ganzes. Ein Tilgungszuschuss mindert die zurückzuzahlende Kreditsumme. Er ist kein zweiter direkt ausbezahlter Zuschuss für dieselbe Dämmung. Das Modell unterstellt für diese Variante einen Kredit in Höhe der angegebenen Kosten bis zur dargestellten Modellgrenze.</p>
-<p>Halten Sie vor dem Gespräch mit der Energieberatung vorhandene Angebote, Bauteilflächen, Baujahr und Angaben zur Gebäudenutzung bereit. Prüfen Sie außerdem, welche Arbeiten bereits beauftragt wurden und welche Bedingungen vor weiteren Verträgen erfüllt sein müssen.</p></div>
-<a class="line" href="/ratgeber/foerdermittel/">Förderung vorbereiten →</a></section>
-
-
+      <label><input id="alt" type="checkbox" checked/> Baugenehmigung älter als 20 Jahre</label>
+      <label><input id="hda" type="checkbox" checked/> Hydraulischer Abgleich nach Verfahren B mit Nachweis eingeplant</label>
+      <label><input id="gdwe" type="checkbox"/> Gemeinschaft der Wohnungseigentümer (GdWE)</label>
+      <label id="luftfeld" hidden><input id="luft" type="checkbox"/> Luftdichtheitsnachweis für den Plus-Bonus eingeplant</label>
+    </div>
+    <div id="bafa" hidden>
+      <div class="grid2">
+        <label>Baukosten insgesamt (€)<input id="kosten" type="number" min="0" step="0.01" value="60000"/></label>
+        <label>Anrechenbarer Anteil (%)<input id="anteil" type="number" min="0" max="100" step="0.01" value="30"/></label>
+        <label>Bereits angerechnete Ausgaben im Jahr (€)<input id="genutzt" type="number" min="0" step="0.01" value="0"/></label>
+        <label>Sanierungsfahrplan<select id="plan"><option value="ohne">Ohne Bonus</option><option value="isfp">Maßnahme im bonusfähigen iSFP</option><option value="ausnahme">EBW-Ausnahme nach Nr. 5.2</option></select></label>
+      </div>
+      <p>Tragen Sie nur den Anteil für die förderfähige Gebäudehülle ein. Bei exakt bekannten Kosten können Sie diese oben mit 100 % ansetzen.</p>
+    </div>
+    <div id="kfw" hidden>
+      <div class="grid2">
+        <label>Effizienzhausstufe<select id="stufe">{['85','70','55','40','Denkmal'].map(s=><option value={s}>EH {s}</option>)}</select></label>
+        <label>Klasse<select id="klasse"><option value="EE">EE · Erneuerbare Energien</option><option value="NH">NH · Nachhaltigkeit</option></select></label>
+        <label>Förderfähige Sanierungskosten (€)<input id="sanierung" type="number" min="0" step="0.01" value="150000"/></label>
+        <label>Geplanter Förderkredit (€)<input id="kredit" type="number" min="0" step="0.01" value="150000"/></label>
+      </div>
+      <label><input type="checkbox" id="gesamt" checked/> Das gesamte Gebäude erreicht die gewählte Stufe und Klasse im Beispiel.</label>
+      <p>Nur der reguläre Tilgungszuschuss. Sonderboni für besonders ineffiziente Gebäude und serielle Sanierung sind nicht eingerechnet.</p>
+    </div>
+    <label id="alterfeld" hidden><input type="checkbox" id="fuenf" checked/> Bauantrag oder Bauanzeige liegt mindestens fünf Jahre zurück.</label>
+    <div class="ergebnis" aria-live="polite" aria-atomic="true">
+      <strong id="titel"></strong><output id="betrag"></output><p id="weg"></p><p id="grund"></p>
+    </div>
+    <div class="top"><a id="quelle" href="https://www.ifbhh.de/foerderprogramm/waermeschutz-im-gebaeudebestand">Förderbedingungen</a><button type="button" id="reset">Beispiel zurücksetzen</button></div>
+  </div>
+  <p>Die voreingestellten Angaben sind Annahmen. Der Rechner prüft weder Bescheinigungen noch technische Nachweise, Beihilfe- oder Kumulierungsgrenzen. Er ersetzt keine Förderzusage.</p>
+  <a class="line" href="/ratgeber/foerdermittel/">Unterlagen und Antrag vorbereiten →</a>
+  <h2>So bedienen Sie den Förderrechner</h2>
+  <video controls playsinline preload="none" width="1920" height="1080" poster="/foerdercheck.jpg" aria-label="Förderwege im Rechner vergleichen"><source src="/foerdercheck.mp4" type="video/mp4"/><track kind="captions" src="/foerdercheck.vtt" srclang="de" label="Deutsch"/></video>
+  <h2>Wie unterscheiden sich die drei Ergebnisse?</h2>
+  <p>Bei einer bewohnten Dachwohnung können 80 m² Steildachdämmung im IFB-Beispiel 3.584 € ergeben. Bei Einblasdämmung sind es 856 €. Dämmen Sie dieselbe Fläche wegen neu entstehender Wohnfläche, entfällt dieser Zuschuss für die betroffene Fläche.</p>
+  <p>Für die BAFA-Einzelmaßnahme ergeben 30 % von 60.000 € Baukosten einen Kostenansatz von 18.000 €. Davon entsprechen 15 % einem Zuschuss von 2.700 €. Ob die Kosten beim Ausbau anerkannt werden, muss die Energieberatung gesondert klären.</p>
+  <p>Bei KfW 261 mindert der Tilgungszuschuss die Restschuld. Für EH 85 EE gibt es im Grundmodell keinen Tilgungszuschuss. Bei EH 85 NH und 150.000 € förderfähigem Kredit sind es 7.500 €.</p>
+</section>
 <script>
-(function() {
-  const toggleDefs = [
-    { id: 'gebaeude5j',     label: 'Bauantrag oder Bauanzeige mindestens fünf Jahre her (BAFA / KfW)',   sub: 'Pflicht für BAFA BEG EM und KfW 261',                                                val: true  },
-    { id: 'gebaeude20j',   label: 'Baugenehmigung älter als 20 Jahre (IFB WSG)', sub: 'Hamburg-spezifisch: Pflicht für das IFB WSG-Programm',                              val: true  },
-    { id: 'isfp',           label: 'Individueller Sanierungsfahrplan (iSFP)',    sub: '+5 % BAFA-Bonus; steigert auch förderfähige Kostenpauschale',                         val: false },
-    { id: 'energieberater', label: 'Energieeffizienz-Experte eingebunden',      sub: 'Technische Voraussetzungen und Nachweise vorab prüfen', val: true },
-    { id: 'nachhaltig',     label: 'Förderfähiger nachhaltiger Dämmstoff', sub: '+18,50 €/m² IFB-Nachhaltigkeitsbonus auf WSG-Förderung',                          val: false },
-    { id: 'modBonus3',      label: '3 oder mehr WSG-Maßnahmen (Modernisierungsbonus)', sub: '+20 % auf den Grundbetrag bei drei qualifizierten Bauteilgruppen', val: false },
-    { id: 'modBonus4',      label: '4 oder mehr WSG-Maßnahmen (+30 % Bonus)',   sub: 'Vier qualifizierte Bauteilgruppen im Modell',              val: false },
-    { id: 'komplettsanierung', label: 'Komplettsanierung zum Effizienzhaus',    sub: 'Beispiel für Effizienzhaus 85 ohne Zusatzklasse',                          val: false },
-  ];
-
-  let state = {};
-  toggleDefs.forEach(t => { state[t.id] = t.val; });
-
-  const toggleContainer = document.getElementById('toggles');
-  if (!toggleContainer) return;
-
-  toggleDefs.forEach(t => {
-    const row = document.createElement('div');
-    row.className = 'fr-toggle-row';
-    row.innerHTML =
-      `<div class="fr-tl"><span class="fr-tl-name">${t.label}</span><span class="fr-tl-sub">${t.sub}</span></div>` +
-      `<div class="fr-toggle ${t.val ? 'on' : ''}" id="tog_${t.id}" tabindex="0" role="switch" aria-checked="${t.val}" aria-label="${t.label}"></div>`;
-    row.addEventListener('click', () => {
-      state[t.id] = !state[t.id];
-      if (t.id === 'modBonus4' && state['modBonus4']) state['modBonus3'] = true;
-      if (t.id === 'modBonus3' && !state['modBonus3']) state['modBonus4'] = false;
-      ['modBonus3','modBonus4'].forEach(id => {
-        const tog = document.getElementById('tog_' + id);
-        if (tog) { tog.classList.toggle('on', state[id]); tog.setAttribute('aria-checked', state[id]); }
-      });
-      const tog = document.getElementById('tog_' + t.id);
-      tog.classList.toggle('on', state[t.id]);
-      tog.setAttribute('aria-checked', state[t.id]);
-      recalcFR();
-    });
-    row.addEventListener('keydown', event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();row.click()}});
-    toggleContainer.appendChild(row);
-  });
-
-  let activeTab = 'alle';
-  function setTabFR(tab, btn) {
-    activeTab = tab;
-    document.querySelectorAll('.fr-tab').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    recalcFR();
-  }
-
-  function fmt(n) { return n.toLocaleString('de-DE') + '\u00a0€'; }
-
-  function recalcFR() {
-    if (!document.getElementById('sliderKosten')) return;
-    const kosten   = parseInt(document.getElementById('sliderKosten').value);
-    const flaeche   = parseInt(document.getElementById('sliderFlaeche').value);
-    const daemmAnt = parseInt(document.getElementById('sliderDaemmAnt').value) / 100;
-    const we        = parseInt(document.getElementById('sliderWE').value);
-
-    document.getElementById('valKosten').textContent   = kosten.toLocaleString('de-DE') + '\u00a0€';
-    document.getElementById('valFlaeche').textContent   = flaeche + '\u00a0m²';
-    document.getElementById('valDaemmAnt').textContent  = Math.round(daemmAnt * 100) + '\u00a0%';
-    document.getElementById('valWE').textContent        = we;
-
-    const S = state;
-
-    const bafaRate   = S.isfp ? 0.20 : 0.15;
-    const bafaBase   = Math.min(kosten * daemmAnt, (S.isfp ? 60000 : 30000) * we);
-    const bafaActive = S.gebaeude5j && S.energieberater;
-    const bafaBetrag = bafaActive ? Math.round(bafaBase * bafaRate) : 0;
-
-
-    const bonus=S.modBonus4?0.30:S.modBonus3?0.20:0;
-    const wsgActive=S.gebaeude20j && S.energieberater;
-    const wsgBetrag=wsgActive?Math.round(flaeche*(44.80*(1+bonus)+(S.nachhaltig?18.50:0))):0;
-    const kfwActive=S.gebaeude5j && S.energieberater && S.komplettsanierung;
-    const kfwTilg=kfwActive?Math.round(Math.min(kosten,120000*we)*0.05):0;
-    const models=[
-      {anchor:'bafa',basis:fmt(bafaBase)+' × '+Math.round(bafaRate*100)+' %',region:'bund',name:'BAFA · Gebäudehülle',amount:bafaBetrag,active:bafaActive,note:'Modell für die Dämmkosten. 15 % Grundsatz, bei angenommenem iSFP-Bonus 20 %. Kostenansatz bis 30.000 bzw. 60.000 Euro je Wohneinheit. Bereits genutzte Förderbudgets sind nicht berücksichtigt.'},
-      {anchor:'ifb',basis:flaeche+' m² × '+(44.80*(1+bonus)+(S.nachhaltig?18.50:0)).toLocaleString('de-DE',{minimumFractionDigits:2})+' €/m²',region:'hamburg',name:'IFB · Steildach',amount:wsgBetrag,active:wsgActive,note:'44,80 Euro je Quadratmeter. Der Modellbonus bezieht sich auf den Grundbetrag. Die Option für nachhaltige Materialien setzt die Eignung des Dämmstoffs voraus. Bei einem Modernisierungsbonus müssen unterschiedliche Bauteilgruppen und die betroffenen Flächen die Programmvorgaben erfüllen.'},
-      {anchor:'kfw',basis:fmt(Math.min(kosten,120000*we))+' × 5 %',region:'bund',name:'KfW 261 · Tilgungszuschuss',amount:kfwTilg,active:kfwActive,note:'Rechenbeispiel für die Sanierung zum Effizienzhaus 85 mit 5 % Tilgungszuschuss und maximal 120.000 Euro Kredit je Wohneinheit. Andere Effizienzhausstufen, Klassen und Boni können abweichen.'}
-    ];
-    const display=m=>m.active?fmt(m.amount):'–';
-    document.getElementById('results').innerHTML=models.map(m=>'<div class="fr-metric"><div class="fr-ml">'+m.name+'</div><div class="fr-mv">'+display(m)+'</div><small>'+(m.active?m.basis:'Voraussetzungen im Modell offen')+'</small><br><a class="underline" href="/ratgeber/foerdermittel/#'+m.anchor+'">Unterlagen prüfen</a></div>').join('');
-    document.getElementById('warnBox').textContent='Ein Strich bedeutet, dass die Annahmen für diese Modellvariante fehlen. Die Beträge gelten einzeln und sind keine Zusage.'+(wsgBetrag>kosten?' Die flächenbezogene Schätzung übersteigt die eingegebenen Kosten. Bitte prüfen Sie Fläche und Kosten.':'');
-    document.getElementById('progList').innerHTML=models.filter(m=>activeTab==='alle'||m.region===activeTab).map(m=>'<div class="fr-prog-item"><strong>'+m.name+'</strong><p>'+m.note+'</p></div>').join('');
-  }
-
-  window.recalcFR = recalcFR;
-  window.setTabFR = setTabFR;
-
-  // Slider fill
-  document.querySelectorAll('.fr-slider').forEach(slider => {
-    slider.setAttribute('aria-label',slider.previousElementSibling.textContent);
-    function updateFill() {
-      const min = parseFloat(slider.min);
-      const max = parseFloat(slider.max);
-      const val = parseFloat(slider.value);
-      const pct = ((val - min) / (max - min)) * 100;
-      slider.style.backgroundSize = pct + '% 100%';
-      if (!slider.style.backgroundImage.includes('linear-gradient')) {
-        slider.style.backgroundImage = 'linear-gradient(var(--fr-primary), var(--fr-primary))';
-      }
-    }
-    slider.addEventListener('input', updateFill);
-    updateFill();
-  });
-
-  recalcFR();
-})();
+  import '../scripts/foerdercheck';
 </script>
+<style>
+#foerderung{max-width:950px;margin:0 auto 5rem;padding-inline:clamp(12px,3vw,30px);color:#163d34}
+.panel{padding:clamp(15px,3vw,36px);background:#f4f1e9;border-radius:14px}
+.top,.switch{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.top{margin:12px 0}.top strong{font:2rem Georgia,serif}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+label:not([hidden]){display:block;margin:10px 0;font-weight:600;line-height:1.45}
+select,input[type=number]{display:block;background:white;width:100%;min-height:46px;color:#143e37;border:1px solid #827f72;border-radius:6px;padding:8px;margin-top:5px;font:inherit}
+input[type=checkbox]{width:18px;height:18px;accent-color:#16493e;vertical-align:middle}
+.switch{margin:20px 0;gap:5px}.switch button{flex:1;background:white;border-radius:6px;padding:12px 4px;min-height:48px;font-weight:700}
+.switch button[aria-pressed=true],.ergebnis{background:#123d34;color:white}
+.ergebnis{padding:20px;border-radius:10px;margin:20px 0}
+#betrag{display:block;color:#ffca91;font:2.4rem Georgia,serif;margin:8px 0}
+#foerderung p{margin:10px 0;line-height:1.55;color:inherit}
+#foerderung h2{font-size:clamp(26px,4vw,36px);margin:38px 0 16px}
+#foerderung a,#reset{text-decoration:underline;text-underline-offset:4px}
+#foerderung :focus-visible{outline:3px solid #a34a24;outline-offset:3px}
+video{width:100%;height:auto;border-radius:10px}
+@media(max-width:680px){.grid2{grid-template-columns:1fr}.switch button{font-size:14px}.top strong{font-size:1.65rem}}
+</style>
 </BaseLayout>
