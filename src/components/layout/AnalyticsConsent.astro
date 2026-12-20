@@ -1,0 +1,75 @@
+<aside hidden id="analyse" aria-labelledby="analyse-titel">
+  <strong id="analyse-titel">Besuchsstatistik</strong>
+  <p>Dürfen wir mit Google Analytics Seitenaufrufe, Klicks und Formularinteraktionen messen? Bei Zustimmung laden wir den Google Tag Manager. Google kann Cookies setzen und Daten in den USA verarbeiten. <a href="/datenschutz/">Datenschutz</a></p>
+  <div>
+    <button type="button" id="analyse-nein">Ablehnen</button>
+    <button type="button" id="analyse-ja">Zustimmen</button>
+  </div>
+</aside>
+<style>
+  aside[hidden]{display:none}
+  aside{position:fixed;inset:auto 1rem 1rem auto;z-index:1000;width:min(28rem,100% - 2rem);background:#fffaf2;color:#202b27;padding:1.25rem;box-shadow:0 6px 36px #10201533;border:1px solid #c9c4b8;max-height:65dvh;overflow:auto;font-size:1rem;line-height:1.45}
+  p{margin:.5rem 0 1rem}
+  a{text-decoration:underline}
+  div{display:flex;flex-wrap:wrap;gap:.5rem}
+  button{flex:1;background:#203d34;color:white;padding:.75rem;cursor:pointer}
+</style>
+<script is:inline>
+(() => {
+  const panel = document.getElementById('analyse');
+  const settings = document.getElementById('analyse-optionen');
+  const key = 'besuchsstatistik-v1';
+  let active = false;
+  function read() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(key));
+      if (saved?.until > Date.now() && typeof saved.allow === 'boolean') return saved.allow;
+    } catch {}
+  }
+  function load() {
+    if (active) return;
+    active = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    window.gtag('js', new Date());
+    window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-WGMP78MS';
+    document.head.append(script);
+  }
+  function stop() {
+    window['ga-disable-G-8CP6WRGZDQ'] = true;
+    window.gtag('consent','update',{analytics_storage:'denied'});
+    for (const name of ['_ga','_ga_8CP6WRGZDQ']) {
+      for (const domain of ['', '; Domain=dachgeschossausbauhamburg.de']) {
+        document.cookie = name + '=; Max-Age=0; Path=/' + domain;
+      }
+    }
+    location.reload();
+  }
+  function choose(allow) {
+    try { localStorage.setItem(key,JSON.stringify({allow,until:Date.now()+180*86400000})); } catch {}
+    panel.hidden = true;
+    settings.focus({preventScroll:true});
+    if (allow) load();
+    else if (active) stop();
+  }
+  settings.hidden = false;
+  settings.onclick = () => {
+    panel.hidden = false;
+    document.getElementById('analyse-nein').focus();
+  };
+  document.getElementById('analyse-nein').onclick = () => choose(false);
+  document.getElementById('analyse-ja').onclick = () => choose(true);
+  const choice = read();
+  panel.hidden = choice !== undefined;
+  if (choice) load();
+  function sync() {
+    if (active && read() !== true) stop();
+  }
+  window.addEventListener('storage',sync);
+  window.addEventListener('pageshow',sync);
+})();
+</script>

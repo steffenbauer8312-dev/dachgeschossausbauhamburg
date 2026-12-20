@@ -1,6 +1,7 @@
 ---
 import BaseHead from '@/components/layout/BaseHead.astro';
 import Header from '@/components/layout/Header.astro';
+import AnalyticsConsent from '@/components/layout/AnalyticsConsent.astro';
 import Footer from '@/components/layout/Footer.astro';
 import '../styles/global.css';
 import '../styles/architektur.css';
@@ -32,6 +33,7 @@ const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':
     <slot />
   </main>
   <Footer />
+  <AnalyticsConsent />
 
 </body>
 </html>
