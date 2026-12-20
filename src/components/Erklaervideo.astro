@@ -1,0 +1,70 @@
+---
+const videos = {
+  kniestock: ['dc_83UYN5j8','Wie viel Platz bleibt unter der Dachschräge?', '0:33'],
+  daemmung: ['7UEuhmpLago','Dachdämmung beim Dachausbau', '0:36'],
+  gaubenvergleich: ['2pL-WVwNsME','Dachgauben im Vergleich', '0:36'],
+  doppelzapfen: ['LmkTgmqGV5E','So greifen die beiden Zapfen ins Holz', '0:31'],
+  foerdercheck: ['bSx0ftbXSSM','Fördermöglichkeiten für den Dachausbau einschätzen', '0:51']
+};
+interface Props { film: keyof typeof videos }
+const {film} = Astro.props;
+const [id,title,duration] = videos[film];
+const poster = film==='foerdercheck' ? '/foerdercheck.jpg' : '/videos/'+film+'.webp';
+---
+<div class="film" data-film={id}>
+  <strong>{title}</strong>
+  <div class="screen">
+    <img src={poster} width="960" height="540" loading="lazy" decoding="async" alt=""/>
+    <button class="play" type="button" aria-label={'YouTube-Video laden und abspielen: '+title} aria-describedby={'yt-'+film} data-title={title} hidden>
+      <span><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2v16l13-8Z"/></svg>YouTube laden · {duration}</span>
+    </button>
+  </div>
+  <div class="notice" id={'yt-'+film}>Beim Laden des Videos werden Daten an YouTube übertragen. <a href="/datenschutz/#youtube">Datenschutz</a></div>
+  <div class="options">
+    <a href={'https://www.youtube.com/watch?v='+id} target="_blank" rel="noopener noreferrer">Auf YouTube ansehen ↗</a>
+    {film==='foerdercheck' && <a href="/foerdercheck.mp4">Ohne YouTube ansehen</a>}
+    <button class="stop" type="button" hidden>Video schließen</button>
+  </div>
+</div>
+<script>
+  for (const film of document.querySelectorAll<HTMLElement>('[data-film]')) {
+    const play = film.querySelector<HTMLButtonElement>('.play')!;
+    const stop = film.querySelector<HTMLButtonElement>('.stop')!;
+    const screen = film.querySelector<HTMLElement>('.screen')!;
+    play.hidden=false;
+    play.onclick=()=>{
+      if(screen.querySelector('iframe'))return;
+      const frame=document.createElement('iframe');
+      frame.title=play.dataset.title!;
+      frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen=true;
+      frame.referrerPolicy='strict-origin-when-cross-origin';
+      frame.src='https://www.youtube-nocookie.com/embed/'+film.dataset.film+'?autoplay=1&playsinline=1&rel=0';
+      screen.append(frame);
+      play.hidden=true;
+      stop.hidden=false;
+      frame.focus();
+    };
+    function close(){
+      screen.querySelector('iframe')?.remove();
+      stop.hidden=true;
+      play.hidden=false;
+    }
+    stop.onclick=()=>{close();play.focus()};
+    if(film.closest('[data-rechnung]'))window.addEventListener('hashchange',()=>setTimeout(()=>{if(film.closest('[hidden]'))close()}));
+  }
+</script>
+<style>
+.film{margin:2rem auto;max-width:800px;width:100%;min-width:0;text-align:left;color:#163d34}
+.film strong{display:block;font:600 1.14rem/1.45 Werk,system-ui,sans-serif;margin-bottom:.75rem}
+.screen{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#133d34}
+.film .screen img,.screen :global(iframe),.film .screen button.play{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;border-radius:0;padding:0;max-width:none;object-fit:cover}
+.film button[hidden]{display:none!important}
+.film .screen button.play{background:rgba(8,31,26,.17);color:white;display:grid;place-items:center;cursor:pointer}
+.play span{display:inline-flex;gap:.45rem;align-items:center;font:600 1rem/1.4 Werk,system-ui,sans-serif;padding:.85rem 1.15rem;border-radius:40px;background:#103d34;box-shadow:0 2px 14px #0004}
+.play:hover span,.play:focus-visible span{background:#923614;outline:3px solid white}
+.notice,.options{font:normal .92rem/1.55 Werk,system-ui,sans-serif;margin-top:.7rem}
+.options{display:flex;gap:.5rem 1rem;flex-wrap:wrap}
+.film .options a,.film .notice a,.film button.stop{color:#174c42;text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+@media print{.screen,.notice,.stop{display:none!important}}
+</style>

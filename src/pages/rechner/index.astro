@@ -1,4 +1,5 @@
 ---
+import Erklaervideo from '@/components/Erklaervideo.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Projektanfrage from '@/components/forms/Projektanfrage.astro';
 
@@ -40,6 +41,8 @@ const tools = [
             <a href={t.href}>{t.more} →</a>
           </div>
         </div>
+        {t.id==='kniestock' && <Erklaervideo film="kniestock"/>}
+        {t.id==='u-wert' && <Erklaervideo film="daemmung"/>}
       </article>
     )}
     <section class="paper p-6 mt-10"><h2>Rechenbeispiele für Ihre Planung</h2>

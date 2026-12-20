@@ -1,4 +1,5 @@
 ---
+import Erklaervideo from '@/components/Erklaervideo.astro';
 import { b, name as betrieb, tel } from '@/lib/betreiber';
 import Absatz from '@/components/Absatz.astro';
 import PlanSkizze from './PlanSkizze.astro';
@@ -39,6 +40,7 @@ const schema=[
 </div></header>
 <div class="frame storygrid blockspace"><div class="prosepart">
 <slot name="vergleich"/>
+{path==='/ratgeber/gauben/' && <Erklaervideo film="gaubenvergleich"/>}
 {sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
 {directoryType&&<section class="library">
 <h2>{entries.length} {directoryType} im Überblick</h2>
@@ -64,6 +66,10 @@ const schema=[
   </tr>)}</tbody>
 </table>}
 {references && <div class="fachlinks">{references.map(({href,label})=><a href={href}>{label} →</a>)}</div>}
+{id==='kapitel-1' && path==='/leistungen/dachgauben/' && <Erklaervideo film="gaubenvergleich"/>}
+{id==='kapitel-1' && ['/ratgeber/kniestock/','/leistungen/dachstuhl/kniestockerhöhung/'].includes(path) && <Erklaervideo film="kniestock"/>}
+{id==='kapitel-1' && path==='/leistungen/daemmung/' && <Erklaervideo film="daemmung"/>}
+{id==='foerderwege' && path==='/ratgeber/foerdermittel/' && <Erklaervideo film="foerdercheck"/>}
 {details?.[id] && <figure class="detailmotiv">
   <AusbauBild bild={details[id].bild} platz="detail" />
   <figcaption>{details[id].text}</figcaption>

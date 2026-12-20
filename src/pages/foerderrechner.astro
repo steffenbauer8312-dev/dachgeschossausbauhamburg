@@ -1,4 +1,5 @@
 ---
+import Erklaervideo from '@/components/Erklaervideo.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import BreadcrumbList from '@/components/seo/BreadcrumbList.astro';
@@ -97,7 +98,7 @@ const breadcrumbItems = [
   <p>Die voreingestellten Angaben sind Annahmen. Der Rechner prüft weder Bescheinigungen noch technische Nachweise, Beihilfe- oder Kumulierungsgrenzen. Er ersetzt keine Förderzusage.</p>
   <a class="line" href="/ratgeber/foerdermittel/">Unterlagen und Antrag vorbereiten →</a>
   <h2>So bedienen Sie den Förderrechner</h2>
-  <video controls playsinline preload="none" width="1920" height="1080" poster="/foerdercheck.jpg" aria-label="Förderwege im Rechner vergleichen"><source src="/foerdercheck.mp4" type="video/mp4"/><track kind="captions" src="/foerdercheck.vtt" srclang="de" label="Deutsch"/></video>
+  <Erklaervideo film="foerdercheck"/>
   <h2>Wie unterscheiden sich die drei Ergebnisse?</h2>
   <p>Bei einer bewohnten Dachwohnung können 80 m² Steildachdämmung im IFB-Beispiel 3.584 € ergeben. Bei Einblasdämmung sind es 856 €. Dämmen Sie dieselbe Fläche wegen neu entstehender Wohnfläche, entfällt dieser Zuschuss für die betroffene Fläche.</p>
   <p>Für die BAFA-Einzelmaßnahme ergeben 30 % von 60.000 € Baukosten einen Kostenansatz von 18.000 €. Davon entsprechen 15 % einem Zuschuss von 2.700 €. Ob die Kosten beim Ausbau anerkannt werden, muss die Energieberatung gesondert klären.</p>
@@ -123,7 +124,7 @@ input[type=checkbox]{width:18px;height:18px;accent-color:#16493e;vertical-align:
 #foerderung h2{font-size:clamp(26px,4vw,36px);margin:38px 0 16px}
 #foerderung a,#reset{text-decoration:underline;text-underline-offset:4px}
 #foerderung :focus-visible{outline:3px solid #a34a24;outline-offset:3px}
-video{width:100%;height:auto;border-radius:10px}
+
 @media(max-width:680px){.grid2{grid-template-columns:1fr}.switch button{font-size:14px}.top strong{font-size:1.65rem}}
 </style>
 </BaseLayout>
