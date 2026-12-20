@@ -1,0 +1,73 @@
+---
+const names=['Schleppgaube','Satteldachgaube','Trapezgaube','Fledermausgaube']
+const profiles=['M0 10 H360','M0 110 L180 10 L360 110','M0 110 L90 10 H270 L360 110',
+ Array.from({length:121},(_,i)=>(i?'L':'M')+(3*i)+' '+(60+50*Math.cos(Math.PI*i/60)).toFixed(2)).join(' ')]
+const widths=[360,144,252,156.926]
+---
+<section id="gaubenvergleich" aria-labelledby="gauben-titel">
+<h2 id="gauben-titel">Wie breit ist der Bereich mit Stehhöhe?</h2>
+<p>Ein Waschbecken steht meist mittig vor dem Fenster. Zwei Personen am selben Schreibtisch brauchen auch seitlich Platz zum Aufstehen. Die orange Linie zeigt, über welche Breite die gewählte Höhe in vier vereinfachten Innenprofilen erreicht wird.</p>
+<div class="profilbox">
+<div class="regler" hidden>
+<label for="messhoehe">Gewünschte lichte Höhe</label>
+<output for="messhoehe" id="hoehenwert">2,00 m</output>
+<input id="messhoehe" type="range" min="150" max="235" step="5" value="200" aria-valuetext="2,00 Meter"/>
+</div>
+<noscript>Beispiel für 2,00 m lichte Höhe</noscript>
+<div class="profile">
+{names.map((name,i)=><figure>
+<figcaption>{name} <strong>{(widths[i]/100).toFixed(2).replace('.',',')} m</strong></figcaption>
+<svg viewBox="-8 0 376 143" aria-hidden="true">
+<path d={profiles[i]+' V132 H0 Z'} fill="#e1e9e5"/>
+<path d={profiles[i]} stroke="#18493f" fill="none" stroke-width="4" stroke-linejoin="round"/>
+<path d="M0 10 V132 H360 V10" fill="none" stroke="#79908a" stroke-dasharray="4 5"/>
+<line class="marke" x1="0" x2="360" y1="50" y2="50" stroke="#825b46" stroke-dasharray="5 6" stroke-width="1.5"/>
+<line class="mass" x1={180-widths[i]/2} x2={180+widths[i]/2} y1="50" y2="50" stroke="#b64113" stroke-width="7"/>
+</svg></figure>)}
+</div>
+<small>Innenprofile parallel zur Fassade · Ausschnitte ab 1,18 m über dem Boden · Breiten gerundet</small>
+<p id="profilstatus" class="sr-only" aria-live="polite"></p>
+</div>
+<p>Bei 2,00 m lichter Höhe bleiben in der Mitte der Satteldachgaube 1,44 m Breite. Ein Meter rechts oder links der Mitte ist die Decke in diesem Beispiel schon niedriger. Bei der Trapezgaube liegen beide Stellen noch innerhalb der 2,52 m breiten Zone.</p>
+<details><summary>Wie entstehen die Beispielwerte?</summary>
+<p>Alle vier Schnitte sind innen 3,60 m breit und in der Mitte 2,40 m hoch. Die Schleppgaube hat im gezeigten Querschnitt eine waagerechte Decke. Ihr Gefälle verläuft in Blickrichtung. Bei den drei übrigen Profilen liegt die Unterseite am Rand bei 1,40 m. Beim Satteldach steigt sie geradlinig zur Mitte an. Beim Trapez sind die mittleren 1,80 m waagerecht. Die Fledermausgaube ist hier als symmetrische Kosinuskurve dargestellt.</p>
+<p>Für die Satteldachgaube lässt sich die Breite im Kopf prüfen. Von der Mitte zum Rand fällt die Decke auf 1,80 m um einen Meter. Bei 2,00 m Höhe sind es von der Mitte aus 40 cm Höhenunterschied. Das entspricht auf jeder Seite 40 Prozent von 1,80 m, also 72 cm. Zusammen ergibt das 1,44 m.</p>
+<p>Für die Kurve gilt h(x) = 1,90 + 0,50 · cos(π · x / 1,80). Dabei ist x der seitliche Abstand zur Mitte in Metern. Die gewählten Profile sind Rechenbeispiele ohne Bezug zu einem bestimmten Haus. Sie zeigen weder die Raumtiefe noch den Zuwachs an Wohnfläche. Dafür braucht man den Bestand und den Entwurf an mehreren Stellen im Raum.</p>
+</details>
+<p>Für die <a href="/leistungen/dachgauben/">Planung einer Dachgaube in Hamburg</a> helfen ein Foto der Dachseite und eine Skizze mit der Position des geplanten Möbels. Entscheidend für den Schnitt ist die Stelle, an der Sie später stehen.</p>
+</section>
+<style>
+#gaubenvergleich{scroll-margin-top:6rem}
+.profilbox{background:#f7f5ef;color:#183e36;padding:clamp(14px,3vw,26px);margin:1.6rem 0}
+.regler:not([hidden]){display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;font-weight:600}
+.regler output{font-size:1.35rem;font-variant-numeric:tabular-nums}
+.regler input{grid-column:1/-1;width:100%;height:34px;accent-color:#175748;cursor:pointer}
+.profile{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px;margin:20px 0}
+.profile figure{margin:0}.profile figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;font-size:1rem;font-weight:600;color:#183e36}
+.profile strong{color:#95360e;font-variant-numeric:tabular-nums}
+.profile svg{display:block;width:100%;margin-top:8px}
+.profilbox small{display:block;line-height:1.5}#gaubenvergleich a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>
+const box=document.querySelector<HTMLElement>('#gaubenvergleich')
+if(box){
+ const slider=box.querySelector<HTMLInputElement>('#messhoehe')!
+ const fmt=(cm:number)=>(cm/100).toFixed(2).replace('.',',')+' m'
+ const update=()=>{
+  const h=Number(slider.value),t=(240-h)/100
+  const widths=[360,360*t,180+180*t,360*Math.acos((h-190)/50)/Math.PI]
+  box.querySelector('output')!.textContent=fmt(h)
+  slider.setAttribute('aria-valuetext',fmt(h).replace(' m',' Meter'))
+  box.querySelectorAll('figure').forEach((el,i)=>{
+   const w=widths[i],bar=el.querySelector('.mass')!
+   el.querySelector('strong')!.textContent=fmt(w)
+   bar.setAttribute('x1',String(180-w/2));bar.setAttribute('x2',String(180+w/2))
+   el.querySelectorAll('line').forEach(line=>{for(const a of ['y1','y2'])line.setAttribute(a,String(250-h))})
+  })
+ }
+ slider.addEventListener('input',update)
+ slider.addEventListener('change',()=>{box.querySelector('#profilstatus')!.textContent=Array.from(box.querySelectorAll('figcaption'),c=>c.textContent).join(', ')})
+ box.querySelector<HTMLElement>('.regler')!.hidden=false
+ update()
+}
+</script>

@@ -37,6 +37,7 @@ const schema=[
 </figure>}
 </div></header>
 <div class="frame storygrid blockspace"><div class="prosepart">
+<slot name="vergleich"/>
 {sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
 {directoryType&&<section class="library">
 <h2>{entries.length} {directoryType} im Überblick</h2>
