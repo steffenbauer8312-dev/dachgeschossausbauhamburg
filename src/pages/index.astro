@@ -1,7 +1,8 @@
 ---
+import { b, tel } from '@/lib/betreiber';
 import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import Projektanfrage from '@/components/forms/Projektanfrage.astro';
 import AusbauBild from '@/components/AusbauBild.astro';
 import { bilder } from '@/data/bilder';
 const choices=[
@@ -9,13 +10,13 @@ const choices=[
 ['Dachgaube einbauen','Die Schräge stört am Schreibtisch oder im Bad. Eine Gaube kann genau dort Stehhöhe schaffen.','dachgauben',bilder.gaube],
 ['Haus aufstocken','Unter dem jetzigen Dach fehlt die Höhe für den geplanten Grundriss. Ein weiteres Geschoss kommt infrage.','dachaufstockung',bilder.aufstockung]] as const;
 ---
-<BaseLayout title="Dachgeschossausbau Hamburg | Ihr Generalunternehmer" description="Vom ersten Grundriss bis zur Abnahme. Wir koordinieren Ihren Dachausbau in Hamburg als Generalunternehmer. Ausbauwege vergleichen und Projekt anfragen.">
+<BaseLayout title="Dachgeschossausbau Hamburg | Dachausbau und Holzbau" description="Vom ersten Grundriss bis zur Abnahme. Wir planen mit Ihnen den Ausbau Ihres Dachgeschosses in Hamburg. Ausbauwege vergleichen und Projekt anfragen.">
 <section class="hero">
 <AusbauBild bild={bilder.wohnraum} platz="hero" />
 <div class="frame herogrid"><div class="copy">
 <h1>Dachausbau<br/>in <em>Hamburg.</em></h1>
 <p class="intro">Wir planen den Ausbau, stimmen die Arbeiten der Gewerke ab und begleiten Sie bis zur Abnahme.</p>
-<div class="actions"><a class="action" href="#kontakt-formular">Projekt anfragen <span>↗</span></a><a class="line" href="/kosten/">Kosten einschätzen <span>→</span></a></div></div><div><LeadGenForm /></div></div>
+<div class="actions"><a class="action" href="#kontakt-formular">Projekt anfragen <span>↗</span></a><a class="line" href="/kosten/">Kosten einschätzen <span>→</span></a></div></div><div><Projektanfrage /></div></div>
 </section>
 <section class="frame blockspace" id="wege"><div class="rowtitle"><h2>Was soll unter Ihrem Dach entstehen?</h2><a class="line" href="/leistungen/">Alle Leistungen →</a></div>
 <div class="options">{choices.map(([label,body,slug,bild])=><a href={'/leistungen/'+slug+'/'}><AusbauBild bild={bild} platz="auswahl" /><h3>{label} ↗</h3><p>{body}</p></a>)}</div></section>
@@ -24,9 +25,9 @@ const choices=[
 <div><h2>Ein Zimmer mehr oder eine zweite Wohnung?</h2>
 <p>Für ein Arbeitszimmer unter dem Dach kann die neue Treppe einen Teil des bisherigen Flurs beanspruchen. Für eine eigene Wohnung muss der Zugang auch dann funktionieren, wenn die Wohnung darunter abgeschlossen ist. Wie viel Platz der Ausbau kostet, zeigt sich also schon eine Etage tiefer.</p>
 <p>Vor der ersten und hinter der letzten Stufe muss Platz zum Gehen bleiben. Wo passen dann noch Bett, Dusche oder Schreibtisch unter die Schräge? Für eine Vermietung gehören die Leitungswege und der Zugang zu den Zählern ebenfalls in den ersten Entwurf.</p></div>
-<div><h2>Was übernehmen wir als Generalunternehmer?</h2><p>Sie vereinbaren mit uns, welche Arbeiten wir bis zur Übergabe koordinieren. Bei einer Gaube kann unser Auftrag mit dem Öffnen des Dachs beginnen und mit der fertigen Fensterlaibung im Zimmer enden. Welche Anschlüsse, Oberflächen und Nebenarbeiten zum Preis gehören, steht im Angebot.</p>
+<div><h2>Welche Arbeiten gehören zum Dachausbau?</h2><p>Sie vereinbaren mit uns, welche Arbeiten wir bis zur Übergabe koordinieren. Bei einer Gaube kann unser Auftrag mit dem Öffnen des Dachs beginnen und mit der fertigen Fensterlaibung im Zimmer enden. Welche Anschlüsse, Oberflächen und Nebenarbeiten zum Preis gehören, steht im Angebot.</p>
 <div class="linklist"><a href="/leistungen/innenausbau/">Vom Rohbau zum fertigen Raum ↗</a><a href="/fuer-investoren/">Eine Wohnung zur Vermietung planen ↗</a><a href="/projekte/#stadtteile">Beispiele aus Hamburger Stadtteilen ↗</a></div></div></section>
 <section class="paper"><div class="frame blockspace split"><div><h2>Was kostet Ihr Dachausbau?</h2><p>Zwei gleich große Speicher können im Ausbau unterschiedlich viel kosten. In einem führt die Treppe schon bis unters Dach, das Bad liegt direkt über den Wasseranschlüssen. Im anderen gibt es nur eine Einschubtreppe. Dort fallen schon für die neue Öffnung und den Zugang Kosten an. Ein Vergleich der Quadratmeterpreise hilft erst, wenn beide Angebote dieselben Arbeiten abdecken.</p></div>
 <div class="linklist"><a href="/kosten/">Eine Kalkulation für 60 m² ansehen ↗</a><a href="/rechner/">Mit eigenen Kosten rechnen ↗</a><a href="/materialien/">Checkliste zur Besichtigung ↗</a><a href="/bezirke/">Bauprüfung in Ihrem Bezirk ↗</a></div></div></section>
-<section class="frame blockspace split"><div><h2>Erzählen Sie uns von Ihrem Dach.</h2><p>In welchem Stadtteil steht Ihr Haus? Wie nutzen Sie das Dachgeschoss heute? Beschreiben Sie kurz, was sich ändern soll. Auch ohne Baupläne können Sie mit uns sprechen.</p><a class="line" href="tel:+4915216117439">0152 161 174 39 ↗</a></div><div class="linklist"><a href="#kontakt-formular">Zum Anfrageformular <span>↑</span></a><a href="/projekte/">Planungsbeispiele <span>↗</span></a></div></section>
+<section class="frame blockspace split"><div><h2>Erzählen Sie uns von Ihrem Dach.</h2><p>In welchem Stadtteil steht Ihr Haus? Wie nutzen Sie das Dachgeschoss heute? Beschreiben Sie kurz, was sich ändern soll. Auch ohne Baupläne können Sie mit uns sprechen.</p>{tel && <a class="line" href={"tel:"+tel}>{b.telefon} ↗</a>}</div><div class="linklist"><a href="#kontakt-formular">Zum Anfrageformular <span>↑</span></a><a href="/projekte/">Planungsbeispiele <span>↗</span></a></div></section>
 </BaseLayout>

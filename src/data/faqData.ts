@@ -311,7 +311,7 @@ export const FAQ_DATA: FaqItem[] = [
   },
   {
     question: "Was ist der Vorteil eines Generalunternehmers beim DG-Ausbau?",
-    answer: "Sie schließen für den vereinbarten Ausbau einen Vertrag mit uns. Wir koordinieren die beteiligten Gewerke. Prüfen Sie in der Leistungsbeschreibung, welche Planungsaufgaben und Eigenleistungen bei Ihnen bleiben.",
+    answer: "Ein Generalunternehmer koordiniert die vertraglich vereinbarten Gewerke. Prüfen Sie in der Leistungsbeschreibung, welche Planungsaufgaben und Eigenleistungen bei Ihnen bleiben.",
     links: [
       { label: "Leistungen", href: "/leistungen/" },
       { label: "Ablauf", href: "/ratgeber/prozess/" },

@@ -1,8 +1,9 @@
 ---
+import { b, name as betrieb } from '@/lib/betreiber';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import SectionHeader from '@/components/ui/SectionHeader.astro';
-import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import Projektanfrage from '@/components/forms/Projektanfrage.astro';
 
 const pageTitle = 'Kontakt – Dachgeschossausbau Hamburg';
 const pageDescription = 'Kostenlose Erstberatung für Ihren Dachgeschossausbau in Hamburg. Kontaktieren Sie uns unverbindlich – wir melden uns innerhalb von 24 Stunden.';
@@ -24,29 +25,27 @@ const pageDescription = 'Kostenlose Erstberatung für Ihren Dachgeschossausbau i
           subheading="Erzählen Sie uns von Ihrem Projekt – wir melden uns innerhalb von 24 Stunden."
         />
 
-        <!-- Leadgen-Formular -->
+        <!-- Kontaktformular -->
         <div class="bg-surface rounded-2xl border border-border p-8 mb-12">
-          <LeadGenForm />
+          <Projektanfrage />
         </div>
 
         <!-- Alternativer Kontakt -->
         <div class="text-center space-y-4">
-          <div>
+          {b.email && <div>
             <p class="text-sm font-semibold text-text-primary mb-1">Oder schreiben Sie uns direkt:</p>
-            <a href="mailto:info@dachgeschossausbauhamburg.de" class="text-primary hover:underline text-lg">
-              info@dachgeschossausbauhamburg.de
-            </a>
-          </div>
+            {b.email && <a href={"mailto:"+b.email} class="text-primary hover:underline text-lg">{b.email}</a>}
+          </div>}
 
           <div class="border-t border-border pt-8">
             <p class="text-sm text-text-secondary max-w-md mx-auto leading-relaxed">
               <strong class="text-text-primary">Fester Ansprechpartner</strong><br />
-              Sie schließen den Vertrag direkt mit uns als Generalunternehmer. Wir koordinieren die vereinbarten Arbeiten.
+              Wir besprechen mit Ihnen den Ausbau und klären, welche Arbeiten Sie anfragen möchten.
             </p>
           </div>
 
           <div class="bg-bg rounded-xl p-6 mt-6">
-            <p class="text-sm font-semibold text-text-primary mb-2">Steffen Bauer Baukoordination · Einsatzgebiet Hamburg</p>
+            <p class="text-sm font-semibold text-text-primary mb-2">{betrieb} · Einsatzgebiet Hamburg</p>
             <p class="text-sm text-text-secondary">
               Bergedorf · Harburg · Eilbek · Wandsbek · Rahlstedt · Langenhorn · Hummelsbüttel – und das gesamte Hamburger Stadtgebiet.
             </p>

@@ -1,4 +1,5 @@
 ---
+import { b } from '@/lib/betreiber';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 ---
@@ -54,7 +55,7 @@ import Container from '@/components/ui/Container.astro';
               Weitergabe an weitere Dritte statt.
             </p>
             <p class="mt-3">
-              Empfänger der Anfrage: Steffen Bauer, Schockenriedstr. 12, 70565 Stuttgart.
+              Ihre Anfrage wird an {b.email} zugestellt.
               Datenschutzinformationen zu Brevo:
               <a href="https://www.brevo.com/legal/privacypolicy/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">brevo.com/legal/privacypolicy</a>.
             </p>
@@ -63,9 +64,7 @@ import Container from '@/components/ui/Container.astro';
           <div>
             <h2 class="text-lg font-bold text-text-primary mb-3">4. Nutzung und Weitergabe von Daten</h2>
             <p>
-              Ihre Daten werden nicht verkauft, vermietet oder an unbefugte Dritte weitergegeben.
-              Eine Nutzung zu Werbezwecken erfolgt nicht. Die Daten werden ausschließlich für
-              die Bearbeitung Ihrer konkreten Anfrage verwendet.
+              Wir verwenden Ihre Kontaktdaten und Projektangaben, um Ihre Anfrage zu beantworten und die nächsten Schritte mit Ihnen abzustimmen. Wir nutzen diese Angaben nicht für Werbung.
             </p>
           </div>
 
@@ -83,7 +82,7 @@ import Container from '@/components/ui/Container.astro';
             <p>
               Ihnen stehen folgende Rechte zu: Auskunft über gespeicherte Daten, Berichtigung,
               Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit.
-              Wenden Sie sich dazu an: info@dachgeschossausbauhamburg.de.
+              Bitte nutzen Sie dafür die oben genannten Kontaktdaten.
             </p>
             <p class="mt-3">
               Ihnen steht zudem ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu:
@@ -105,11 +104,11 @@ import Container from '@/components/ui/Container.astro';
           <div>
             <h2 class="text-lg font-bold text-text-primary mb-3">8. Cookies und Reichweitenmessung</h2>
             <p>
-              Wenn Sie zustimmen, laden wir Google Analytics über den Google Tag Manager von Google Ireland Limited. Damit messen wir Seitenaufrufe, Klicks, Downloads und Interaktionen mit Formularen. Google erhält dabei unter anderem Ihre IP-Adresse, die aufgerufene URL und Angaben zu Browser und Gerät. Analytics kann Cookies zur Wiedererkennung setzen. Eine Verarbeitung in den USA ist möglich. Weitere Informationen finden Sie in der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.
+              {b.analyticsFreigegeben && <>Wenn Sie zustimmen, laden wir Google Analytics über den Google Tag Manager von Google Ireland Limited. Damit messen wir Seitenaufrufe, Klicks, Downloads und Interaktionen mit Formularen. Google erhält dabei unter anderem Ihre IP-Adresse, die aufgerufene URL und Angaben zu Browser und Gerät. Analytics kann Cookies zur Wiedererkennung setzen. Eine Verarbeitung in den USA ist möglich. Weitere Informationen finden Sie in der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.</>}
             </p>
-            <p>
+            {b.analyticsFreigegeben ? <p>
               Ihre Entscheidung speichern wir 180 Tage in diesem Browser. Sie können Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ am Seitenende widerrufen. Auch ohne Zustimmung können Sie uns eine Anfrage senden.
-            </p>
+            </p> : <p>Die Besuchsstatistik mit Google Analytics ist deaktiviert.</p>}
           </div>
 
           <div>

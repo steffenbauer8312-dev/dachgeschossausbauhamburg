@@ -1,4 +1,5 @@
 ---
+import { b, name as betrieb, tel } from '@/lib/betreiber';
 import BaseHead from '@/components/layout/BaseHead.astro';
 import Header from '@/components/layout/Header.astro';
 import AnalyticsConsent from '@/components/layout/AnalyticsConsent.astro';
@@ -18,7 +19,7 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, ogImage, canonical, currentPath = '/', noindex = false } = Astro.props;
-const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':'https://www.dachgeschossausbauhamburg.de/#betrieb',name:'Steffen Bauer Baukoordination',url:'https://www.dachgeschossausbauhamburg.de/',areaServed:'Hamburg',telephone:'+4915216117439',email:'info@dachgeschossausbauhamburg.de'});
+const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':'https://www.dachgeschossausbauhamburg.de/#betrieb',name:betrieb,url:'https://www.dachgeschossausbauhamburg.de/',areaServed:'Hamburg',telephone:tel||undefined,email:b.email||undefined,sameAs:[b.facebook,b.instagram].filter(Boolean)});
 ---
 <!DOCTYPE html>
 <html lang="de">
@@ -33,7 +34,7 @@ const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':
     <slot />
   </main>
   <Footer />
-  <AnalyticsConsent />
+  {b.analyticsFreigegeben && <AnalyticsConsent />}
 
 </body>
 </html>

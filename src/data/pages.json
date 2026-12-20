@@ -2322,7 +2322,7 @@
       {
         "heading": "Was gehört zum Komplettausbau?",
         "paragraphs": [
-          "Als Generalunternehmer koordinieren wir die vereinbarten Gewerke über einen Vertrag mit Ihnen. Im Angebot sollte für jede Position erkennbar sein, wo unsere Arbeit beginnt und endet. Prüfen Sie im Angebot, ob Treppenöffnung, Geländer, Gebäudehülle, Innenausbau und betriebsfertige Anschlüsse enthalten sind.",
+          "Im Angebot sollte für jede Position erkennbar sein, wo unsere Arbeit beginnt und endet. Prüfen Sie im Angebot, ob Treppenöffnung, Geländer, Gebäudehülle, Innenausbau und betriebsfertige Anschlüsse enthalten sind.",
           "Nennen Sie in Ihrer Anfrage den Hamburger Stadtteil, die heutige Nutzung und die gewünschte Zahl der Zimmer. Beschreiben Sie kurz, wie Sie heute auf den Dachboden gelangen. Damit lässt sich die Frage nach dem geeigneten Zugang schon beim ersten Gespräch aufgreifen."
         ],
         "id": "kapitel-3"
@@ -4706,9 +4706,9 @@
   },
   "/prozess/": {
     "title": "Dachausbau in Hamburg – vom Erstgespräch zur Abnahme",
-    "description": "Als Generalunternehmer sind wir Ihr Vertragspartner für den vereinbarten Ausbau.",
+    "description": "Vom Aufmaß bis zur Abnahme besprechen wir die einzelnen Schritte Ihres Dachausbaus in Hamburg.",
     "h1": "So läuft Ihr Dachausbau ab",
-    "intro": "Als Generalunternehmer sind wir Ihr Vertragspartner für den vereinbarten Ausbau. Wir stimmen die beteiligten Gewerke aufeinander ab und legen mit Ihnen fest, welche Leistungen zum Auftrag gehören.",
+    "intro": "Vom Aufmaß bis zur Abnahme besprechen wir die einzelnen Schritte Ihres Dachausbaus in Hamburg. Wir stimmen die beteiligten Gewerke aufeinander ab und legen mit Ihnen fest, welche Leistungen zum Auftrag gehören.",
     "links": [
       {
         "href": "/materialien/#thema-172",
@@ -4738,7 +4738,7 @@
             ],
             [
               "Angebot",
-              "Bauherr und Generalunternehmer",
+              "Bauherr und ausführender Betrieb",
               "Ausbaustandard, Zuständigkeiten und Preise"
             ],
             [
@@ -6017,15 +6017,15 @@
     ]
   },
   "/ueber-uns/": {
-    "h1": "Steffen Bauer Baukoordination in Hamburg",
-    "title": "Steffen Bauer Baukoordination | Dachausbau Hamburg",
-    "description": "Als Generalunternehmer schließen wir den Vertrag für Ihren Dachausbau direkt mit Ihnen. Wir koordinieren die vereinbarten Arbeiten in Hamburg.",
-    "intro": "Bei Steffen Bauer Baukoordination schließen Sie den Vertrag für Ihren Dachausbau direkt mit uns als Generalunternehmer. Wir stimmen die vereinbarten Gewerke aufeinander ab. Die Adresse Ihres Bauvorhabens und Ihre Pläne helfen uns bei der ersten Einschätzung.",
+    "h1": "Dachgeschossausbau Hamburg im Überblick",
+    "title": "Über uns | Dachgeschossausbau Hamburg",
+    "description": "Ansprechpartner für Ihren Dachausbau in Hamburg. So bereiten Sie das erste Gespräch vor und halten fest, welche Arbeiten im Angebot enthalten sind.",
+    "intro": "Wir besprechen mit Ihnen, welche Räume unter dem Dach entstehen sollen und wie sich der Ausbau mit dem vorhandenen Haus verbinden lässt. Die Adresse Ihres Bauvorhabens und Ihre Pläne helfen uns bei der ersten Einschätzung.",
     "sections": [
       {
-        "heading": "So erreichen Sie Steffen Bauer Baukoordination",
+        "heading": "So erreichen Sie uns",
         "paragraphs": [
-          "Sie erreichen Steffen Bauer Baukoordination unter 0152 161 174 39 oder per E-Mail an info@dachgeschossausbauhamburg.de. Für ein erstes Gespräch reichen der Hamburger Stadtteil, die heutige Nutzung des Dachraums und Ihr Ziel. Falls Sie bereits mit einem Architekturbüro arbeiten, nennen Sie bitte auch den aktuellen Planstand.",
+          "Nutzen Sie das Kontaktformular für Ihre Projektanfrage. Für ein erstes Gespräch reichen der Hamburger Stadtteil, die heutige Nutzung des Dachraums und Ihr Ziel. Falls Sie bereits mit einem Architekturbüro arbeiten, nennen Sie bitte auch den aktuellen Planstand.",
           "Wenn Ihnen zwei Entwürfe vorliegen, erläutern Sie die offene Entscheidung. Zum Beispiel kann eine Treppe im Flur oben mehr Platz lassen, während eine Treppe im Wohnraum unten weniger Umbauten erfordert. Wir besprechen mit Ihnen, welche Gewerke der jeweilige Entwurf berührt und welche Fragen vor einem Angebot offen sind."
         ],
         "id": "ansprechpartner",
@@ -6044,7 +6044,7 @@
         "heading": "Welche Zusage lässt sich vor der Unterschrift prüfen?",
         "id": "vereinbarung",
         "paragraphs": [
-          "Für Ihr Vorhaben in Hamburg ist Steffen Bauer Baukoordination der Ansprechpartner für den vereinbarten Ausbau. Post an die Verwaltung richten Sie bitte an die im Impressum angegebene Anschrift in Stuttgart. Für die Baustelle benötigen wir dagegen die Hamburger Objektadresse, bei einem Hinterhaus auch die Lage des Zugangs.",
+          "Für den Ortstermin benötigen wir die Hamburger Objektadresse, bei einem Hinterhaus auch die Lage des Zugangs.",
           "Fragen Sie im Gespräch nach der Person, die Änderungen für Ihren Auftrag entgegennimmt. An einem konkreten Bauteil können wir Ihnen zeigen, wo unsere Leistung endet. Bei einer Gaube kann das Fenster bereits eingebaut sein, während innen noch die Laibung und der Anstrich fehlen."
         ],
         "table": {
@@ -6126,17 +6126,17 @@
     "questions": [
       {
         "label": "Was ist der Vorteil eines Generalunternehmers beim Dachausbau?",
-        "body": "Sie schließen für den vereinbarten Ausbau einen Vertrag mit uns. Wir koordinieren die beteiligten Gewerke. Prüfen Sie in der Leistungsbeschreibung, welche Planungsaufgaben und Eigenleistungen bei Ihnen bleiben.",
+        "body": "Ein Generalunternehmer koordiniert die vertraglich vereinbarten Gewerke. Prüfen Sie in der Leistungsbeschreibung, welche Planungsaufgaben und Eigenleistungen bei Ihnen bleiben.",
         "id": "thema-34",
         "href": "/ueber-uns/#thema-34",
-        "topic": "Steffen Bauer Baukoordination in Hamburg"
+        "topic": "Dachgeschossausbau Hamburg im Überblick"
       },
       {
         "label": "Wie finde ich einen guten Dachgeschoss-Ausbauer in Hamburg?",
         "body": "Wer stellt den Dachanschluss her, wer schließt ihn innen und wer gibt Änderungen frei? Ein Vergleich der Antworten zeigt, wo vor der Vergabe noch eine Zuständigkeit fehlt.",
         "id": "thema-50",
         "href": "/ueber-uns/#thema-50",
-        "topic": "Steffen Bauer Baukoordination in Hamburg"
+        "topic": "Dachgeschossausbau Hamburg im Überblick"
       }
     ]
   }

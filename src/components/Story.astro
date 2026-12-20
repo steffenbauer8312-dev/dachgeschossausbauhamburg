@@ -1,9 +1,10 @@
 ---
+import { b, name as betrieb, tel } from '@/lib/betreiber';
 import Absatz from '@/components/Absatz.astro';
 import PlanSkizze from './PlanSkizze.astro';
 import Vergleichskosten from './Vergleichskosten.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import LeadGenForm from '@/components/forms/LeadGenForm.astro';
+import Projektanfrage from '@/components/forms/Projektanfrage.astro';
 import AusbauBild from '@/components/AusbauBild.astro';
 import { titelbilder, detailbilder } from '@/data/bilder';
 import directory from '@/data/directory.json';
@@ -72,8 +73,8 @@ const schema=[
 {(faq.length>0||page.questions?.length>0)&&<section><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
 {related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
 </div>
-<aside>{forms.length?<LeadGenForm {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
-<div class="linklist"><a href="tel:+4915216117439">0152 161 174 39<span>↗</span></a>{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
+<aside>{forms.length?<Projektanfrage {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
+<div class="linklist">{tel && <a href={"tel:"+tel}>{b.telefon}<span>↗</span></a>}{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
 </div>
 
 </article></BaseLayout>

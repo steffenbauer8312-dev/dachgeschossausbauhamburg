@@ -150,5 +150,5 @@ main .hero h1{font-size:clamp(48px,12.9vw,84px)}
 .prosepart [data-copy],#print-plan{display:none}
 }
 
-#kontakt-formular #leadgen-form > p.text-xs {color:#ebebeb}
-#kontakt-formular #leadgen-form > p.text-xs a {color:white}
+#kontakt-formular #projektanfrage > p.text-xs {color:#ebebeb}
+#kontakt-formular #projektanfrage > p.text-xs a {color:white}

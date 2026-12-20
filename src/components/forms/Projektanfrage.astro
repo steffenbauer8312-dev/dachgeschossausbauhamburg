@@ -61,7 +61,7 @@ const heading = headingLabels[variant] || headingLabels.default;
   <form
     action="/api/lead"
     method="POST"
-    id="leadgen-form"
+    id="projektanfrage"
     class="space-y-3"
   >
     <!-- Hidden Fields (Worker-Kontext) -->
@@ -182,7 +182,7 @@ const heading = headingLabels[variant] || headingLabels.default;
 </section>
 
 <script>
-  const form = document.getElementById('leadgen-form') as HTMLFormElement | null;
+  const form = document.getElementById('projektanfrage') as HTMLFormElement | null;
   const submitBtn = document.getElementById('form-submit') as HTMLButtonElement | null;
   const btnText = document.getElementById('btn-text') as HTMLElement | null;
   const btnLoading = document.getElementById('btn-loading') as HTMLElement | null;
@@ -192,6 +192,7 @@ const heading = headingLabels[variant] || headingLabels.default;
   if (form && submitBtn && btnText && btnLoading && successEl && errorEl) {
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      if (submitBtn.disabled) return;
       btnText.classList.add('hidden');
       btnLoading.classList.remove('hidden');
       btnLoading.classList.add('flex');
@@ -218,6 +219,7 @@ const heading = headingLabels[variant] || headingLabels.default;
             return;
           }
           // Fallback: JSON {ok:true} → inline success
+          form.after(successEl);
           form.classList.add('hidden');
           successEl.classList.remove('hidden');
           return;
@@ -236,7 +238,7 @@ const heading = headingLabels[variant] || headingLabels.default;
         btnLoading.classList.add('hidden');
         submitBtn.disabled = false;
         // eslint-disable-next-line no-console
-        console.error('[leadgen] submit failed', err);
+        console.error('[kontakt] submit failed', err);
       }
     });
   }
