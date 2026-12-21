@@ -1,17 +1,21 @@
 ---
-import all from '@/data/modelle.json'
+import bauten from '@/data/aufbauten.json'
+const all=[...bestand,...bauten]
+import bestand from '@/data/modelle.json'
 const home='/holzbau-lexikon/',media='/holzmodelle/'
-const labels:Record<string,string>={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen'}
+const labels:Record<string,string>={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen',konstruktionsaufbauten:'Wand, Boden und Dach','holzbau-im-aussenbereich':'Holzbau im Außenbereich'}
 const { start=false }=Astro.props
 const Heading=start?'h3':'h2'
 ---
 <nav class="fachwahl" aria-label="Fachgebiete">
 {[
  ['V04','Wie greifen zwei Hölzer ineinander? Ziehen Sie Zapfen, Blätter und Zinken im Modell auseinander.'],
+ ['A01','Wo liegen Dämmung und Tragwerk? Ziehen Sie die Schichten von Wänden, Böden und Dächern auseinander.'],
+ ['B01','Vom Pfosten bis zum Dach. Erkunden Sie die Bauteile von Carports, Terrassen und Gartenbauten.'],
  ['D02','Wo liegen Sparren und Pfetten? Drehen Sie die Dachstühle und vergleichen Sie Dachformen und Gauben.']
-].map(([id,text])=>{
+].sort((a,b)=>"VDAB".indexOf(a[0][0])-"VDAB".indexOf(b[0][0])).map(([id,text])=>{
  const entry=all.find(x=>x.id===id)!
- const image=entry.images.at(-1)!
+ const image=entry.service?entry.images[0]:entry.images.at(-1)!
  return <a href={home+entry.category+'/'}>
  <img loading={start?"lazy":"eager"} src={media+image.file+'-960.webp'} width={image.w} height={image.h} alt=""/>
  <div><Heading class="fachname">{labels[entry.category]}</Heading><p>{text}</p></div>
@@ -32,7 +36,7 @@ nav.fachwahl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-it
 nav.fachwahl{grid-template-columns:1fr}
 .fachwahl a{grid-template-columns:1fr 30%;grid-template-rows:auto auto;gap:14px 10px;padding:16px}
 .fachwahl img{grid-column:2;grid-row:1;height:110px;align-self:center}
-.fachwahl .fachname{font-size:clamp(21px,5.6vw,32px);margin:0 0 8px}
+.fachwahl .fachname{overflow-wrap:anywhere;font-size:clamp(21px,5.6vw,32px);margin:0 0 8px}
 .fachwahl p{font-size:14px;margin:0}
 .fachwahl strong{grid-column:1/-1;font-size:14px}
 }

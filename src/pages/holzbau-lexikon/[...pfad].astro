@@ -6,29 +6,40 @@ import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import HolzViewer from '@/components/HolzViewer.astro'
 import textLinks from '@/data/textlinks.json'
+import bauten from '@/data/aufbauten.json'
+import pages from '@/data/pages.json'
 import models from '@/data/modelle.json'
 import texts from '@/data/holztexte.json'
 import '@/styles/lexikon.css'
 export function getStaticPaths(){
- return [undefined,'holzverbindungen','dachkonstruktionen',...models.map(m=>m.category+'/'+m.slug)].map(pfad=>({params:{pfad}}))
+ return [undefined,'holzverbindungen','dachkonstruktionen','konstruktionsaufbauten','holzbau-im-aussenbereich',...[...models,...bauten].map(m=>m.category+'/'+m.slug)].map(pfad=>({params:{pfad}}))
 }
-const site='https://www.dachgeschossausbauhamburg.de',home='/holzbau-lexikon/',media='/holzmodelle/',license='https://creativecommons.org/licenses/by/4.0/'
+const site='https://www.dachgeschossausbauhamburg.de',home='/holzbau-lexikon/',media='/holzmodelle/'
 const path=Astro.params.pfad||'',url=home+(path?path+'/':''),cat=path.split('/')[0]
-const labels={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen'}
-const all=models.map(m=>({...m,...texts[m.id]}))
+const labels={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen',konstruktionsaufbauten:'Wand, Boden und Dach','holzbau-im-aussenbereich':'Holzbau im Außenbereich'}
+const all=[...models.map(m=>({...m,...texts[m.id]})),...bauten]
 const m=all.find(x=>x.url===url)
 const list=all.filter(x=>!cat||x.category===cat).sort((a,b)=>a.title.localeCompare(b.title,'de'))
+const license=m?.service?undefined:'https://creativecommons.org/licenses/by/4.0/'
 const inlineTargets = new Set((textLinks[url] || []).map(x=>x.href))
 const related=m?m.related.map(id=>all.find(x=>x.id===id)).filter(Boolean):[]
 const options=m?[...new Set([...related,...list])].filter(x=>x!==m&&x.category===cat):[]
-const title=m?.title||labels[cat]||'Holzbau-Lexikon'
-const description=m?.definition||(cat==='holzverbindungen'?'Entdecken Sie 20 Holzverbindungen vom Zapfen bis zum Versatz. Öffnen Sie die Fugen im Modell und vergleichen Sie die Kontaktflächen.':cat?'Wie unterscheiden sich Tragwerk, Dachform und Anschluss? 20 Modelle zeigen den Aufbau vom Sparrenfuß bis zum First.':'40 Modelle zum Drehen, Öffnen und Vergleichen. Erkunden Sie die Verbindungen und Konstruktionen des Zimmererhandwerks.')
-const hero=m||all.find(x=>x.id===(cat==='holzverbindungen'?'V15':'D16'))
+const title=m?.title||(cat==='konstruktionsaufbauten'?'Wand-, Boden- und Dachaufbauten':labels[cat])||'Holzbau-Lexikon'
+const neu=bauten.find(x=>x.category===cat)
+const description=m?.definition||(neu?(cat==='konstruktionsaufbauten'?'Wand-, Boden- und Dachaufbauten in 3D. Blenden Sie einzelne Schichten aus und erkunden Sie die Lage von Dämmung, Tragwerk und Bekleidung.':'Holzbau im Außenbereich in 3D. Vergleichen Sie Stützen, Träger und Dachflächen an unterschiedlichen Gartenbauten und Stellplätzen.'):null)||(cat==='holzverbindungen'?'Entdecken Sie 20 Holzverbindungen vom Zapfen bis zum Versatz. Öffnen Sie die Fugen im Modell und vergleichen Sie die Kontaktflächen.':cat?'Wie unterscheiden sich Tragwerk, Dachform und Anschluss? 20 Modelle zeigen den Aufbau vom Sparrenfuß bis zum First.':all.length+' Modelle zum Drehen, Öffnen und Vergleichen. Erkunden Sie die Verbindungen und Konstruktionen des Zimmererhandwerks.')
+const hero=m||neu||all.find(x=>x.id===(cat==='holzverbindungen'?'V15':'D16'))
 const photo=hero.images.at(-1)
 const crumbs=[['Startseite','/'],['Holzbau-Lexikon',home],...(cat?[[labels[cat],home+cat+'/']]:[]),...(m?[[title,url]]:[])]
-const credit=title+' · '+site+url+' · CC BY 4.0 · '+license
-const caption=(i)=>m.title+' – '+(m.images.length>1?(i?'geöffnete Verbindung':'gefügte Verbindung'):m.group)+' · '+m.principle
+const credit=title+' · '+site+url+(license?' · CC BY 4.0 · '+license:'')
+const caption=(i)=>m.title+' – '+(m.service?(i?'Explosionsansicht':'Gesamtansicht'):m.images.length>1?(i?'geöffnete Verbindung':'gefügte Verbindung'):m.group)+' · '+m.principle
 const types=['Art','Prinzip','Anwendung','Erkennungsmerkmal']
+const groups=new Map()
+for(const p of m?.service?m.parts:[]){
+ const key=p.name.replace(/ [0-9]+$/,'')+p.info
+ if(!groups.has(key))groups.set(key,{names:[],info:p.info})
+ const names=groups.get(key).names
+ names.push(names.length?p.name.split(' ').at(-1):p.name)
+}
 const facts=m?[m.group,m.principle,m.use,m.definition]:[]
 const base=site+url,ref=(u)=>({'@id':site+u+'#begriff'})
 const graph=[{'@type':'BreadcrumbList','@id':base+'#pfad',itemListElement:crumbs.map(([name,v],i)=>({'@type':'ListItem',position:i+1,name,item:site+v}))}]
@@ -37,16 +48,16 @@ if(m){
  graph.push(...pics,{'@type':'DefinedTerm',...ref(url),name:title,description,url:base,inDefinedTermSet:{'@id':site+home+cat+'/#sammlung'},image:pics.map(i=>({'@id':i['@id']}))},
  {'@type':'3DModel','@id':base+'#modell',name:title+' in 3D',about:ref(url),license,encodingFormat:'model/gltf-binary',contentUrl:site+media+m.slug+'.glb',image:pics[0].contentUrl})
 }else graph.push({'@type':'DefinedTermSet','@id':base+'#sammlung',name:title,url:base,description,hasDefinedTerm:list.map(x=>({...ref(x.url),'@type':'DefinedTerm',name:x.title,url:site+x.url}))})
-const more=!m?null:m.category==='holzverbindungen'?['Holzbau und Zimmererarbeiten','/leistungen/holzbau/']:m.group==='Gaube'?['Gaubenformen vergleichen','/ratgeber/gauben/']:m.group==='Anschlussdetail'?['Die Dachfläche sanieren','/leistungen/instandsetzung/dachsanierung/']:['Arbeiten am Dachstuhl','/leistungen/dachstuhl/']
+const more=!m?null:m.service?[pages[m.service].h1,m.service]:m.category==='holzverbindungen'?['Holzbau und Zimmererarbeiten','/leistungen/holzbau/']:m.group==='Gaube'?['Gaubenformen vergleichen','/ratgeber/gauben/']:m.group==='Anschlussdetail'?['Die Dachfläche sanieren','/leistungen/instandsetzung/dachsanierung/']:['Arbeiten am Dachstuhl','/leistungen/dachstuhl/']
 const nextRead=m?.category!=='holzverbindungen'?more:
  ['V10','V11','V20','V07','V08','V09'].includes(m.id)?['Verbindungsarten vergleichen','/holzbau-lexikon/holzverbindungen/']:
  ['V01','V02','V03','V04','V05','V19'].includes(m.id)?['Fachwerk untersuchen','/leistungen/fassade/fachwerksanierung/']:
  ['V06','V18'].includes(m.id)?['Arbeiten am Dachstuhl','/leistungen/dachstuhl/']:
  ['V16','V17'].includes(m.id)?['Tragwerke im Holzbau','/leistungen/holzbau/ingenieurholzbau/']:more
 
-const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und Knoten':+x.id.slice(1)<=11?'Kreuzungen und Ecken':+x.id.slice(1)<=15?'Holz verlängern':+x.id.slice(1)<=18?'Auflager und Streben':'Fügen und sichern'):x.group==='Dachform'?'Gebäudeform':x.group==='Gaube'?'Raum und Tageslicht':x.group==='Anschlussdetail'?'Dachanschlüsse':'Lasten abtragen'
+const purpose=x=>x.service?(x.category==='konstruktionsaufbauten'?(['A07','A08','A15'].includes(x.id)?'Geschossausbau':x.id==='A14'?'Garten':'Gebäudehülle'):['B01','B02','B03','B04','B15'].includes(x.id)?'Fahrzeuge abstellen':['B13','B14'].includes(x.id)?'Gartenräume':x.id==='B11'?'Hauseingang':'Sitzplatz im Freien'):x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und Knoten':+x.id.slice(1)<=11?'Kreuzungen und Ecken':+x.id.slice(1)<=15?'Holz verlängern':+x.id.slice(1)<=18?'Auflager und Streben':'Fügen und sichern'):x.group==='Dachform'?'Gebäudeform':x.group==='Gaube'?'Raum und Tageslicht':x.group==='Anschlussdetail'?'Dachanschlüsse':'Lasten abtragen'
 ---
-<BaseLayout title={m?title+' – '+(m.parts[0].move?'Aufbau und Fügeprinzip':'Aufbau und Funktion')+' in 3D':title+' – '+list.length+' Modelle im Überblick'} description={description} currentPath={home} ogImage={site+media+photo.file+'-1600.webp'}>
+<BaseLayout title={m?title+' – '+(m.service?'Bauteile und Funktion':m.parts[0].move?'Aufbau und Fügeprinzip':'Aufbau und Funktion')+' in 3D':title+' – '+list.length+' Modelle im Überblick'} description={description} currentPath={home} ogImage={site+media+photo.file+'-1600.webp'}>
 <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph})}/>
 <div class="frame lex">
 <noscript><style>.lex .compare,.lex #credit,.lex .viewer .bar{display:none}</style></noscript>
@@ -58,15 +69,15 @@ const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und 
 </div> : <header class="catalogue"><div><h1>{title}</h1><p>{description}</p>
 <nav aria-label="Fachgebiete">{[['Alle',home],...Object.entries(labels).map(([k,v])=>[v,home+k+'/'])].map(([label,v])=><a href={v} aria-current={url===v?'page':undefined}>{label}</a>)}</nav></div>
 <a href={hero.url}><img src={media+photo.file+'-960.webp'} width={photo.w} height={photo.h} alt={hero.title}/><span>{hero.title} ↗</span></a></header>}
-{cat && <a class="underline" href="#auswahl">{cat==='dachkonstruktionen'?'Dachform und Tragwerk unterscheiden':'Holzverbindungen nach Fugenform auswählen'} ↓</a>}
+{cat && !neu && <a class="underline" href="#auswahl">{cat==='dachkonstruktionen'?'Dachform und Tragwerk unterscheiden':'Holzverbindungen nach Fugenform auswählen'} ↓</a>}
 <div class="filters" hidden>
 <label>Volltextsuche<input type="search" placeholder="Begriff oder Synonym"/></label>
 {[['group','Prinzip',x=>x.group],['use','Einsatz',purpose],['letter','A–Z',x=>x.title[0]]].map(([id,label,fn])=><label>{label}<select id={id}><option value="">Alle</option>{[...new Set(list.map(fn))].sort().map(v=><option>{v}</option>)}</select></label>)}
 <button>Zurücksetzen</button><output aria-live="polite"></output></div>
-<div class="lexgrid">{list.map((x,i)=><a href={x.url} class="lexitem" data-letter={x.title[0]} data-group={x.group} data-use={purpose(x)} data-search={[x.title,x.group,x.definition,x.principle,x.use,...x.aliases,...x.sections.flat(),...x.faq.flat()].join(' ')}>
+<div class="lexgrid">{list.map((x,i)=><a href={x.url} class="lexitem" data-letter={x.title[0]} data-group={x.group} data-use={purpose(x)} data-search={[x.title,x.group,x.definition,x.principle,x.use,...x.aliases,...(x.service?x.parts.map(p=>p.name):[]),...x.sections.flat(),...x.faq.flat()].join(' ')}>
 <img loading={i<3?'eager':'lazy'} src={media+x.images.at(-1).file+'-480.webp'} width={x.images[0].w} height={x.images[0].h} alt={x.title+' – '+x.principle}/>
 <h2>{x.title} ↗</h2><p>{x.definition}</p></a>)}</div>
-{cat && <Guide dach={cat==='dachkonstruktionen'}/>}
+{cat && !neu && <Guide dach={cat==='dachkonstruktionen'}/>}
 </Fragment>:<Fragment>
 <header class="term"><h1>{title}</h1><p data-fact="3">{description}</p></header>
 <div class="pair"><div><HolzViewer m={m}/></div><div id="second" hidden></div></div>
@@ -77,13 +88,14 @@ const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und 
 {m.slug==='doppelzapfen' && <Erklaervideo film="doppelzapfen"/>}
 {m.sections.map(([head,body],i)=><section><h2>{head}</h2><p><Absatz text={body}/></p>
 {i===0&&<div class="plates">{m.images.map((img,i)=><figure><a href={media+img.file+'.png'}><img loading="lazy" src={media+img.file+'-480.webp'} srcset={[480,960,1600].map(w=>media+img.file+'-'+w+'.webp '+w+'w').join(',')} sizes="(max-width:680px) 90vw, 40vw" width={img.w} height={img.h} alt={caption(i)}/></a><figcaption>{caption(i)}</figcaption></figure>)}</div>}</section>)}
+{m.service&&<section><h2>Bauteile im Modell</h2><p>Die Nummern entsprechen der Auswahl im 3D-Modell. Die Explosionsansicht trennt Bauteilgruppen zur Übersicht und zeigt keine Montagereihenfolge.</p><dl>{[...groups.values()].map(({info,names})=><><dt><strong>{names.join(', ')}</strong></dt><dd>{info}</dd></>)}</dl></section>}
 <h2>Häufige Fragen</h2>{m.faq.map(([q,a])=><details><summary>{q}</summary><p><Absatz text={a}/></p></details>)}
 </div><aside><h2>Im Überblick</h2><dl>{types.slice(0,3).map((t,i)=><><dt>{t}</dt><dd data-fact={i}>{facts[i]}</dd></>)}</dl>
 <h2>Weiterlesen</h2>{related.filter(x=>!inlineTargets.has(x.url)).map(x=><a href={x.url}>{x.title} ↗</a>)}{nextRead && !inlineTargets.has(nextRead[1]) && <a href={nextRead[1]}>{nextRead[0]} ↗</a>}</aside></div>
 <section class="downloads"><h2>Zeichnungen und Modelle</h2>
 <p>Die Lehrmodelle sind schematisch und ersetzen weder die statische Berechnung noch die Ausführungsplanung.</p>
 <div class="bar">{m.images.map((img,i)=><a download href={media+img.file+'.png'}>PNG · {m.images.length===1?'Illustration':i?'Offen':'Gefügt'} ↓</a>)}{['glb','stl'].map(ext=><a download href={media+m.slug+'.'+ext}>{ext.toUpperCase()} ↓</a>)}</div>
-<p>{title} · <a href={license}>CC BY 4.0</a> · Bei Weiterverwendung die Fundstelle verlinken, die Lizenz nennen und Änderungen kennzeichnen.</p>
+{license && <p>{title} · <a href={license}>CC BY 4.0</a> · Bei Weiterverwendung die Fundstelle verlinken, die Lizenz nennen und Änderungen kennzeichnen.</p>}
 <button id="credit" data-credit={credit}>Quellenangabe kopieren</button></section>
 </Fragment>}
 </div>

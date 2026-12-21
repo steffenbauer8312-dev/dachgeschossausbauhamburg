@@ -1,4 +1,6 @@
 ---
+import bauten from '@/data/aufbauten.json'
+const beispiele=bauten.filter(x=>x.service===decodeURI(Astro.url.pathname))
 import Erklaervideo from '@/components/Erklaervideo.astro';
 import { b, name as betrieb, tel } from '@/lib/betreiber';
 import Absatz from '@/components/Absatz.astro';
@@ -76,6 +78,7 @@ const schema=[
 </figure>}
 </section>)}
 {page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p><Absatz text={t.body}/></p></details>)}</section>}
+{beispiele.length>0&&<section><h2>Aufbau in 3D ansehen</h2><div class="linklist">{beispiele.map(x=><a href={x.url}>{x.title}<span>↗</span></a>)}</div></section>}
 {(faq.length>0||page.questions?.length>0)&&<section><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
 {related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
 </div>

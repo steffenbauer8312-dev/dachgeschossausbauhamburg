@@ -1,7 +1,7 @@
 ---
 const {m,slot='a'}=Astro.props
 const image=m.images.at(-1)
-const alt=m.title+' · '+(m.images.length>1?'Explosionszeichnung':'Schaubild')+' – '+m.description.split('. ').slice(-1)[0]
+const alt=m.service?m.title+' – '+m.description:m.title+' · '+(m.images.length>1?'Explosionszeichnung':'Schaubild')+' – '+m.description.split('. ').slice(-1)[0]
 ---
 <div class="viewer" data-slot={slot} data-model={JSON.stringify({parts:m.parts,camera:m.camera,slug:m.slug,description:m.description})}>
 <div class="bar"><button class="launch" hidden>3D öffnen</button><button class="flat" hidden>Illustration</button><button class="full" hidden>Vollbild</button></div>

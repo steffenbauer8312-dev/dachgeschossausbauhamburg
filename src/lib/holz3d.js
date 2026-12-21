@@ -46,7 +46,7 @@ export async function mount(root,m,sync){
  if(pieces.length!==m.parts.length)throw Error('Bauteile')
  const bounds=new T.Box3()
  pieces.forEach((o,i)=>{
- const p=m.parts[i],wood=!/Glas|Ziegel|deckung|Rinn|blech|Halter|Eisen|eisen|Bügel|Tür|Baukörper|Sockel|Bolzen|Mauer|Trennlage|bahn|Griff/i.test(p.name)
+ const p=m.parts[i],wood=p.mat?p.mat==="wood":!/Glas|Ziegel|deckung|Rinn|blech|Halter|Eisen|eisen|Bügel|Tür|Baukörper|Sockel|Bolzen|Mauer|Trennlage|bahn|Griff/i.test(p.name)
  o.castShadow=o.receiveShadow=true
  o.geometry.computeBoundingBox()
  o.userData.mid=o.geometry.boundingBox.getCenter(new V())
@@ -98,7 +98,7 @@ export async function mount(root,m,sync){
  active=i;sel.value=String(i)
  pieces.forEach((o,j)=>{o.material=mats[j][+technical];o.material.emissive.setHex(i===j?0xa33b0b:0)})
  const name=m.parts[i]?.name||'',key=Object.keys(usage).find(k=>name.toLowerCase().includes(k.toLowerCase()))
- $('.info').textContent=name?name+' · '+(usage[key]||m.description):'Bauteil im Modell oder in der Liste auswählen.'
+ $('.info').textContent=name?name+' · '+(m.parts[i]?.info||usage[key]||m.description):'Bauteil im Modell oder in der Liste auswählen.'
  $('.hidepart').disabled=i<0;$('.hidepart').textContent=pieces[i]?.visible===false?'Einblenden':'Ausblenden';draw()
  }
  sel.onchange=()=>choose(+sel.value)
