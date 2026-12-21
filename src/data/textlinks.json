@@ -693,43 +693,6 @@
       "href": "/leistungen/holzbau/holztreppen/"
     }
   ],
-  "/leistungen/": [
-    {
-      "start": "Ein Carport kann seitlich offen bleiben. Wer Werkzeug u",
-      "label": "Carport",
-      "href": "/leistungen/balkone/carportbau/"
-    },
-    {
-      "start": "Ein Carport kann seitlich offen bleiben. Wer Werkzeug u",
-      "label": "Holzgarage",
-      "href": "/leistungen/balkone/holzgaragenbau/"
-    },
-    {
-      "start": "Am Sitzplatz lassen sich Boden und Dach getrennt beauft",
-      "label": "Terrassenbau",
-      "href": "/leistungen/holzbau/holzterrassenbau/"
-    },
-    {
-      "start": "Am Sitzplatz lassen sich Boden und Dach getrennt beauft",
-      "label": "Terrassenüberdachung",
-      "href": "/leistungen/balkone/terrassenueberdachung/"
-    },
-    {
-      "start": "Am Haus geht es beim Holzfassadenbau um die Bekleidung ",
-      "label": "Holzfassadenbau",
-      "href": "/leistungen/fassade/holzfassadenbau/"
-    },
-    {
-      "start": "Am Haus geht es beim Holzfassadenbau um die Bekleidung ",
-      "label": "Holzzaun",
-      "href": "/leistungen/holzbau/holzzaun/"
-    },
-    {
-      "start": "Für größere Vorhaben wie einen Anbau oder ein zusätzlic",
-      "label": "Holzbau und Zimmererarbeiten",
-      "href": "/leistungen/holzbau/"
-    }
-  ],
   "/leistungen/balkone/": [
     {
       "start": "Müssen Sie das Rad zwischen zwei parkenden Autos hindur",
