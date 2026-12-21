@@ -285,9 +285,49 @@
       "after": " zeigt, wie sich Zapfen, Blätter und Versätze unterscheiden."
     },
     {
+      "start": "Eine Holzterrasse kann vom Wohnzimmer bis zur Gartenmau",
+      "label": "Holzterrasse",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    },
+    {
+      "start": "Eine Holzterrasse kann vom Wohnzimmer bis zur Gartenmau",
+      "label": "Pergola",
+      "href": "/leistungen/holzbau/pergola/"
+    },
+    {
+      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
+      "label": "Gartenhaus",
+      "href": "/leistungen/holzbau/gartenhaus/"
+    },
+    {
+      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
+      "label": "Holzzaun",
+      "href": "/leistungen/holzbau/holzzaun/"
+    },
+    {
+      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
+      "label": "Fahrradunterstand",
+      "href": "/leistungen/holzbau/fahrradunterstand/"
+    },
+    {
       "start": "Ein Beispiel für Holzrahmenbau ist der Anbau einer Küch",
       "label": "Holzrahmenbau",
       "href": "/leistungen/holzbau/holzrahmenbau/"
+    },
+    {
+      "start": "Bei einem Saunahaus bestimmen Ofen, Bänke und Vorrau",
+      "label": "Saunahaus",
+      "href": "/leistungen/holzbau/saunahaus/"
+    },
+    {
+      "start": "Bei einem Saunahaus bestimmen Ofen, Bänke und Vorrau",
+      "label": "Holzpavillons",
+      "href": "/leistungen/holzbau/holzpavillon/"
+    },
+    {
+      "start": "Für ein neues Holzhaus legen Sie vor dem Angebotsv",
+      "label": "Holzhaus",
+      "href": "/leistungen/holzbau/holzhaus/"
     }
   ],
   "/leistungen/instandsetzung/dachsanierung/": [
@@ -413,9 +453,19 @@
       "after": "."
     },
     {
+      "start": "Wenn Ihnen im Sommer vor allem Schatten fehlt, kommt au",
+      "label": "Pergola",
+      "href": "/leistungen/holzbau/pergola/"
+    },
+    {
       "start": "Bei einer Holzfassade zeigt die sichtbare Schalung alle",
       "label": "Holzfassade",
       "href": "/leistungen/fassade/holzfassadenbau/"
+    },
+    {
+      "start": "Soll der Sitzplatz auch bei Wind von den Seiten gesc",
+      "label": "Wintergarten aus Holz",
+      "href": "/leistungen/holzbau/wintergarten/"
     }
   ],
   "/leistungen/dachausbau/dachanhebung/": [
@@ -636,6 +686,11 @@
       "label": "Sanierung der Holzbalkendecke",
       "before": "Gibt der Boden unter den Möbeln nach, lohnt es sich, vor der Wahl des Belags den Bedarf für eine ",
       "after": " zu klären."
+    },
+    {
+      "start": "Wo die Holztreppe im Obergeschoss endet, muss Platz ",
+      "label": "Holztreppe",
+      "href": "/leistungen/holzbau/holztreppen/"
     }
   ],
   "/leistungen/": [
@@ -651,6 +706,11 @@
     },
     {
       "start": "Am Sitzplatz lassen sich Boden und Dach getrennt beauft",
+      "label": "Terrassenbau",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    },
+    {
+      "start": "Am Sitzplatz lassen sich Boden und Dach getrennt beauft",
       "label": "Terrassenüberdachung",
       "href": "/leistungen/balkone/terrassenueberdachung/"
     },
@@ -660,16 +720,103 @@
       "href": "/leistungen/fassade/holzfassadenbau/"
     },
     {
+      "start": "Am Haus geht es beim Holzfassadenbau um die Bekleidung ",
+      "label": "Holzzaun",
+      "href": "/leistungen/holzbau/holzzaun/"
+    },
+    {
       "start": "Für größere Vorhaben wie einen Anbau oder ein zusätzlic",
       "label": "Holzbau und Zimmererarbeiten",
       "href": "/leistungen/holzbau/"
     }
   ],
+  "/leistungen/balkone/": [
+    {
+      "start": "Müssen Sie das Rad zwischen zwei parkenden Autos hindur",
+      "label": "Fahrradunterstand",
+      "href": "/leistungen/holzbau/fahrradunterstand/"
+    }
+  ],
   "/leistungen/balkone/carportbau/": [
+    {
+      "start": "Bei einem Carport mit Schuppen am hinteren Ende verkürz",
+      "label": "Gartenhaus",
+      "href": "/leistungen/holzbau/gartenhaus/"
+    },
     {
       "start": "Wenn beide Autos schon dicht an der Grundstücksgrenze s",
       "label": "Holzgarage",
       "href": "/leistungen/balkone/holzgaragenbau/"
+    }
+  ],
+  "/leistungen/holzbau/holzterrassenbau/": [
+    {
+      "start": "Wenn Sie später eine Terrassenüberdachung planen, gehör",
+      "label": "Terrassenüberdachung",
+      "href": "/leistungen/balkone/terrassenueberdachung/"
+    },
+    {
+      "start": "Liegt der Sitzplatz deutlich über dem Rasen, braucht",
+      "label": "Außentreppe aus Holz",
+      "href": "/leistungen/holzbau/holztreppen/"
+    }
+  ],
+  "/leistungen/holzbau/pergola/": [
+    {
+      "start": "Wenn Tisch und Stühle bei einem Schauer trocken bleiben",
+      "label": "Terrassenüberdachung",
+      "href": "/leistungen/balkone/terrassenueberdachung/"
+    },
+    {
+      "start": "An einer Holzterrasse liegen die günstigsten Pfostenpos",
+      "label": "Holzterrasse",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    },
+    {
+      "start": "Soll der Tisch frei im Garten stehen und ein festes ",
+      "label": "Holzpavillon",
+      "href": "/leistungen/holzbau/holzpavillon/"
+    }
+  ],
+  "/leistungen/holzbau/gartenhaus/": [
+    {
+      "start": "Für die äußere Gestaltung können Sie die Holzfassade de",
+      "label": "Holzfassade",
+      "href": "/leistungen/fassade/holzfassadenbau/"
+    },
+    {
+      "start": "Wenn morgens zuerst die Räder herausmüssen, kann ein",
+      "label": "Fahrradunterstand",
+      "href": "/leistungen/holzbau/fahrradunterstand/"
+    },
+    {
+      "start": "Planen Sie auf derselben Fläche ein Saunahaus, besti",
+      "label": "Saunahaus",
+      "href": "/leistungen/holzbau/saunahaus/"
+    }
+  ],
+  "/leistungen/holzbau/holzzaun/": [
+    {
+      "start": "Setzen Sie sich an Ihren üblichen Platz auf der Holzter",
+      "label": "Holzterrasse",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    },
+    {
+      "start": "Auf dem Weg zum Fahrradunterstand muss auch der Lenk",
+      "label": "Fahrradunterstand",
+      "href": "/leistungen/holzbau/fahrradunterstand/"
+    }
+  ],
+  "/leistungen/holzbau/fahrradunterstand/": [
+    {
+      "start": "Soll auch ein Auto unter demselben Dach stehen, prüfen ",
+      "label": "Carport",
+      "href": "/leistungen/balkone/carportbau/"
+    },
+    {
+      "start": "Ein Gartentor im Holzzaun kann den geraden Zugang ve",
+      "label": "Gartentor im Holzzaun",
+      "href": "/leistungen/holzbau/holzzaun/"
     }
   ],
   "/leistungen/balkone/holzgaragenbau/": [
@@ -677,6 +824,171 @@
       "start": "Wer nur Fahrräder und Werkzeug einschließen möchte, kan",
       "label": "Carport mit Schuppen",
       "href": "/leistungen/balkone/carportbau/#kapitel-2"
+    }
+  ],
+  "/leistungen/balkone/balkonbau-holz/": [
+    {
+      "start": "Steht bereits ein Balkon vor dem Haus, geht es zuers",
+      "label": "Balkonsanierung",
+      "href": "/leistungen/balkone/balkonsanierung/"
+    }
+  ],
+  "/leistungen/holzbau/holzrahmenbau/": [
+    {
+      "start": "Beim Neubau eines ganzen Hauses reicht die Beschreib",
+      "label": "Holzhaus bauen",
+      "href": "/leistungen/holzbau/holzhaus/"
+    },
+    {
+      "start": "Für eine Holzhalle mit breiten Toren stimmen wir die",
+      "label": "Holzhalle",
+      "href": "/leistungen/holzbau/hallenbau/"
+    }
+  ],
+  "/leistungen/holzbau/ingenieurholzbau/": [
+    {
+      "start": "Bei einer Werkstatt bestimmt oft die Fahrt vom Tor b",
+      "label": "Hallenbau",
+      "href": "/leistungen/holzbau/hallenbau/"
+    }
+  ],
+  "/leistungen/holzbau/holztreppen/": [
+    {
+      "start": "Wird aus einer Speicherluke ein regelmäßiger Zugang ",
+      "label": "ausgebauten Dach",
+      "href": "/leistungen/dachgeschossausbau/"
+    },
+    {
+      "start": "Wird aus einer Speicherluke ein regelmäßiger Zugang ",
+      "label": "Deckenbalken",
+      "href": "/leistungen/instandsetzung/holzbalkendecke-sanieren/"
+    },
+    {
+      "start": "Führt die Treppe von einer Holzterrasse in den Garte",
+      "label": "Holzterrasse",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    }
+  ],
+  "/leistungen/balkone/balkonsanierung/": [
+    {
+      "start": "Sind auch die Auflager betroffen, verschiebt sich de",
+      "label": "neuer Holzbalkon",
+      "href": "/leistungen/balkone/balkonbau-holz/"
+    },
+    {
+      "start": "Zeigen sich auch an der angrenzenden Schalung dunkle",
+      "label": "Holzfassadensanierung",
+      "href": "/leistungen/fassade/holzfassadensanierung/"
+    }
+  ],
+  "/leistungen/holzbau/saunahaus/": [
+    {
+      "start": "Anders als bei einem Gartenhaus für Geräte beeinflus",
+      "label": "Gartenhaus",
+      "href": "/leistungen/holzbau/gartenhaus/"
+    },
+    {
+      "start": "Für einen geschützten Platz zum Abkühlen reicht mitu",
+      "label": "Sichtschutz aus Holz",
+      "href": "/leistungen/holzbau/holzzaun/"
+    }
+  ],
+  "/leistungen/holzbau/holzpavillon/": [
+    {
+      "start": "Soll vor allem ein grünes Dach aus Kletterpflanzen e",
+      "label": "offene Pergola",
+      "href": "/leistungen/holzbau/pergola/"
+    },
+    {
+      "start": "Soll vor allem ein grünes Dach aus Kletterpflanzen e",
+      "label": "Terrassenüberdachung",
+      "href": "/leistungen/balkone/terrassenueberdachung/"
+    },
+    {
+      "start": "Eine ebene Sitzfläche gibt noch keine Auskunft über ",
+      "label": "Holzterrasse",
+      "href": "/leistungen/holzbau/holzterrassenbau/"
+    },
+    {
+      "start": "Beim Satteldach lässt sich der offene Giebel zur Aus",
+      "label": "Satteldach",
+      "href": "/holzbau-lexikon/dachkonstruktionen/satteldach/"
+    }
+  ],
+  "/leistungen/holzbau/wintergarten/": [
+    {
+      "start": "Vergleichen Sie getrennt, wer Gründung, Glas, Anschl",
+      "label": "Anbau in Holzbauweise",
+      "href": "/leistungen/holzbau/anbau-holzbauweise/"
+    },
+    {
+      "start": "Wenn die Seiten das ganze Jahr offen bleiben sollen,",
+      "label": "Terrassenüberdachung",
+      "href": "/leistungen/balkone/terrassenueberdachung/"
+    }
+  ],
+  "/leistungen/holzbau/holzhaus/": [
+    {
+      "start": "Im Holzrahmenbau lassen sich ganze Wandabschnitte vo",
+      "label": "Holzrahmenbau",
+      "href": "/leistungen/holzbau/holzrahmenbau/"
+    },
+    {
+      "start": "Für die Anfrage reichen als Ausgangspunkt Grundstück",
+      "label": "Holzfassade",
+      "href": "/leistungen/fassade/holzfassadenbau/"
+    },
+    {
+      "start": "Soll neben dem Wohnhaus eine größere Werkstatt entst",
+      "label": "Hallenbau",
+      "href": "/leistungen/holzbau/hallenbau/"
+    }
+  ],
+  "/leistungen/holzbau/hallenbau/": [
+    {
+      "start": "Im Ingenieurholzbau lassen sich unterschiedliche Trä",
+      "label": "Ingenieurholzbau",
+      "href": "/leistungen/holzbau/ingenieurholzbau/"
+    },
+    {
+      "start": "Am Verladetor geraten die unteren Bretter einer Holz",
+      "label": "Holzfassade",
+      "href": "/leistungen/fassade/holzfassadenbau/"
+    }
+  ],
+  "/leistungen/dachgeschossausbau/": [
+    {
+      "start": "Bei einer gewendelten Holztreppe kann sich der Austr",
+      "label": "Holztreppe",
+      "href": "/leistungen/holzbau/holztreppen/"
+    }
+  ],
+  "/leistungen/holzbau/anbau-holzbauweise/": [
+    {
+      "start": "Soll vom Esstisch aus der Blick in mehrere Richtunge",
+      "label": "Wintergarten",
+      "href": "/leistungen/holzbau/wintergarten/"
+    }
+  ],
+  "/leistungen/dachaufstockung/": [
+    {
+      "start": "Beim Holzrahmenbau hängt die Größe der vorgefertigte",
+      "label": "Holzrahmenbau",
+      "href": "/leistungen/holzbau/holzrahmenbau/"
+    }
+  ],
+  "/leistungen/fassade/holzfassadensanierung/": [
+    {
+      "start": "Liegt die Schadstelle direkt hinter dem Balkon, stim",
+      "label": "Balkonsanierung",
+      "href": "/leistungen/balkone/balkonsanierung/"
+    }
+  ],
+  "/leistungen/dachausbau/dachfenstereinbau/": [
+    {
+      "start": "Wenn Sie vor dem Fenster aufrecht stehen möchten, ze",
+      "label": "Dachgaube",
+      "href": "/leistungen/dachgauben/"
     }
   ]
 }
