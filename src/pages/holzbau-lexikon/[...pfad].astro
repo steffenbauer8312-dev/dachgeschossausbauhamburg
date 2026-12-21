@@ -1,5 +1,6 @@
 ---
 import Erklaervideo from '@/components/Erklaervideo.astro';
+import Fachwahl from '@/components/Fachwahl.astro'
 import Guide from '@/components/LexikonWegweiser.astro'
 import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro'
@@ -53,20 +54,7 @@ const purpose=x=>x.category==='holzverbindungen'?(+x.id.slice(1)<=6?'Rahmen und 
 {!m?<Fragment>
 {!cat ? <div class="lex-start">
 <h1>{title}</h1>
-<nav class="fachwahl" aria-label="Fachgebiete">
-{[
- ['V04','Wie greifen zwei Hölzer ineinander? Ziehen Sie Zapfen, Blätter und Zinken im Modell auseinander.'],
- ['D02','Wo liegen Sparren und Pfetten? Drehen Sie die Dachstühle und vergleichen Sie Dachformen und Gauben.']
-].map(([id,text])=>{
- const entry=all.find(x=>x.id===id)!
- const image=entry.images.at(-1)!
- return <a href={home+entry.category+'/'}>
- <img src={media+image.file+'-960.webp'} width={image.w} height={image.h} alt=""/>
- <div><h2>{labels[entry.category]}</h2><p>{text}</p></div>
- <strong>{all.filter(x=>x.category===entry.category).length} Modelle ansehen <span aria-hidden="true">→</span></strong>
- </a>
-})}
-</nav>
+<Fachwahl />
 </div> : <header class="catalogue"><div><h1>{title}</h1><p>{description}</p>
 <nav aria-label="Fachgebiete">{[['Alle',home],...Object.entries(labels).map(([k,v])=>[v,home+k+'/'])].map(([label,v])=><a href={v} aria-current={url===v?'page':undefined}>{label}</a>)}</nav></div>
 <a href={hero.url}><img src={media+photo.file+'-960.webp'} width={photo.w} height={photo.h} alt={hero.title}/><span>{hero.title} ↗</span></a></header>}

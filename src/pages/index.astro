@@ -1,5 +1,6 @@
 ---
 import { b, tel } from '@/lib/betreiber';
+import Fachwahl from '@/components/Fachwahl.astro'
 import Absatz from '@/components/Absatz.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Projektanfrage from '@/components/forms/Projektanfrage.astro';
@@ -27,7 +28,16 @@ const choices=[
 <p>Vor der ersten und hinter der letzten Stufe muss Platz zum Gehen bleiben. Wo passen dann noch Bett, Dusche oder Schreibtisch unter die Schräge? Für eine Vermietung gehören die Leitungswege und der Zugang zu den Zählern ebenfalls in den ersten Entwurf.</p></div>
 <div><h2>Welche Arbeiten gehören zum Dachausbau?</h2><p>Sie vereinbaren mit uns, welche Arbeiten wir bis zur Übergabe koordinieren. Bei einer Gaube kann unser Auftrag mit dem Öffnen des Dachs beginnen und mit der fertigen Fensterlaibung im Zimmer enden. Welche Anschlüsse, Oberflächen und Nebenarbeiten zum Preis gehören, steht im Angebot.</p>
 <div class="linklist"><a href="/leistungen/innenausbau/">Vom Rohbau zum fertigen Raum ↗</a><a href="/fuer-investoren/">Eine Wohnung zur Vermietung planen ↗</a><a href="/projekte/#stadtteile">Beispiele aus Hamburger Stadtteilen ↗</a></div></div></section>
+<section class="frame" aria-labelledby="holzbau">
+  <div class="rowtitle"><h2 id="holzbau">Holzbaulexikon Interaktiv</h2><a class="line" href="/holzbau-lexikon/">Alle 40 Modelle ↗</a></div>
+  <Fachwahl start />
+</section>
 <section class="paper"><div class="frame blockspace split"><div><h2>Was kostet Ihr Dachausbau?</h2><p>Zwei gleich große Speicher können im Ausbau unterschiedlich viel kosten. In einem führt die Treppe schon bis unters Dach, das Bad liegt direkt über den Wasseranschlüssen. Im anderen gibt es nur eine Einschubtreppe. Dort fallen schon für die neue Öffnung und den Zugang Kosten an. Ein Vergleich der Quadratmeterpreise hilft erst, wenn beide Angebote dieselben Arbeiten abdecken.</p></div>
 <div class="linklist"><a href="/kosten/">Eine Kalkulation für 60 m² ansehen ↗</a><a href="/rechner/">Mit eigenen Kosten rechnen ↗</a><a href="/materialien/">Checkliste zur Besichtigung ↗</a><a href="/bezirke/">Bauprüfung in Ihrem Bezirk ↗</a></div></div></section>
 <section class="frame blockspace split"><div><h2>Erzählen Sie uns von Ihrem Dach.</h2><p>In welchem Stadtteil steht Ihr Haus? Wie nutzen Sie das Dachgeschoss heute? Beschreiben Sie kurz, was sich ändern soll. Auch ohne Baupläne können Sie mit uns sprechen.</p>{tel && <a class="line" href={"tel:"+tel}>{b.telefon} ↗</a>}</div><div class="linklist"><a href="#kontakt-formular">Zum Anfrageformular <span>↑</span></a><a href="/projekte/">Planungsbeispiele <span>↗</span></a></div></section>
 </BaseLayout>
+<style>
+#holzbau{font:500 clamp(30px,4vw,56px)/1.1 var(--face);letter-spacing:-.03em}
+section[aria-labelledby="holzbau"]{margin-bottom:clamp(48px,6vw,90px)}
+@media(max-width:760px){section[aria-labelledby="holzbau"] .rowtitle{display:grid;gap:12px;justify-items:start}}
+</style>

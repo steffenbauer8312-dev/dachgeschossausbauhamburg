@@ -1,0 +1,40 @@
+---
+import all from '@/data/modelle.json'
+const home='/holzbau-lexikon/',media='/holzmodelle/'
+const labels:Record<string,string>={holzverbindungen:'Holzverbindungen',dachkonstruktionen:'Dachkonstruktionen'}
+const { start=false }=Astro.props
+const Heading=start?'h3':'h2'
+---
+<nav class="fachwahl" aria-label="Fachgebiete">
+{[
+ ['V04','Wie greifen zwei Hölzer ineinander? Ziehen Sie Zapfen, Blätter und Zinken im Modell auseinander.'],
+ ['D02','Wo liegen Sparren und Pfetten? Drehen Sie die Dachstühle und vergleichen Sie Dachformen und Gauben.']
+].map(([id,text])=>{
+ const entry=all.find(x=>x.id===id)!
+ const image=entry.images.at(-1)!
+ return <a href={home+entry.category+'/'}>
+ <img loading={start?"lazy":"eager"} src={media+image.file+'-960.webp'} width={image.w} height={image.h} alt=""/>
+ <div><Heading class="fachname">{labels[entry.category]}</Heading><p>{text}</p></div>
+ <strong>{all.filter(x=>x.category===entry.category).length} Modelle ansehen <span aria-hidden="true">→</span></strong>
+ </a>
+})}
+</nav>
+<style>
+nav.fachwahl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:clamp(16px,2vw,32px);color:var(--ink);margin:24px 0 36px}
+.fachwahl a{display:grid;grid-template-rows:auto 1fr auto;padding:clamp(20px,2.4vw,36px);background:var(--paper);border:1px solid var(--rule)}
+.fachwahl a:is(:hover,:focus-visible){border-color:var(--rust);background:#faf4ea}
+.fachwahl img{width:100%;height:clamp(160px,16vw,240px);object-fit:contain}
+.fachwahl .fachname{font:500 clamp(30px,3vw,46px)/1.1 var(--face);margin:20px 0 8px;letter-spacing:-.03em}
+.fachwahl p{font-size:16px;line-height:1.55;margin:0 0 18px}
+.fachwahl strong{display:flex;align-items:center;justify-content:space-between;color:var(--rust);font-size:16px;border-top:1px solid var(--rule);padding-top:12px}
+.fachwahl strong span{font-size:24px;line-height:1}
+@media(max-width:760px){
+nav.fachwahl{grid-template-columns:1fr}
+.fachwahl a{grid-template-columns:1fr 30%;grid-template-rows:auto auto;gap:14px 10px;padding:16px}
+.fachwahl img{grid-column:2;grid-row:1;height:110px;align-self:center}
+.fachwahl .fachname{font-size:clamp(21px,5.6vw,32px);margin:0 0 8px}
+.fachwahl p{font-size:14px;margin:0}
+.fachwahl strong{grid-column:1/-1;font-size:14px}
+}
+@media(max-width:365px){.fachwahl a{grid-template-columns:1fr 25%;padding:12px;gap:10px 6px}.fachwahl .fachname{font-size:20px}}
+</style>
