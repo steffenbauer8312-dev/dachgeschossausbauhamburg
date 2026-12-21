@@ -68,6 +68,9 @@ const schema=[
   </tr>)}</tbody>
 </table>}
 {references && <div class="fachlinks">{references.map(({href,label})=><a href={href}>{label} →</a>)}</div>}
+{id==='kapitel-1' && path==='/kosten/' && <Erklaervideo film="ausbaukosten"/>}
+{id==='kapitel-1' && path==='/fuer-investoren/' && <Erklaervideo film="monatsmiete"/>}
+{id==='kapitel-4' && path==='/fuer-investoren/' && <Erklaervideo film="rendite"/>}
 {id==='kapitel-1' && path==='/leistungen/dachgauben/' && <Erklaervideo film="gaubenvergleich"/>}
 {id==='kapitel-1' && ['/ratgeber/kniestock/','/leistungen/dachstuhl/kniestockerhöhung/'].includes(path) && <Erklaervideo film="kniestock"/>}
 {id==='kapitel-1' && path==='/leistungen/daemmung/' && <Erklaervideo film="daemmung"/>}

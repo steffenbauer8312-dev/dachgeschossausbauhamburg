@@ -41,6 +41,9 @@ const tools = [
             <a href={t.href}>{t.more} →</a>
           </div>
         </div>
+        {t.id==='kosten' && <Erklaervideo film="ausbaukosten"/>}
+        {t.id==='miete' && <Erklaervideo film="monatsmiete"/>}
+        {t.id==='rendite' && <Erklaervideo film="rendite"/>}
         {t.id==='kniestock' && <Erklaervideo film="kniestock"/>}
         {t.id==='u-wert' && <Erklaervideo film="daemmung"/>}
       </article>
