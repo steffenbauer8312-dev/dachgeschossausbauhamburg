@@ -283,6 +283,11 @@
       "label": "Holzverbindungen",
       "before": "Die Übersicht der ",
       "after": " zeigt, wie sich Zapfen, Blätter und Versätze unterscheiden."
+    },
+    {
+      "start": "Ein Beispiel für Holzrahmenbau ist der Anbau einer Küch",
+      "label": "Holzrahmenbau",
+      "href": "/leistungen/holzbau/holzrahmenbau/"
     }
   ],
   "/leistungen/instandsetzung/dachsanierung/": [
@@ -406,6 +411,11 @@
       "label": "Pultdach",
       "before": "Eine durchgehend in eine Richtung geneigte Dachfläche heißt ",
       "after": "."
+    },
+    {
+      "start": "Bei einer Holzfassade zeigt die sichtbare Schalung alle",
+      "label": "Holzfassade",
+      "href": "/leistungen/fassade/holzfassadenbau/"
     }
   ],
   "/leistungen/dachausbau/dachanhebung/": [
@@ -433,6 +443,11 @@
       "label": "Satteldachgaube",
       "before": "Bei einer ",
       "after": " entstehen dort, wo die beiden Dachflächen auf das Hauptdach treffen, zwei Kehlen."
+    },
+    {
+      "start": "Bei einer Schleppgaube bleibt die obere Kante der Fenst",
+      "label": "Schleppgaube",
+      "href": "/holzbau-lexikon/dachkonstruktionen/schleppgaube/"
     }
   ],
   "/leistungen/dachstuhl/kniestockerhöhung/": [
@@ -449,6 +464,11 @@
       "label": "Nut und Feder",
       "before": "Bei profilierten Brettern mit ",
       "after": " greifen die Längskanten ineinander."
+    },
+    {
+      "start": "Ist der Giebel schon mit Holz verkleidet, lohnt ein Bli",
+      "label": "Holzfassadensanierung",
+      "href": "/leistungen/fassade/holzfassadensanierung/"
     }
   ],
   "/ratgeber/denkmalschutz/": [
@@ -616,6 +636,47 @@
       "label": "Sanierung der Holzbalkendecke",
       "before": "Gibt der Boden unter den Möbeln nach, lohnt es sich, vor der Wahl des Belags den Bedarf für eine ",
       "after": " zu klären."
+    }
+  ],
+  "/leistungen/": [
+    {
+      "start": "Ein Carport kann seitlich offen bleiben. Wer Werkzeug u",
+      "label": "Carport",
+      "href": "/leistungen/balkone/carportbau/"
+    },
+    {
+      "start": "Ein Carport kann seitlich offen bleiben. Wer Werkzeug u",
+      "label": "Holzgarage",
+      "href": "/leistungen/balkone/holzgaragenbau/"
+    },
+    {
+      "start": "Am Sitzplatz lassen sich Boden und Dach getrennt beauft",
+      "label": "Terrassenüberdachung",
+      "href": "/leistungen/balkone/terrassenueberdachung/"
+    },
+    {
+      "start": "Am Haus geht es beim Holzfassadenbau um die Bekleidung ",
+      "label": "Holzfassadenbau",
+      "href": "/leistungen/fassade/holzfassadenbau/"
+    },
+    {
+      "start": "Für größere Vorhaben wie einen Anbau oder ein zusätzlic",
+      "label": "Holzbau und Zimmererarbeiten",
+      "href": "/leistungen/holzbau/"
+    }
+  ],
+  "/leistungen/balkone/carportbau/": [
+    {
+      "start": "Wenn beide Autos schon dicht an der Grundstücksgrenze s",
+      "label": "Holzgarage",
+      "href": "/leistungen/balkone/holzgaragenbau/"
+    }
+  ],
+  "/leistungen/balkone/holzgaragenbau/": [
+    {
+      "start": "Wer nur Fahrräder und Werkzeug einschließen möchte, kan",
+      "label": "Carport mit Schuppen",
+      "href": "/leistungen/balkone/carportbau/#kapitel-2"
     }
   ]
 }
