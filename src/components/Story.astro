@@ -47,8 +47,6 @@ const schema=[
 <div class="frame storygrid blockspace"><div class="prosepart">
 <slot name="vergleich"/>
 {path==='/ratgeber/gauben/' && <Erklaervideo film="gaubenvergleich"/>}
-{service&&<details class="wahl48"><summary>Auf dieser Seite</summary><nav aria-label="Abschnitte">{children.length>0&&<a href="#arbeiten">Einzelne Arbeiten</a>}{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}{(faq.length>0||page.questions?.length>0)&&<a href="#fragen48">Häufige Fragen</a>}</nav></details>}
-{!service&&sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
 {directoryType&&<section class="library">
 <h2>{entries.length} {directoryType} im Überblick</h2>
 <label for="lookup">{directoryType} durchsuchen</label>
@@ -132,11 +130,8 @@ document.getElementById('print-plan')?.addEventListener('click',()=>window.print
 
 <style is:global>
 .story.leistung .pfad48{display:flex;flex-wrap:wrap;gap:.45rem;color:#604c40;margin-bottom:1.3rem;font-size:.94rem}
-.pfad48 a,.wahl48 a,.direkt48{color:#833519;text-decoration:underline;text-underline-offset:.22em}
+.pfad48 a,.direkt48{color:#833519;text-decoration:underline;text-underline-offset:.22em}
 .story.leistung .direkt48{display:inline-block;margin-top:1rem;padding:.65rem 0;font-weight:700}
-.story.leistung .wahl48{margin-bottom:2rem;padding:0 1.15rem;background:var(--paper);border:0}
-.wahl48 summary{cursor:pointer;padding:1rem 0;font-weight:700}
-.wahl48 a{display:block;padding:.65rem 0;border-top:1px solid var(--rule)}
 .story.leistung .prosepart p{max-width:68ch;line-height:1.75}
 .story.leistung .prosepart section{scroll-margin-top:1.5rem}
 @media(min-width:700px){.story.leistung #arbeiten .linklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}}
