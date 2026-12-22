@@ -13,7 +13,7 @@
   },
   "/leistungen/balkone/": {
     "h1": "Balkone, Überdachungen und Stellplätze",
-    "intro": "Ein Balkon vor dem Obergeschoss kann zugleich die Terrasse beschatten. Wenn Sie beides planen, lohnt es sich, die Stützen und den Regenablauf gemeinsam festzulegen."
+    "intro": "Ein Balkon schafft einen neuen Platz im Obergeschoss. Ein Vordach schützt den Eingang, ein Terrassendach den Sitzplatz am Haus. Beim Stellplatz hängt die Wahl vor allem davon ab, ob Sie einen abschließbaren Raum brauchen."
   },
   "/leistungen/balkone/terrassenueberdachung/": {
     "h1": "Terrassenüberdachung",
@@ -21,7 +21,7 @@
   },
   "/leistungen/balkone/vordachbau/": {
     "h1": "Vordach",
-    "intro": "Beim Aufschließen stehen Sie oft seitlich vor der Tür. Genau dort sollte das Vordach auch dann noch Schutz bieten, wenn die Tür nach außen öffnet."
+    "intro": "Ein an der Wand befestigtes Vordach hält das Podest frei. Bei großer Ausladung oder eingeschränkten Befestigungsmöglichkeiten können vordere Stützen sinnvoll sein. Dafür braucht der Eingang ausreichend Platz neben den Stufen."
   },
   "/leistungen/dachaufstockung/": {
     "h1": "Dachaufstockung",
@@ -33,7 +33,7 @@
   },
   "/leistungen/dachausbau/dachbalkonbau/": {
     "h1": "Dachloggia",
-    "intro": "Eine Loggia liegt innerhalb der Dachfläche. Sie gewinnen einen geschützten Sitzplatz, geben dafür aber einen Teil des Innenraums auf."
+    "intro": "Ein ins Steildach eingeschnittener Dachbalkon heißt auch Dachloggia. Er liegt innerhalb der Dachfläche und nimmt deshalb einen Teil des bisherigen Innenraums ein."
   },
   "/leistungen/dachausbau/dachbodenausbau/": {
     "h1": "Dachboden als Stauraum",
@@ -45,15 +45,15 @@
   },
   "/leistungen/dachausbau/dachterrassenbau/": {
     "h1": "Dachterrasse",
-    "intro": "Wie kommen Sie aus dem Zimmer auf die Terrasse? Zwischen Türschwelle und Dachfläche muss genug Höhe für Abdichtung, Entwässerung und Belag bleiben."
+    "intro": "Bei einer Dachterrasse wird eine vorhandene Dachfläche zum Aufenthaltsort. Für den Umbau klären wir zuerst, welche Lasten das Dach aufnehmen kann, wie Sie die Fläche erreichen und welche Schichten erhalten bleiben können."
   },
   "/leistungen/dachgauben/": {
-    "h1": "Dachgauben",
-    "intro": "Wenn Sie an der Schräge stehen möchten, zählt die freie Höhe im Zimmer. Die äußere Breite der Gaube allein sagt wenig darüber aus, wie viel Platz neben dem Fenster bleibt."
+    "h1": "Dachgaube einbauen lassen",
+    "intro": "Wir planen den Ausschnitt im Dach, passen die Holzkonstruktion an und bauen die Gaube ein. Wie weit der Auftrag im Zimmer reicht, hängt davon ab, ob Sie nur den wettergeschlossenen Einbau oder auch Dämmung, Laibungen und fertige Oberflächen wünschen."
   },
   "/leistungen/dachgeschossausbau/": {
-    "h1": "Dachgeschossausbau",
-    "intro": "Eine Treppe aus dem Wohnzimmer verbindet zwei Etagen zu einer Maisonette. Für eine separate Dachwohnung braucht es einen eigenen Zugang. Beide Varianten führen zu unterschiedlichen Grundrissen."
+    "h1": "Eine Dachwohnung ausbauen lassen",
+    "intro": "Wir bauen den Speicher zur Erweiterung Ihrer Wohnung oder zu einer eigenständigen Dachwohnung aus. Der Zugang bestimmt die Raumaufteilung. Für das Angebot grenzen wir Arbeiten an der Decke, am Dach und im Innenraum voneinander ab."
   },
   "/leistungen/dachstuhl/dachstuhlbau/": {
     "h1": "Neuer Dachstuhl",
@@ -80,7 +80,7 @@
     "intro": "Die Dämmung liegt außen auf den Sparren. Wenn das Dach ohnehin neu gedeckt wird, lässt sich so die Bekleidung im Zimmer häufig erhalten."
   },
   "/leistungen/daemmung/dachboden-daemmen/": {
-    "h1": "Dachboden dämmen",
+    "h1": "Die oberste Geschossdecke dämmen",
     "intro": "Bleibt der Speicher kalt, kann die Dämmung auf der obersten Geschossdecke liegen. Wo Sie Kisten abstellen oder zum Schornstein gelangen müssen, brauchen Sie zusätzlich einen begehbaren Aufbau."
   },
   "/leistungen/daemmung/": {
@@ -105,7 +105,7 @@
   },
   "/leistungen/fassade/": {
     "h1": "Fassaden und Fachwerk",
-    "intro": "Bei einer Holzverschalung lassen sich einzelne Bretter oft austauschen. Am Fachwerk gehört das sichtbare Holz zum Tragwerk. Hier finden Sie die passende Arbeit für Ihre Hauswand."
+    "intro": "Für eine neue Außenansicht planen wir die Aufteilung der Bretter und die Anschlüsse an Fenster und Dach. Bei Schäden entscheidet der Zustand hinter der sichtbaren Oberfläche, wie weit die Reparatur reicht."
   },
   "/leistungen/holzbau/anbau-holzbauweise/": {
     "h1": "Anbau aus Holz",
@@ -117,7 +117,7 @@
   },
   "/leistungen/holzbau/": {
     "h1": "Holzbau und Zimmererarbeiten",
-    "intro": "Vom Gartenhaus bis zur Halle unterscheiden sich unsere Arbeiten vor allem darin, was vor Ort montiert werden kann. Ein schmaler Zugang zum Hinterhof kann schon die Größe der vorgefertigten Teile bestimmen."
+    "intro": "Wir fertigen und montieren Holzkonstruktionen für Wohnhäuser, Anbauten, Hallen und Außenanlagen. Bei einem Neubau können ganze Wandelemente aus der Werkstatt kommen. Im Bestand richten sich Zuschnitt und Verbindungen nach den vorhandenen Auflagern."
   },
   "/leistungen/holzbau/ingenieurholzbau/": {
     "h1": "Ingenieurholzbau",
@@ -125,11 +125,11 @@
   },
   "/leistungen/innenausbau/": {
     "h1": "Innenausbau im Dachgeschoss",
-    "intro": "Unter einer Schräge passt ein Schrank oft nur an eine einzige Wand. Wenn sein Platz feststeht, lassen sich Türen, Steckdosen und Leuchten darauf abstimmen."
+    "intro": "Ist der Dachraum bereits wettergeschützt und zugänglich, können wir den Innenausbau für Wände, Boden und Bad abgrenzen. Die Lage der Türen und die nutzbare Höhe unter der Schräge bestimmen, wo Einbauten und Leitungen Platz finden."
   },
   "/leistungen/instandsetzung/dachsanierung/": {
     "h1": "Dachsanierung",
-    "intro": "Beginnen Sie mit einem Dachplan. Markieren Sie Schäden, Fenster und die Übergänge der Dämmung an Traufe und Giebel. So können Sie eine örtliche Reparatur mit der Erneuerung einer ganzen Dachseite vergleichen."
+    "intro": "Bei einer Dachsanierung erneuern wir je nach Befund einzelne Anschlüsse oder ganze Dachflächen. Das Angebot trennt den Rückbau, die Arbeiten unter der Deckung und den neuen Dachaufbau. Intakte Schichten können nach Prüfung erhalten bleiben."
   },
   "/leistungen/instandsetzung/dachueberstand/": {
     "h1": "Dachüberstand",
@@ -141,7 +141,7 @@
   },
   "/leistungen/instandsetzung/": {
     "h1": "Dach und Decken instand setzen",
-    "intro": "Ein Wasserfleck an der Zimmerdecke kann weit von der undichten Stelle im Dach entfernt liegen. Bevor wir beschädigte Teile ersetzen, klären wir den Weg der Feuchtigkeit."
+    "intro": "Eine feuchte Zimmerdecke, ein verfärbtes Stirnbrett und ein nachgiebiger Boden sind unterschiedliche Anlässe für eine Untersuchung. Die folgende Übersicht hilft, die erste Prüfung dem passenden Bauteil zuzuordnen."
   },
   "/leistungen/holzbau/holzterrassenbau/": {
     "h1": "Holzterrasse",
@@ -153,7 +153,7 @@
   },
   "/leistungen/holzbau/gartenhaus/": {
     "h1": "Gartenhaus",
-    "intro": "An einem schmalen Gartenweg kann die Tür an der Längsseite praktischer sein. So lässt sich der Rasenmäher gerade hineinschieben, ohne vor dem Haus zu wenden."
+    "intro": "Beim Gartenhaus bestimmen Nutzung und Standort den Aufbau. Für einen Geräteschuppen zählt vor allem die freie Türöffnung. Für einen länger genutzten Arbeitsraum kommen Licht, Dämmung und Anschlüsse hinzu."
   },
   "/leistungen/holzbau/holzzaun/": {
     "h1": "Holzzaun und Sichtschutz",
@@ -177,7 +177,7 @@
   },
   "/leistungen/holzbau/holzpavillon/": {
     "h1": "Holzpavillon",
-    "intro": "Ein Pavillon schützt den Sitzplatz unabhängig von der Hauswand. Seine Dachkante reicht über die Pfosten hinaus und braucht Abstand zu Ästen und benachbarten Bauten."
+    "intro": "Ein Holzpavillon trägt sein festes Dach auf eigenen Pfosten. Er kann frei im Garten stehen. Für einen luftigen Schattenplatz ohne regendichte Dachfläche kommt auch eine offene Pergola infrage."
   },
   "/leistungen/holzbau/wintergarten/": {
     "h1": "Wintergarten",

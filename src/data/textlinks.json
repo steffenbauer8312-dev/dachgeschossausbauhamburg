@@ -219,6 +219,11 @@
       "label": "3D-Modellen der Dachkonstruktionen",
       "before": "Wie viel Platz Stützen und Querbalken beanspruchen, sehen Sie in den ",
       "after": "."
+    },
+    {
+      "start": "Im Ratgeber zum Dachausbau finden Sie dazu den Verglei",
+      "label": "Ratgeber zum Dachausbau",
+      "href": "/ratgeber/"
     }
   ],
   "/leistungen/dachstuhl/": [
@@ -274,6 +279,11 @@
       "start": "Bei der Untersuchung verdienen die Balkenv",
       "href": "/holzbau-lexikon/holzverbindungen/",
       "label": "Balkenverbindungen"
+    },
+    {
+      "start": "Bei einer zusätzlichen Holzschalung helfen die Fassade",
+      "label": "Fassadenarbeiten im Überblick",
+      "href": "/leistungen/fassade/"
     }
   ],
   "/leistungen/holzbau/": [
@@ -297,9 +307,14 @@
   ],
   "/leistungen/instandsetzung/dachsanierung/": [
     {
-      "start": "Beginnen Sie mit einem Dachplan. Markieren",
+      "start": "Bei einer neuen Deckung müssen First",
       "href": "/holzbau-lexikon/dachkonstruktionen/traufdetail/",
       "label": "Traufe"
+    },
+    {
+      "start": "Ist bisher nur ein Wasserfleck im Zimmer sichtbar, sol",
+      "label": "Feuchteschäden untersuchen lassen",
+      "href": "/leistungen/instandsetzung/"
     }
   ],
   "/leistungen/instandsetzung/dachueberstand/": [
@@ -307,6 +322,11 @@
       "start": "An der Traufe gehören Rinne, Fallrohr und ",
       "href": "/holzbau-lexikon/dachkonstruktionen/ortgangdetail/",
       "label": "seitlichen Dachrand"
+    },
+    {
+      "start": "Für das neue Außenmaß sind auch die Anschlüsse an der ",
+      "label": "Anschlüsse an der Holzfassade",
+      "href": "/leistungen/fassade/"
     }
   ],
   "/ratgeber/gauben/": [
@@ -638,6 +658,11 @@
       "start": "Wo die Holztreppe im Obergeschoss endet, muss Platz ",
       "label": "Holztreppe",
       "href": "/leistungen/holzbau/holztreppen/"
+    },
+    {
+      "start": "Fehlen noch der separate Zugang oder die Deckenöffnung",
+      "label": "Ausbau zur eigenen Dachwohnung",
+      "href": "/leistungen/dachgeschossausbau/"
     }
   ],
   "/leistungen/balkone/": [
@@ -871,6 +896,11 @@
       "start": "Bei einer gewendelten Holztreppe kann sich der Austr",
       "label": "Holztreppe",
       "href": "/leistungen/holzbau/holztreppen/"
+    },
+    {
+      "start": "Zum Innenausbau im Dachgeschoss gehören je nach Verein",
+      "label": "Innenausbau im Dachgeschoss",
+      "href": "/leistungen/innenausbau/"
     }
   ],
   "/leistungen/holzbau/anbau-holzbauweise/": [
@@ -885,6 +915,11 @@
       "start": "Beim Holzrahmenbau hängt die Größe der vorgefertigte",
       "label": "Holzrahmenbau",
       "href": "/leistungen/holzbau/holzrahmenbau/"
+    },
+    {
+      "start": "Fehlt vor allem Stellfläche an den Außenwänden, lässt ",
+      "label": "Kniestock erhöhen",
+      "href": "/leistungen/dachstuhl/kniestockerhöhung/"
     }
   ],
   "/leistungen/fassade/holzfassadensanierung/": [
@@ -899,6 +934,111 @@
       "start": "Wenn Sie vor dem Fenster aufrecht stehen möchten, ze",
       "label": "Dachgaube",
       "href": "/leistungen/dachgauben/"
+    }
+  ],
+  "/bezirke/": [
+    {
+      "start": "Ob Sie eine Genehmigung für den Dachausbau brauchen, h",
+      "label": "Genehmigung für den Dachausbau",
+      "href": "/genehmigung/"
+    },
+    {
+      "start": "Wenn Sie einen neuen digitalen Bauantrag vorbereiten, ",
+      "label": "digitalen Bauantrag vorbereiten",
+      "href": "/glossar/digitaler-bauantrag/"
+    }
+  ],
+  "/genehmigung/": [
+    {
+      "start": "Mit der Adresse des Hauses können Sie die zuständige B",
+      "label": "zuständige Bauprüfung finden",
+      "href": "/bezirke/"
+    },
+    {
+      "start": "Für die Einordnung des Gebäudes und der Planlage sind ",
+      "label": "Voraussetzungen nach § 62 HBauO",
+      "href": "/glossar/62-hbauo/"
+    },
+    {
+      "start": "Steht das Verfahren fest, können Sie den Bauantrag dig",
+      "label": "Bauantrag digital einreichen",
+      "href": "/glossar/digitaler-bauantrag/"
+    }
+  ],
+  "/glossar/62-hbauo/": [
+    {
+      "start": "Lässt sich das Gebäude keinem der beschriebenen Fälle ",
+      "label": "Verfahrensweg beim Dachausbau klären",
+      "href": "/genehmigung/"
+    }
+  ],
+  "/glossar/digitaler-bauantrag/": [
+    {
+      "start": "Bevor Sie einen neuen Vorgang anlegen, sollten Sie für",
+      "label": "Genehmigungsbedarf prüfen",
+      "href": "/genehmigung/"
+    },
+    {
+      "start": "Bei mehreren Gebäuden unter einer Postanschrift können",
+      "label": "Bauprüfung für das Grundstück finden",
+      "href": "/bezirke/"
+    }
+  ],
+  "/materialien/": [
+    {
+      "start": "Mit den ergänzten Positionen lassen sich die Angebote ",
+      "label": "Angebote für den Dachausbau vergleichen",
+      "href": "/kosten/"
+    },
+    {
+      "start": "Die Beispiele für Treppen und Dachschrägen zeigen, an ",
+      "label": "Beispiele für Treppen und Dachschrägen",
+      "href": "/projekte/"
+    }
+  ],
+  "/ratgeber/brandschutz/": [
+    {
+      "start": "Für die Genehmigung der neuen Wohnung muss der Entwurf",
+      "label": "Genehmigung der neuen Wohnung",
+      "href": "/genehmigung/"
+    },
+    {
+      "start": "Wenn Sie eine separate Dachwohnung planen, beginnt die",
+      "label": "separate Dachwohnung planen",
+      "href": "/leistungen/dachgeschossausbau/"
+    }
+  ],
+  "/ratgeber/hitzeschutz/": [
+    {
+      "start": "Beim Austausch lohnt es sich, Dachfenster mit Sonnensc",
+      "label": "Dachfenster mit Sonnenschutz",
+      "href": "/leistungen/dachausbau/dachfenstereinbau/"
+    },
+    {
+      "start": "Bei einer Sanierung lassen sich die Dämmverfahren im V",
+      "label": "Dämmverfahren im Vergleich",
+      "href": "/leistungen/daemmung/"
+    }
+  ],
+  "/leistungen/daemmung/": [
+    {
+      "start": "Sobald die energetischen Arbeiten im Angebot getrennt ",
+      "label": "Förderung für die Dämmung berechnen",
+      "href": "/foerderrechner/"
+    }
+  ],
+  "/leistungen/instandsetzung/holzbalkendecke-sanieren/": [
+    {
+      "start": "Wenn die Ursache am Dachrand liegen könnte, lassen sic",
+      "label": "Schäden an Dach und Decken einordnen",
+      "href": "/leistungen/instandsetzung/"
+    }
+  ],
+  "/projekte/": [
+    {
+      "start": "Die Lage der Treppenöffnung und die Höhe über dem Aust",
+      "label": "Checkliste für die Dachbesichtigung",
+      "href": "/materialien/"
     }
   ]
 }

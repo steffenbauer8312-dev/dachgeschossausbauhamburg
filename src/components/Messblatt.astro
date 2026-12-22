@@ -1,0 +1,51 @@
+---
+const {kind}=Astro.props
+const room=kind==='kapitel-3'
+const fields=room?['Raum und Geschoss','Bodenbezug (roh / fertig)','Messstrecke von – bis','Länge × Breite (cm)','Höhe am Kniestock (cm)','Höhe am Treppenaustritt (cm)','Fenster Breite × Höhe (cm)','Brüstung ab Boden (cm)','Foto-Nr. / offene Maße']:['Bauteil und Position','Im Angebot enthalten','Offen oder zusätzlich','Zuständig','Termin / Rückfrage']
+---
+<div class="blatt" data-blatt>
+ <fieldset>
+  <legend>{room?'Raum':'Angebotsposition'} <span>1</span></legend>
+  {fields.map(name=><label>{name}<textarea rows="1" autocomplete="off"></textarea><span class="druck"></span></label>)}
+ </fieldset>
+ <div class="aktionen" hidden>
+  <button type="button" data-more>{room?'Weitere Raumseite':'Weitere Position'} +</button>
+  <button type="button" data-copy-sheet>Einträge kopieren</button>
+  <button type="button" data-print>Als PDF drucken</button>
+ </div>
+ <div class="meldung" role="status"></div>
+ <textarea hidden readonly aria-label="Text zum manuellen Kopieren" rows="6"></textarea>
+</div>
+<script>
+for(const sheet of document.querySelectorAll<HTMLElement>('[data-blatt]')){
+ const actions=sheet.querySelector<HTMLElement>('.aktionen')!
+ const status=sheet.querySelector<HTMLElement>('.meldung')!
+ const fallback=sheet.querySelector<HTMLTextAreaElement>('textarea[readonly]')!
+ const empty=sheet.querySelector('fieldset')!.cloneNode(true) as HTMLFieldSetElement
+ actions.hidden=false
+ actions.querySelector('[data-more]')!.addEventListener('click',()=>{
+  const copy=empty.cloneNode(true) as HTMLFieldSetElement
+  copy.querySelector('legend span')!.textContent=String(sheet.querySelectorAll('fieldset').length+1)
+  sheet.insertBefore(copy,actions)
+  copy.querySelector('textarea')!.focus()
+  fallback.hidden=true;status.textContent=''
+ })
+ actions.querySelector('[data-print]')!.addEventListener('click',()=>window.print())
+ sheet.addEventListener('input',()=>{fallback.hidden=true;status.textContent=''})
+ actions.querySelector('[data-copy-sheet]')!.addEventListener('click',async()=>{
+  const text=Array.from(sheet.querySelectorAll('fieldset'),f=>[f.querySelector('legend')!.textContent,...Array.from(f.querySelectorAll('label'),l=>l.firstChild!.textContent+': '+l.querySelector('textarea')!.value)].join('\n')).join('\n\n')
+  try{await navigator.clipboard.writeText(text);status.textContent='Einträge kopiert.';fallback.hidden=true}
+  catch{fallback.value=text;fallback.hidden=false;fallback.select();status.textContent='Markierten Text bitte manuell kopieren.'}
+ })
+}
+window.addEventListener('beforeprint',()=>document.querySelectorAll<HTMLLabelElement>('[data-blatt] label').forEach(l=>{l.querySelector('.druck')!.textContent=l.querySelector('textarea')!.value}))
+</script>
+<style>
+.blatt{margin:1rem 0}fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;min-width:0;background:var(--paper);padding:1rem;margin-top:1.75rem}
+legend{background:var(--ink);color:white;padding:.35rem .7rem}label{min-width:0;font:600 .94rem/1.5 Werk,sans-serif;display:flex;flex-direction:column;justify-content:space-between}
+textarea{margin-top:.45rem;width:100%;font-size:1rem;min-height:3rem;padding:.65rem;background:white;border:1px solid #82756b;resize:vertical;field-sizing:content}
+.aktionen:not([hidden]){display:flex;gap:.45rem;flex-wrap:wrap;margin-top:1rem}button{border:1px solid var(--rust);padding:.7rem;color:#85391f;font-weight:600}button:first-child{color:white;background:var(--rust)}
+.druck{display:none}
+@media(max-width:600px){fieldset{grid-template-columns:1fr}}
+@media print{fieldset{break-inside:avoid;display:grid;grid-template-columns:1fr 1fr;border:1px solid #222;background:white}legend{color:black;background:white}.druck{display:block;min-height:10mm;white-space:pre-wrap;overflow-wrap:anywhere;border-bottom:1px solid #aaa;font-weight:400}.aktionen:not([hidden]),.meldung,textarea{display:none}}
+</style>

@@ -82,8 +82,23 @@ const tools = [
       if(bad!==-1){out.value=panel.id==='kniestock'&&bad===1?'Bitte einen Winkel über 0° und unter 90° eingeben.':inputs[bad].dataset.zero==='yes'?'Bitte eine Zahl ab null eingeben.':'Bitte eine Zahl größer als null eingeben.';return;}
       if(values.includes('')){out.value='Bitte alle Werte eintragen.';return;}
       const [a,b,c,d]=nums;
-      const n=panel.id==='kosten'?a*b+c:panel.id==='miete'?a*b:panel.id==='rendite'?1200*b/a:panel.id==='kniestock'?Math.max(0,c-a)/Math.tan(b*Math.PI/180):100/(a/b+c/d);
+      const n=panel.id==='kosten'?(Number(inputs[1].dataset.beispiel)||a*b)+c:panel.id==='miete'?a*b:panel.id==='rendite'?1200*b/a:panel.id==='kniestock'?Math.max(0,c-a)/Math.tan(b*Math.PI/180):100/(a/b+c/d);
       out.value=fmt(n)+' '+out.dataset.unit+(panel.id==='u-wert'?' · Erste Schicht allein '+fmt(100*b/a)+' '+out.dataset.unit:'');
+    }
+    if(panel.id==='kosten'){
+      const beispiel=new URLSearchParams(location.search).get('beispiel');
+      if(beispiel==='A'||beispiel==='B'){
+        const summe=beispiel==='A'?82000:86000;
+        const hint=document.createElement('p');
+        hint.textContent='Beispiel '+beispiel+' für 60 m². Die Rechnung verwendet die Angebotssumme von '+summe.toLocaleString('de-DE')+' € plus Zusatzkosten. Der angezeigte Quadratmeterpreis ist gerundet. Sobald Sie Fläche oder Preis ändern, gilt Ihre Eingabe.';
+        panel.querySelector('.entries')!.prepend(hint);
+        inputs[1].dataset.beispiel=String(summe);
+        const clearExample=()=>{delete inputs[1].dataset.beispiel;hint.remove()};
+        inputs.slice(0,2).forEach(el=>el.addEventListener('input',clearExample));
+        panel.querySelector('button')!.addEventListener('click',clearExample);
+        const values=['60',(summe/60).toFixed(2).replace('.',','),beispiel==='A'?'8000':'3000'];
+        inputs.forEach((el,i)=>el.value=values[i]);
+      }
     }
     inputs.forEach(el=>el.addEventListener('input',render));
     panel.querySelector('button')!.addEventListener('click',()=>{inputs.forEach(el=>el.value='');render();inputs[0].focus();});

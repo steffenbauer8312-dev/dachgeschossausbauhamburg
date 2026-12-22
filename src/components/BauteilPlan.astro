@@ -1,0 +1,71 @@
+---
+const {path,id}=Astro.props
+const job=path.split('/').at(-2)
+const figures:Record<string,string[]>={
+ holzgaragenbau:['innenmass','Drei Breiten am Garagentor','Die Laibungen und die seitlichen Führungsschienen nehmen Platz ein. Für die Durchfahrt zählt die engste freie Öffnung.'],
+ dachanhebung:['kapitel-1','Derselbe Dachstuhl in zwei Höhen','Die gestrichelte Linie zeigt die alte Dachlage. Der farbige Wandabschnitt kommt beim Anheben hinzu.'],
+ zwischensparren:['kapitel-2','Dämmung zwischen und unter den Sparren','Die untere Lage läuft quer über die Sparren. Ihre Dicke und die Innenbekleidung verringern die lichte Raumhöhe.'],
+ 'anbau-holzbauweise':['kapitel-3','Bodenanschluss am Durchgang','Bei gleicher Oberkante der fertigen Böden können die Rohdecken unterschiedlich hoch liegen.'],
+ holzterrassenbau:['kapitel-2','Höhen am Terrassenausgang','Zwischen Untergrund und Terrassenoberfläche müssen Auflager, Unterkonstruktion und Dielen Platz finden. Die Türschwelle ist der obere Bezugspunkt.'],
+ holzzaun:['kapitel-5','Zaunverlauf in der Draufsicht','Jeden geraden Abschnitt bis zur Ecke getrennt messen. Die lichte Torbreite wird zwischen den Pfosten angegeben.'],
+ pergola:['kapitel-3','Offene Pergola in der Draufsicht','Vier Pfosten tragen zwei Längsträger. Die Querhölzer lassen Licht und Regen durch. Eine Rankhilfe kann eine Seite schließen.']
+}
+const [position,name,caption]=figures[job]||[]
+---
+{position===id&&<figure class="plan">
+<strong>{name}</strong>
+<svg viewBox="0 0 360 202" role="img" aria-label={caption} fill="none" stroke="#293d38" stroke-width="2">
+{job==='holzgaragenbau'&&<>
+<path d="M25 154V55H335V154H277V86H83V154Z" fill="#dcc29f"/>
+<path d="M83 154V86H277V154" stroke="#9d4929" stroke-width="12"/>
+<path d="M25 44V33H335V44M82 97H278M90 131H270M90 124V138M270 124V138"/>
+<text x="180" y="24">Außenmaß</text><text x="180" y="76">Rohöffnung</text><text x="180" y="122">Durchfahrt</text>
+<text x="180" y="184">Rahmen und Führung</text><path d="M83 148L98 173" stroke="#9d4929"/>
+</>}
+{job==='dachanhebung'&&<>
+<path d="M42 184V131H318V184ZM42 131H318V91H42Z" fill="#edd4b3"/>
+<path d="M42 131H318V184H42Z" fill="#fffcf7"/>
+<path d="M22 143L180 56L338 143" stroke-dasharray="6 4"/>
+<path d="M22 103L180 16L338 103" stroke-width="6"/>
+<path d="M28 92V132M23 97L28 92L33 97M23 127L28 132L33 127" stroke="#9d4929"/>
+<text x="180" y="112">Anhebung</text><text x="180" y="163">Bestand</text>
+</>}
+{job==='zwischensparren'&&<>
+<path d="M22 36H338V107H22Z" fill="#e1d7ad"/>
+{[30,165,300].map(x=><rect x={x} y="36" width="30" height="71" fill="#c98e56"/>)}
+<rect x="22" y="107" width="316" height="32" fill="#b9cebe"/>
+<path d="M22 144H338" stroke-width="6"/>
+<text x="180" y="25">Sparren</text><text x="112" y="76">Dämmung</text><text x="180" y="129">Untere Dämmlage</text>
+<text x="180" y="174">Innenbekleidung</text>
+</>}
+{job==='anbau-holzbauweise'&&<>
+<path d="M16 150V114H180V150ZM180 173V137H344V173Z" fill="#d2cdbe"/>
+<path d="M16 114V88H180V114ZM180 137V88H344V137Z" fill="#e4bd8d"/>
+<path d="M16 87H344" stroke="#994321" stroke-width="5"/>
+<text x="94" y="35">Bestand</text><text x="262" y="35">Anbau</text><text x="180" y="72">Fertiger Fußboden</text><text x="97" y="137">Rohdecke</text><text x="260" y="160">Rohdecke</text>
+</>}
+{job==='holzterrassenbau'&&<>
+<path d="M15 90H120V172H15Z" fill="#d2cdbe"/><path d="M100 14H119V89H100Z" fill="#abc7ca"/>
+<path d="M130 105H339V116H130Z" fill="#dda468"/>
+{[145,274].map(x=><><rect x={x} y="116" width="34" height="32" fill="#bc8652"/><rect x={x-5} y="148" width="44" height="24" fill="#d2cdbe"/></>)}
+<path d="M120 173H344M120 86H144" stroke-width="4"/><text x="57" y="115">Innen</text>
+<text x="215" y="49">Schwelle</text><path d="M175 47L135 83"/><text x="258" y="91">Dielen</text><text x="221" y="193">Untergrund</text>
+</>}
+{job==='holzzaun'&&<>
+<path d="M43 166V58H175M265 58H330" stroke="#a56c3b" stroke-width="9"/>
+{[[43,166],[43,58],[175,58],[265,58],[330,58]].map(([x,y])=><rect x={x-5} y={y-5} width="10" height="10" fill="#283934"/>)}
+<path d="M180 58V138A80 80 0 0 0 260 58" stroke-dasharray="4 3"/>
+<text x="110" y="35">A</text><text x="219" y="35">Torbreite</text><text x="300" y="35">B</text><text x="24" y="114">C</text>
+</>}
+{job==='pergola'&&<>
+{[44,147].map(y=><rect x="30" y={y} width="300" height="13" fill="#ad733c"/>)}
+{[52,103,154,205,256,307].map(x=><rect x={x-6} y="31" width="12" height="142" fill="#ecc99d"/>)}
+{[52,307].map(x=>[50,153].map(y=><rect x={x-8} y={y-8} width="16" height="16" fill="#283934"/>))}
+<text x="180" y="20">Querhölzer</text><text x="180" y="194">Längsträger</text>
+</>}
+</svg>
+<figcaption>{caption} Schema ohne Maßstab.</figcaption>
+</figure>}
+<style>
+.plan{padding:1.15rem;background:var(--paper);margin:1.6rem 0}.plan svg{display:block;width:100%;max-width:510px;margin:1rem auto}.plan text{font:15px Werk,sans-serif;stroke:none;fill:var(--ink);text-anchor:middle}.plan figcaption{line-height:1.55}
+</style>

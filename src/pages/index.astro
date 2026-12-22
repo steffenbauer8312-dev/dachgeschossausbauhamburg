@@ -11,17 +11,17 @@ const choices=[
 ['Dachgaube einbauen','Die Schräge stört am Schreibtisch oder im Bad. Eine Gaube kann genau dort Stehhöhe schaffen.','dachgauben',bilder.gaube],
 ['Haus aufstocken','Unter dem jetzigen Dach fehlt die Höhe für den geplanten Grundriss. Ein weiteres Geschoss kommt infrage.','dachaufstockung',bilder.aufstockung]] as const;
 ---
-<BaseLayout title="Dachgeschossausbau Hamburg | Dachausbau und Holzbau" description="Vom ersten Grundriss bis zur Abnahme. Wir planen mit Ihnen den Ausbau Ihres Dachgeschosses in Hamburg. Ausbauwege vergleichen und Projekt anfragen.">
+<BaseLayout title="Dachgeschossausbau Hamburg | Planung und Ausführung" description="Vom ersten Grundriss bis zur Abnahme. Wir planen mit Ihnen den Ausbau Ihres Dachgeschosses in Hamburg. Ausbauwege vergleichen und Projekt anfragen.">
 <section class="hero">
 <AusbauBild bild={bilder.wohnraum} platz="hero" />
 <div class="frame herogrid"><div class="copy">
 <h1>Dachausbau<br/>in <em>Hamburg.</em></h1>
-<p class="intro">Wir planen den Ausbau, stimmen die Arbeiten der Gewerke ab und begleiten Sie bis zur Abnahme.</p>
+<p class="intro">Wir bauen Dachwohnungen in Hamburg aus, setzen Gauben ein und stocken Häuser auf. Von der Planung bis zur Abnahme koordinieren wir die vereinbarten Gewerke.</p>
 <div class="actions"><a class="action" href="#kontakt-formular">Projekt anfragen <span>↗</span></a><a class="line" href="/kosten/">Kosten einschätzen <span>→</span></a></div></div><div><Projektanfrage /></div></div>
 </section>
 <section class="frame blockspace" id="wege"><div class="rowtitle"><h2>Was soll unter Ihrem Dach entstehen?</h2><a class="line" href="/leistungen/">Alle Leistungen →</a></div>
 <div class="options">{choices.map(([label,body,slug,bild])=><a href={'/leistungen/'+slug+'/'}><AusbauBild bild={bild} platz="auswahl" /><h3>{label} ↗</h3><p>{body}</p></a>)}</div></section>
-<section class="paper"><div class="frame blockspace split"><div><h2>Wie viel Stehhöhe bleibt?</h2><p><Absatz text="Im Gebäudeschnitt messen wir vom fertigen Fußboden bis zur verkleideten Dachschräge. So lässt sich schon vor dem Ausbau prüfen, wo eine Dusche oder ein Durchgang Platz hat."/></p></div><div class="linklist">{[['01','Was kostet der Ausbau?','kosten'],['02','Welche Genehmigung brauche ich?','genehmigung'],['03','Sanierung und Ausbau verbinden?','ratgeber/dachsanierung']].map(([n,l,s])=><a href={'/'+s+'/'}><small>{n}</small>{l}<span>↗</span></a>)}</div></div></section>
+<section class="paper"><div class="frame blockspace split"><div><h2>Wie viel Stehhöhe bleibt?</h2><p><Absatz text="Im Gebäudeschnitt messen wir vom fertigen Fußboden bis zur verkleideten Dachschräge. So lässt sich schon vor dem Ausbau prüfen, wo eine Dusche oder ein Durchgang Platz hat."/></p><p><Absatz text="Im Ratgeber zum Dachausbau finden Sie dazu den Vergleich der Gaubenformen und die Berechnung der nutzbaren Höhe."/></p></div><div class="linklist">{[['01','Was kostet der Ausbau?','kosten'],['02','Welche Genehmigung brauche ich?','genehmigung'],['03','Sanierung und Ausbau verbinden?','ratgeber/dachsanierung']].map(([n,l,s])=><a href={'/'+s+'/'}><small>{n}</small>{l}<span>↗</span></a>)}</div></div></section>
 <section class="frame blockspace split">
 <div><h2>Eine Treppe für zwei Etagen</h2><p>Für eine Maisonette kann die Treppe direkt im Wohnraum beginnen. Eine separate Dachwohnung braucht einen Zugang, der unabhängig von der Wohnung darunter funktioniert.</p><p>Wir prüfen auf beiden Etagen, wo die Treppe ankommt und welche Deckenbalken im Bereich der Öffnung liegen. <a class="line" href="/leistungen/holzbau/holztreppen/">Treppenformen vergleichen</a></p></div>
 <div><h2>Welche Arbeiten gehören zum Dachausbau?</h2><p>Sie vereinbaren mit uns, welche Arbeiten wir bis zur Übergabe koordinieren. Bei einer Gaube kann unser Auftrag mit dem Öffnen des Dachs beginnen und mit der fertigen Fensterlaibung im Zimmer enden. Welche Anschlüsse, Oberflächen und Nebenarbeiten zum Preis gehören, steht im Angebot.</p>

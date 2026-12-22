@@ -5,7 +5,7 @@ import { titelbilder } from '@/data/bilder';
 const path='/leistungen/';
 const groups = [
  ['ausbau','Dachgeschoss ausbauen','Ein Dachfenster bringt Licht in den Raum. Wenn unter der Schräge Platz zum Stehen fehlt, lohnt sich der Vergleich mit einer Gaube.',[
- 'Dachgeschossausbau|dachgeschossausbau','Dachboden ausbauen|dachausbau/dachbodenausbau','Gauben|dachgauben','Dachfenster|dachausbau/dachfenstereinbau','Innenausbau|innenausbau','Innen- und Außentreppen|holzbau/holztreppen','Dachbalkon|dachausbau/dachbalkonbau','Dachterrasse|dachausbau/dachterrassenbau']],
+ 'Dachgeschossausbau|dachgeschossausbau','Dachboden als Stauraum|dachausbau/dachbodenausbau','Gauben|dachgauben','Dachfenster|dachausbau/dachfenstereinbau','Innenausbau|innenausbau','Innen- und Außentreppen|holzbau/holztreppen','Dachbalkon|dachausbau/dachbalkonbau','Dachterrasse|dachausbau/dachterrassenbau']],
  ['erweitern','Wohnfläche erweitern','Ein Anbau braucht Platz auf dem Grundstück. Soll der Garten bleiben, kann zusätzlicher Wohnraum auch auf dem Haus entstehen.',[
  'Aufstockung|dachaufstockung','Dach anheben|dachausbau/dachanhebung','Kniestock erhöhen|dachstuhl/kniestockerhöhung','Anbau aus Holz|holzbau/anbau-holzbauweise','Wintergarten|holzbau/wintergarten']],
  ['dach','Dach und Tragwerk','Für einen unbeheizten Speicher kommt eine Dämmung der obersten Geschossdecke infrage. Bei einem bewohnten Dachgeschoss gehören die Schrägen zur wärmegedämmten Hülle.',[
@@ -20,13 +20,13 @@ const groups = [
 const origin = Astro.site!.origin;
 const crumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:['Startseite','Leistungen'].map((name,i)=>({'@type':'ListItem',name,position:i+1,item:origin+(i?path:'/')}))};
 ---
-<BaseLayout title="Dachausbau und Holzbau in Hamburg | Unsere Leistungen" description="Vom ersten Dachfenster bis zum neuen Holzhaus. Finden Sie die passende Arbeit für Ihr Haus, Ihren Balkon oder Garten und fragen Sie Ihr Projekt direkt an." currentPath={path}>
+<BaseLayout title="Leistungen der Zimmerei | Dach, Fassade und Außenbereich" description="Vom ersten Dachfenster bis zum neuen Holzhaus. Finden Sie die passende Arbeit für Ihr Haus, Ihren Balkon oder Garten und fragen Sie Ihr Projekt direkt an." currentPath={path}>
 <script is:inline type="application/ld+json" set:html={JSON.stringify(crumbs)} />
 <article class="frame angebote">
 <header>
 <div>
 <nav aria-label="Brotkrumen"><a href="/">Startseite</a> / Leistungen</nav>
-<h1>Dachausbau und Holzbau in Hamburg</h1>
+<h1>Unsere Leistungen</h1>
 <p>Leistungen nach Vorhaben</p>
 <nav class="sprung" aria-label="Zum Arbeitsbereich">
 {groups.map(([id,title])=><a href={'#'+id}>{title}<span aria-hidden="true">↓</span></a>)}

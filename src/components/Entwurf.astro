@@ -1,0 +1,37 @@
+---
+const {stairs}=Astro.props
+const options=stairs?['Austritt unter der Schräge','Austritt näher am First']:['Fenster über die ganze Breite','Zwei getrennte Fenster']
+---
+<figure class="entwurf">
+{options.map((label,i)=><div><strong>{i?'Variante B':'Variante A'}</strong>
+<svg viewBox="0 0 280 210" role="img" aria-label={(stairs?'Schnitt':'Grundriss')+' – '+label}>
+{stairs?<g stroke="#263b37" fill="none" stroke-width="2">
+ <path d="M12 80L140 12L268 80 M21 77V192H259V77" stroke-width="5"/>
+ <path d="M140 19V100" stroke-dasharray="3 4" stroke-width="1"/>
+ <path d={'M21 109H'+(i?47:96)+' M'+(i?151:200)+' 109H259'} stroke-width="7"/>
+ <g transform={'translate('+(i?47:96)+' 0)'}>
+  <path d="M0 192v-10h13v-10h13v-10h13v-10h13v-10h13v-10h13v-10h13v-10h13v-3" stroke="#984326" stroke-width="3"/>
+  <path d={'M112 104V'+(i?28:54)+'m-5 5l5-5 5 5 M107 99l5 5 5-5'} stroke="#984326" stroke-width="2.8"/>
+ </g>
+</g>:<g fill="none">
+ <path d="M22 188V26H54M226 26H258V188H22" stroke="#263b37" stroke-width="7"/>
+ <path d="M54 26H226" stroke="#6595a2" stroke-width="9"/>
+ <path d="M54 26H226" stroke="white" stroke-width="3"/>
+ {i===1&&<path d="M127 26H153" stroke="#263b37" stroke-width="12"/>}
+ <path d="M140 26V188" stroke={i?'#263b37':'#a44729'} stroke-width="5" stroke-dasharray={i?'none':'6 5'}/>
+ <circle cx="140" cy="26" r="18" stroke="#a44729" stroke-width="2"/>
+ <g fill="#263b37" font-size="15" text-anchor="middle"><text x="79" y="106">Zimmer 1</text><text x="201" y="106">Zimmer 2</text></g>
+ <path d="M48 188h35m114 0h35" stroke="white" stroke-width="9"/>
+ <path d="M48 188v-35a35 35 0 0 1 35 35 M232 188v-35a35 35 0 0 0-35 35" stroke="#263b37"/>
+</g>}
+</svg>
+{label}</div>)}
+<figcaption>{stairs?'Schnitt durch dasselbe Dach. Der Pfeil zeigt den freien Abstand über dem Austritt.':'Grundriss der Gaube. Blau markiert die Fenster. Der Kreis zeigt den Anschluss der Trennwand.'} Schematischer Vergleich ohne Maßstab.</figcaption>
+</figure>
+<style>
+.entwurf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:2rem 0}
+.entwurf div{padding:1rem;text-align:center;background:var(--paper);font-size:.96rem}
+.entwurf strong{color:#883c21}.entwurf svg{display:block;width:100%;margin:.5rem 0}
+.entwurf figcaption{grid-column:1/-1;line-height:1.55}
+@media(max-width:570px){.entwurf{grid-template-columns:1fr}}
+</style>

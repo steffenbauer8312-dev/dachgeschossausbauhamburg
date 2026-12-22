@@ -4,6 +4,9 @@ const beispiele=bauten.filter(x=>x.service===decodeURI(Astro.url.pathname))
 import Erklaervideo from '@/components/Erklaervideo.astro';
 import { b, name as betrieb, tel } from '@/lib/betreiber';
 import Absatz from '@/components/Absatz.astro';
+import BauteilPlan from './BauteilPlan.astro'
+import Messblatt from './Messblatt.astro'
+import Entwurf from './Entwurf.astro'
 import PlanSkizze from './PlanSkizze.astro';
 import Vergleichskosten from './Vergleichskosten.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -24,6 +27,12 @@ const directoryType=path==='/faq/'?'Fragen':path==='/glossar/'?'Begriffe':'';
 const entries=directory.filter(d=>d.category===directoryType).sort((a,b)=>a.label.localeCompare(b.label,'de'));
 const parent=page.parent||path.split('/').slice(0,-2).join('/')+'/';
 const children=directoryType?[]:Object.entries(pages).filter(([url,item])=>url!==path && (item.parent||url.split('/').slice(0,-2).join('/')+'/')===path);
+const holz=path==='/leistungen/holzbau/'
+const gruppen=[
+ ['Häuser und Erweiterungen',['holzhaus','anbau-holzbauweise','wintergarten','hallenbau']],
+ ['Bauweisen und Bauteile',['holzrahmenbau','ingenieurholzbau','holztreppen']],
+ ['Terrasse und Garten',['holzterrassenbau','pergola','holzpavillon','gartenhaus','saunahaus','holzzaun','fahrradunterstand']]
+] as const
 const parentLabel=service?kurz(parent,pages[parent]?.h1):pages[parent]?.h1 || 'Startseite';
 const base='https://www.dachgeschossausbauhamburg.de';
 const schema=[
@@ -37,6 +46,7 @@ const schema=[
 <header class="paper"><div class:list={["frame", {"bildkopf": titelbild}]}><div>
 {service&&<nav class="pfad48" aria-label="Brotkrumen"><a href="/">Startseite</a> / <a href="/leistungen/">Leistungen</a>{parent!='/leistungen/'&&<> / <a href={parent}>{parentLabel}</a></>}</nav>}
 <h1>{h1}</h1><p class="standfirst"><Absatz text={intro}/></p>
+ {path==='/leistungen/holzbau/holztreppen/'&&<p class="treppenwahl"><a href="#kapitel-2">Innentreppen</a> · <a href="#kapitel-4">Außentreppen</a></p>}
 {service&&<a class="direkt48" href="#kontakt-formular">Projekt anfragen ↓</a>}
 </div>
 {titelbild && <figure>
@@ -53,14 +63,17 @@ const schema=[
 <p id="hits" role="status"></p>
 {entries.map(e=><details id={e.id} data-entry><summary>{e.label}</summary><p>{e.body}</p>{!e.href.startsWith(path+'#')&&<a href={e.href}>{e.topic} →</a>}{directoryType==='Fragen'&&<button type="button" data-copy={'#'+e.id}>Link zur Frage kopieren</button>}</details>)}
 </section>}
-{path!='/ratgeber/'&&children.length>0&&<section id={service?"arbeiten":undefined}><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{service?kurz(href,p.h1):p.h1}<span>↗</span></a>)}</div></section>}
+{holz&&<section id="arbeiten"><h2>Arbeiten der Zimmerei</h2>{gruppen.map(([label,slugs])=><div class="gewerke"><h3>{label}</h3><div class="linklist">{slugs.map(slug=><a href={path+slug+'/'}>{kurz(path+slug+'/',slug)}<span aria-hidden="true">↗</span></a>)}</div></div>)}</section>}
+{!holz&&path!='/ratgeber/'&&children.length>0&&<section id={service?"arbeiten":undefined}><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{service?kurz(href,p.h1):p.h1}<span>↗</span></a>)}</div></section>}
 {sections.map(({id,heading,paragraphs,table,references,sketch,tool,rowIds,copyLine,printLines})=><section id={id}>
 <h2 id={id+'-titel'}>{heading}</h2>
 {paragraphs.map(p=><p><Absatz text={p}/></p>)}
 {page.fach?.id===id&&<p>{page.fach.before}<a class="underline" href={page.fach.href}>{page.fach.label}</a>{page.fach.after}</p>}
+{service&&<BauteilPlan {path} {id}/>}
 {sketch && <PlanSkizze name={sketch} />}
 {tool && <Vergleichskosten mode={tool} />}
-{printLines && <div class="notizen">Notizen</div>}
+{printLines && <Messblatt kind={id}/>}
+{path==='/projekte/'&&['engpass','kapitel-3'].includes(id)&&<Entwurf stairs={id==='engpass'}/>}
 {copyLine && <div class="vorlage"><p>{copyLine}</p><button type="button" data-copy={copyLine}>Zeile kopieren</button></div>}
 {table && <table class="vergleich" aria-labelledby={id+'-titel'}>
   <thead><tr>{table.columns.map(c=><th scope="col">{c}</th>)}</tr></thead>
@@ -127,8 +140,11 @@ document.getElementById('print-plan')?.addEventListener('click',()=>window.print
 </script>
 
 <style is:global>
+.story #arbeiten .gewerke h3{margin:1.75rem 0 .65rem;font-size:1.55rem}
+.story #arbeiten .gewerke .linklist{margin:0}
+
 .story.leistung .pfad48{display:flex;flex-wrap:wrap;gap:.45rem;color:#604c40;margin-bottom:1.3rem;font-size:.94rem}
-.pfad48 a,.direkt48{color:#833519;text-decoration:underline;text-underline-offset:.22em}
+.pfad48 a,.treppenwahl a,.direkt48{color:#833519;text-decoration:underline;text-underline-offset:.22em}
 .story.leistung .direkt48{display:inline-block;margin-top:1rem;padding:.65rem 0;font-weight:700}
 .story.leistung .prosepart p{max-width:68ch;line-height:1.75}
 .story.leistung .prosepart section{scroll-margin-top:1.5rem}
