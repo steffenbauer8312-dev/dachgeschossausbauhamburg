@@ -13,7 +13,9 @@ import { titelbilder, detailbilder } from '@/data/bilder';
 import directory from '@/data/directory.json';
 import pages from '@/data/pages.json';
 const path=decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
-const page=pages[path];
+import profile from '@/data/leistungsprofile.json';
+const page={...pages[path],...profile[path]};
+const kurz=(url,label)=>profile[url]?.h1 ?? (url==='/leistungen/'?'Alle Leistungen':url==='/genehmigung/'?'Genehmigung klären':label);
 const titelbild = titelbilder[path];
 const details = detailbilder[path];
 const {title,description,h1,intro,sections,faq=[],links=[],forms=[]}=page;
@@ -22,7 +24,7 @@ const directoryType=path==='/faq/'?'Fragen':path==='/glossar/'?'Begriffe':'';
 const entries=directory.filter(d=>d.category===directoryType).sort((a,b)=>a.label.localeCompare(b.label,'de'));
 const parent=page.parent||path.split('/').slice(0,-2).join('/')+'/';
 const children=directoryType?[]:Object.entries(pages).filter(([url,item])=>url!==path && (item.parent||url.split('/').slice(0,-2).join('/')+'/')===path);
-const parentLabel=pages[parent]?.h1 || 'Startseite';
+const parentLabel=service?kurz(parent,pages[parent]?.h1):pages[parent]?.h1 || 'Startseite';
 const related=Array.from(new Map([...links,...(parent==='/'?[]:[{href:parent,label:parentLabel}]),...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
 const base='https://www.dachgeschossausbauhamburg.de';
 const schema=[
@@ -32,9 +34,11 @@ const schema=[
 ---
 <BaseLayout {title} {description} currentPath={path}>
 <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':schema})}/>
-<article class="story">
+<article class:list={["story",{leistung:service}]}>
 <header class="paper"><div class:list={["frame", {"bildkopf": titelbild}]}><div>
+{service&&<nav class="pfad48" aria-label="Brotkrumen"><a href="/">Startseite</a> / <a href="/leistungen/">Leistungen</a>{parent!='/leistungen/'&&<> / <a href={parent}>{parentLabel}</a></>}</nav>}
 <h1>{h1}</h1><p class="standfirst"><Absatz text={intro}/></p>
+{service&&<a class="direkt48" href="#kontakt-formular">Projekt anfragen ↓</a>}
 </div>
 {titelbild && <figure>
   <AusbauBild bild={titelbild} platz="titel" />
@@ -43,7 +47,8 @@ const schema=[
 <div class="frame storygrid blockspace"><div class="prosepart">
 <slot name="vergleich"/>
 {path==='/ratgeber/gauben/' && <Erklaervideo film="gaubenvergleich"/>}
-{sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
+{service&&<details class="wahl48"><summary>Auf dieser Seite</summary><nav aria-label="Abschnitte">{children.length>0&&<a href="#arbeiten">Einzelne Arbeiten</a>}{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}{(faq.length>0||page.questions?.length>0)&&<a href="#fragen48">Häufige Fragen</a>}</nav></details>}
+{!service&&sections.length>=5&&<nav class="chapters" aria-label="Abschnitte"><strong>Auf dieser Seite</strong>{sections.map(s=><a href={'#'+s.id}>{s.heading}</a>)}</nav>}
 {directoryType&&<section class="library">
 <h2>{entries.length} {directoryType} im Überblick</h2>
 <label for="lookup">{directoryType} durchsuchen</label>
@@ -51,7 +56,7 @@ const schema=[
 <p id="hits" role="status"></p>
 {entries.map(e=><details id={e.id} data-entry><summary>{e.label}</summary><p>{e.body}</p>{!e.href.startsWith(path+'#')&&<a href={e.href}>{e.topic} →</a>}{directoryType==='Fragen'&&<button type="button" data-copy={'#'+e.id}>Link zur Frage kopieren</button>}</details>)}
 </section>}
-{children.length>0&&<section><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{p.h1}<span>↗</span></a>)}</div></section>}
+{children.length>0&&<section id={service?"arbeiten":undefined}><h2>{path==='/leistungen/'?'Leistungen im Überblick':'Themen im Überblick'}</h2><div class="linklist">{children.map(([href,p])=><a href={href}>{service?kurz(href,p.h1):p.h1}<span>↗</span></a>)}</div></section>}
 {sections.map(({id,heading,paragraphs,table,references,sketch,tool,rowIds,copyLine,printLines})=><section id={id}>
 <h2 id={id+'-titel'}>{heading}</h2>
 {paragraphs.map(p=><p><Absatz text={p}/></p>)}
@@ -82,8 +87,8 @@ const schema=[
 </section>)}
 {page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p><Absatz text={t.body}/></p></details>)}</section>}
 {beispiele.length>0&&<section><h2>Aufbau in 3D ansehen</h2><div class="linklist">{beispiele.map(x=><a href={x.url}>{x.title}<span>↗</span></a>)}</div></section>}
-{(faq.length>0||page.questions?.length>0)&&<section><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
-{related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{label}<span>↗</span></a>)}</div></section>}
+{(faq.length>0||page.questions?.length>0)&&<section id={service?"fragen48":undefined}><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
+{related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{service?kurz(href,label):label}<span>↗</span></a>)}</div></section>}
 </div>
 <aside>{forms.length?<Projektanfrage {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
 <div class="linklist">{tel && <a href={"tel:"+tel}>{b.telefon}<span>↗</span></a>}{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
@@ -124,3 +129,15 @@ function reveal(){
 window.addEventListener('hashchange',reveal);reveal();
 document.getElementById('print-plan')?.addEventListener('click',()=>window.print());
 </script>
+
+<style is:global>
+.story.leistung .pfad48{display:flex;flex-wrap:wrap;gap:.45rem;color:#604c40;margin-bottom:1.3rem;font-size:.94rem}
+.pfad48 a,.wahl48 a,.direkt48{color:#833519;text-decoration:underline;text-underline-offset:.22em}
+.story.leistung .direkt48{display:inline-block;margin-top:1rem;padding:.65rem 0;font-weight:700}
+.story.leistung .wahl48{margin-bottom:2rem;padding:0 1.15rem;background:var(--paper);border:0}
+.wahl48 summary{cursor:pointer;padding:1rem 0;font-weight:700}
+.wahl48 a{display:block;padding:.65rem 0;border-top:1px solid var(--rule)}
+.story.leistung .prosepart p{max-width:68ch;line-height:1.75}
+.story.leistung .prosepart section{scroll-margin-top:1.5rem}
+@media(min-width:700px){.story.leistung #arbeiten .linklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.5rem}}
+</style>

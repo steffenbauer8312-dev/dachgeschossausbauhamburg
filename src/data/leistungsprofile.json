@@ -1,0 +1,194 @@
+{
+  "/leistungen/balkone/balkonbau-holz/": {
+    "h1": "Holzbalkon",
+    "intro": "Wo können die Stützen stehen, ohne den Kellerzugang oder die Einfahrt zu versperren? Davon hängt ab, ob ein vorgestellter Balkon Platz findet oder das Haus einen Teil der Lasten aufnehmen muss."
+  },
+  "/leistungen/balkone/carportbau/": {
+    "h1": "Carport",
+    "intro": "Die Breite des Autos ist nur ein Maß für den Stellplatz. Rechnen Sie auch mit geöffneten Türen, dem Weg zum Kofferraum und dem Platz zum Einlenken."
+  },
+  "/leistungen/balkone/holzgaragenbau/": {
+    "h1": "Holzgarage",
+    "intro": "Auch wenn das Auto in die Garage passt, kann es neben dem Tor eng werden. Entscheidend ist, ob Sie mit Einkaufstaschen bequem bis zur Haustür kommen."
+  },
+  "/leistungen/balkone/": {
+    "h1": "Balkone, Überdachungen und Stellplätze",
+    "intro": "Ein Balkon vor dem Obergeschoss kann zugleich die Terrasse beschatten. Wenn Sie beides planen, lohnt es sich, die Stützen und den Regenablauf gemeinsam festzulegen."
+  },
+  "/leistungen/balkone/terrassenueberdachung/": {
+    "h1": "Terrassenüberdachung",
+    "intro": "Wie weit soll das Dach über den Sitzplatz reichen? Ein tiefer Überstand hält mehr Regen ab, nimmt aber auch dem angrenzenden Wohnzimmer Tageslicht."
+  },
+  "/leistungen/balkone/vordachbau/": {
+    "h1": "Vordach",
+    "intro": "Beim Aufschließen stehen Sie oft seitlich vor der Tür. Genau dort sollte das Vordach auch dann noch Schutz bieten, wenn die Tür nach außen öffnet."
+  },
+  "/leistungen/dachaufstockung/": {
+    "h1": "Dachaufstockung",
+    "intro": "Eine zusätzliche Etage schafft Wohnfläche, ohne den Garten zu verkleinern. Für den ersten Entwurf brauchen wir den Grundriss des Geschosses darunter und die Lage der Treppe."
+  },
+  "/leistungen/dachausbau/dachanhebung/": {
+    "h1": "Dachstuhl anheben",
+    "intro": "Beim Anheben bleibt der vorhandene Dachstuhl weitgehend erhalten. Ob das möglich ist, hängt vom Zustand der Hölzer und davon ab, wie die einzelnen Teile verbunden sind."
+  },
+  "/leistungen/dachausbau/dachbalkonbau/": {
+    "h1": "Dachloggia",
+    "intro": "Eine Loggia liegt innerhalb der Dachfläche. Sie gewinnen einen geschützten Sitzplatz, geben dafür aber einen Teil des Innenraums auf."
+  },
+  "/leistungen/dachausbau/dachbodenausbau/": {
+    "h1": "Dachboden als Stauraum",
+    "intro": "Für Koffer und Kartons genügt oft ein gut erreichbarer Teil des Speichers. Wo später ein Zimmer entstehen soll, müssen Zugang, Boden und Dämmung schon heute dazu passen."
+  },
+  "/leistungen/dachausbau/dachfenstereinbau/": {
+    "h1": "Dachfenster",
+    "intro": "Am Schreibtisch zählt der Ausblick im Sitzen. Im Treppenhaus ist oft wichtiger, dass Sie das Fenster zum Lüften noch erreichen."
+  },
+  "/leistungen/dachausbau/dachterrassenbau/": {
+    "h1": "Dachterrasse",
+    "intro": "Wie kommen Sie aus dem Zimmer auf die Terrasse? Zwischen Türschwelle und Dachfläche muss genug Höhe für Abdichtung, Entwässerung und Belag bleiben."
+  },
+  "/leistungen/dachgauben/": {
+    "h1": "Dachgauben",
+    "intro": "Wenn Sie an der Schräge stehen möchten, zählt die freie Höhe im Zimmer. Die äußere Breite der Gaube allein sagt wenig darüber aus, wie viel Platz neben dem Fenster bleibt."
+  },
+  "/leistungen/dachgeschossausbau/": {
+    "h1": "Dachgeschossausbau",
+    "intro": "Eine Treppe aus dem Wohnzimmer verbindet zwei Etagen zu einer Maisonette. Für eine separate Dachwohnung braucht es einen eigenen Zugang. Beide Varianten führen zu unterschiedlichen Grundrissen."
+  },
+  "/leistungen/dachstuhl/dachstuhlbau/": {
+    "h1": "Neuer Dachstuhl",
+    "intro": "Wo sollen später Bett, Schränke und Türen stehen? Am Grundriss erkennen wir, an welchen Stellen Stützen den Raum einschränken würden."
+  },
+  "/leistungen/dachstuhl/dachstuhlsanierung/": {
+    "h1": "Dachstuhl sanieren",
+    "intro": "Ein alter Wasserfleck verrät wenig über den heutigen Zustand eines Balkens. Für die Reparatur müssen wir wissen, wo Feuchtigkeit eintritt und wie weit der Schaden ins Holz reicht."
+  },
+  "/leistungen/dachstuhl/dachstuhlverstärkung/": {
+    "h1": "Dachstuhl verstärken",
+    "intro": "Für eine Gaube müssen oft einzelne Sparren weichen. Dann stellt sich die Frage, welche benachbarten Hölzer die zusätzlichen Lasten aufnehmen können."
+  },
+  "/leistungen/dachstuhl/": {
+    "h1": "Arbeiten am Dachstuhl",
+    "intro": "Soll ein beschädigter Balken ersetzt werden oder braucht das Dach wegen eines Umbaus zusätzliche Tragfähigkeit? Hier finden Sie die Arbeiten am bestehenden und am neuen Dachstuhl."
+  },
+  "/leistungen/dachstuhl/kniestockerhöhung/": {
+    "h1": "Kniestock erhöhen",
+    "intro": "Schon die Höhe des fertigen Fußbodens beeinflusst, wie viel von der höheren Wand im Zimmer ankommt. Vergleichen Sie deshalb die Raumhöhe vor und nach dem Ausbau an derselben Stelle."
+  },
+  "/leistungen/daemmung/aufsparrendaemmung/": {
+    "h1": "Aufsparrendämmung",
+    "intro": "Die Dämmung liegt außen auf den Sparren. Wenn das Dach ohnehin neu gedeckt wird, lässt sich so die Bekleidung im Zimmer häufig erhalten."
+  },
+  "/leistungen/daemmung/dachboden-daemmen/": {
+    "h1": "Dachboden dämmen",
+    "intro": "Bleibt der Speicher kalt, kann die Dämmung auf der obersten Geschossdecke liegen. Wo Sie Kisten abstellen oder zum Schornstein gelangen müssen, brauchen Sie zusätzlich einen begehbaren Aufbau."
+  },
+  "/leistungen/daemmung/": {
+    "h1": "Dachdämmung",
+    "intro": "Welche Räume möchten Sie im Winter heizen? Die Antwort bestimmt, ob wir die Dämmung an der Geschossdecke oder entlang der Dachschrägen planen."
+  },
+  "/leistungen/daemmung/zwischensparren/": {
+    "h1": "Zwischensparrendämmung",
+    "intro": "Zwischen den Sparren ist nur so viel Platz, wie der vorhandene Dachaufbau zulässt. Ein Blick hinter die Bekleidung zeigt, welche Schichten schon vorhanden sind."
+  },
+  "/leistungen/fassade/fachwerksanierung/": {
+    "h1": "Fachwerksanierung",
+    "intro": "Eine offene Fuge zwischen Holz und Ausfachung kann oberflächlich sein. Reicht der Schaden bis in den Balken, ändern sich Umfang und Reihenfolge der Reparatur."
+  },
+  "/leistungen/fassade/holzfassadenbau/": {
+    "h1": "Holzfassade montieren",
+    "intro": "Bei einer neuen Holzfassade fallen schmale Reststücke besonders an Fenstern und Ecken auf. Deshalb teilen wir die Bretter für die gesamte Hausseite ein."
+  },
+  "/leistungen/fassade/holzfassadensanierung/": {
+    "h1": "Holzfassade sanieren",
+    "intro": "Grau gewordenes Holz kann noch intakt sein. Weiche Brettenden oder dauerhaft feuchte Stellen sind dagegen ein Anlass, auch hinter die Schalung zu schauen."
+  },
+  "/leistungen/fassade/": {
+    "h1": "Fassaden und Fachwerk",
+    "intro": "Bei einer Holzverschalung lassen sich einzelne Bretter oft austauschen. Am Fachwerk gehört das sichtbare Holz zum Tragwerk. Hier finden Sie die passende Arbeit für Ihre Hauswand."
+  },
+  "/leistungen/holzbau/anbau-holzbauweise/": {
+    "h1": "Anbau aus Holz",
+    "intro": "Zwischen Altbau und neuem Zimmer soll möglichst keine Stufe entstehen. Dafür vergleichen wir die fertigen Bodenhöhen auf beiden Seiten des Durchgangs."
+  },
+  "/leistungen/holzbau/holzrahmenbau/": {
+    "h1": "Holzrahmenbau",
+    "intro": "Fensteröffnungen und Leitungswege lassen sich schon bei der Vorfertigung der Wände berücksichtigen. Änderungen nach der Montage betreffen oft mehrere Schichten zugleich."
+  },
+  "/leistungen/holzbau/": {
+    "h1": "Holzbau und Zimmererarbeiten",
+    "intro": "Vom Gartenhaus bis zur Halle unterscheiden sich unsere Arbeiten vor allem darin, was vor Ort montiert werden kann. Ein schmaler Zugang zum Hinterhof kann schon die Größe der vorgefertigten Teile bestimmen."
+  },
+  "/leistungen/holzbau/ingenieurholzbau/": {
+    "h1": "Ingenieurholzbau",
+    "intro": "Für einen Raum ohne Zwischenstützen zählt neben der Spannweite auch die Höhe des Trägers. Unter ihm muss genug Platz für Türen, Leitungen und die spätere Nutzung bleiben."
+  },
+  "/leistungen/innenausbau/": {
+    "h1": "Innenausbau im Dachgeschoss",
+    "intro": "Unter einer Schräge passt ein Schrank oft nur an eine einzige Wand. Wenn sein Platz feststeht, lassen sich Türen, Steckdosen und Leuchten darauf abstimmen."
+  },
+  "/leistungen/instandsetzung/dachsanierung/": {
+    "h1": "Dachsanierung",
+    "intro": "Beginnen Sie mit einem Dachplan. Markieren Sie Schäden, Fenster und die Übergänge der Dämmung an Traufe und Giebel. So können Sie eine örtliche Reparatur mit der Erneuerung einer ganzen Dachseite vergleichen."
+  },
+  "/leistungen/instandsetzung/dachueberstand/": {
+    "h1": "Dachüberstand",
+    "intro": "Eine zusätzliche Fassadendämmung rückt die Außenwand näher an die Dachkante. Wie weit das Dach danach noch vorsteht, messen wir ab der fertigen Fassade."
+  },
+  "/leistungen/instandsetzung/holzbalkendecke-sanieren/": {
+    "h1": "Holzbalkendecke sanieren",
+    "intro": "Ein schwingender Fußboden und feuchte Balkenköpfe haben unterschiedliche Ursachen. Für die erste Einschätzung hilft eine Beschreibung der betroffenen Stelle von oben und unten."
+  },
+  "/leistungen/instandsetzung/": {
+    "h1": "Dach und Decken instand setzen",
+    "intro": "Ein Wasserfleck an der Zimmerdecke kann weit von der undichten Stelle im Dach entfernt liegen. Bevor wir beschädigte Teile ersetzen, klären wir den Weg der Feuchtigkeit."
+  },
+  "/leistungen/holzbau/holzterrassenbau/": {
+    "h1": "Holzterrasse",
+    "intro": "Ein Essplatz braucht auch hinter den Stühlen Platz. Planen Sie den Weg in den Garten so, dass er frei bleibt, wenn alle am Tisch sitzen."
+  },
+  "/leistungen/holzbau/pergola/": {
+    "h1": "Pergola",
+    "intro": "Eine offene Pergola kann Rankpflanzen tragen oder einen Sitzplatz gliedern. Wer auch bei Regen draußen sitzen möchte, braucht dagegen eine geschlossene Überdachung."
+  },
+  "/leistungen/holzbau/gartenhaus/": {
+    "h1": "Gartenhaus",
+    "intro": "An einem schmalen Gartenweg kann die Tür an der Längsseite praktischer sein. So lässt sich der Rasenmäher gerade hineinschieben, ohne vor dem Haus zu wenden."
+  },
+  "/leistungen/holzbau/holzzaun/": {
+    "h1": "Holzzaun und Sichtschutz",
+    "intro": "Am Sitzplatz möchten Sie vielleicht ungestört sein, an der Einfahrt aber die Straße sehen. Offene und geschlossene Zaunfelder lassen sich entlang der Grenze kombinieren."
+  },
+  "/leistungen/holzbau/fahrradunterstand/": {
+    "h1": "Fahrradunterstand",
+    "intro": "Das längste Rad braucht Platz zum Rangieren. Besonders bei Lastenrädern entscheidet der Weg vom Hoftor bis zum Stellplatz darüber, wo die Stützen stehen können."
+  },
+  "/leistungen/holzbau/holztreppen/": {
+    "h1": "Holztreppen für innen und außen",
+    "intro": "Wo beginnt die Treppe und in welche Richtung gehen Sie oben weiter? Dazwischen muss auch beim Aufsteigen genug Platz über dem Kopf bleiben."
+  },
+  "/leistungen/balkone/balkonsanierung/": {
+    "h1": "Holzbalkon sanieren",
+    "intro": "Lockere Dielen lassen sich einzeln ersetzen, wenn die Balken darunter intakt sind. Vor einem neuen Belag prüfen wir deshalb auch die Auflager und den Anschluss am Haus."
+  },
+  "/leistungen/holzbau/saunahaus/": {
+    "h1": "Saunahaus",
+    "intro": "Ein kurzer Weg ins Bad kann einen separaten Vorraum entbehrlich machen. Liegt die Sauna hinten im Garten, ist ein trockener Platz für Kleidung und Handtücher besonders im Winter praktisch."
+  },
+  "/leistungen/holzbau/holzpavillon/": {
+    "h1": "Holzpavillon",
+    "intro": "Ein Pavillon schützt den Sitzplatz unabhängig von der Hauswand. Seine Dachkante reicht über die Pfosten hinaus und braucht Abstand zu Ästen und benachbarten Bauten."
+  },
+  "/leistungen/holzbau/wintergarten/": {
+    "h1": "Wintergarten",
+    "intro": "Soll der Wintergarten im Januar zum Wohnzimmer gehören oder vor allem im Frühjahr und Herbst nutzbar sein? Davon hängt ab, wo die beheizte Gebäudehülle endet."
+  },
+  "/leistungen/holzbau/holzhaus/": {
+    "h1": "Holzhaus",
+    "intro": "Ein Angebot für ein Holzhaus kann beim aufgestellten Tragwerk enden oder bereits Fenster und Ausbau enthalten. Vergleichen Sie, in welchem Zustand die Räume übergeben werden."
+  },
+  "/leistungen/holzbau/hallenbau/": {
+    "h1": "Hallenbau aus Holz",
+    "intro": "Vom Einfahrtstor bis zum Entladen braucht das größte Fahrzeug freie Fahrt. Sein Weg durch die Halle bestimmt, wo Tore und Stützen Platz haben."
+  }
+}
