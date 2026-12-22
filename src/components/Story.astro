@@ -18,14 +18,13 @@ const page={...pages[path],...profile[path]};
 const kurz=(url,label)=>profile[url]?.h1 ?? (url==='/leistungen/'?'Alle Leistungen':url==='/genehmigung/'?'Genehmigung klären':label);
 const titelbild = titelbilder[path];
 const details = detailbilder[path];
-const {title,description,h1,intro,sections,faq=[],links=[],forms=[]}=page;
+const {title,description,h1,intro,sections,faq=[],forms=[]}=page;
 const service=path.startsWith('/leistungen/')&&path!='/leistungen/';
 const directoryType=path==='/faq/'?'Fragen':path==='/glossar/'?'Begriffe':'';
 const entries=directory.filter(d=>d.category===directoryType).sort((a,b)=>a.label.localeCompare(b.label,'de'));
 const parent=page.parent||path.split('/').slice(0,-2).join('/')+'/';
 const children=directoryType?[]:Object.entries(pages).filter(([url,item])=>url!==path && (item.parent||url.split('/').slice(0,-2).join('/')+'/')===path);
 const parentLabel=service?kurz(parent,pages[parent]?.h1):pages[parent]?.h1 || 'Startseite';
-const related=Array.from(new Map([...links,...(parent==='/'?[]:[{href:parent,label:parentLabel}]),...children.map(([href,p])=>({href,label:p.h1}))].map(x=>[x.href,x])).values()).filter(x=>x.href!==path)
 const base='https://www.dachgeschossausbauhamburg.de';
 const schema=[
 {'@type':'BreadcrumbList',itemListElement:[{name:'Startseite',url:'/'},...(parent==='/'?[]:[{name:parentLabel,url:parent}]),{name:h1,url:path}].map(({name,url},i)=>({'@type':'ListItem',position:i+1,name,item:base+url}))},
@@ -86,7 +85,6 @@ const schema=[
 {page.terms?.length>0&&<section><h2>Begriffe aus der Planung</h2>{page.terms.map(t=><details id={t.id}><summary>{t.label}</summary><p><Absatz text={t.body}/></p></details>)}</section>}
 {beispiele.length>0&&<section><h2>Aufbau in 3D ansehen</h2><div class="linklist">{beispiele.map(x=><a href={x.url}>{x.title}<span>↗</span></a>)}</div></section>}
 {(faq.length>0||page.questions?.length>0)&&<section id={service?"fragen48":undefined}><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
-{related.some(x=>!children.some(([u])=>x.href===u))&&<section><h2>Weiterplanen</h2><div class="linklist">{related.filter(x=>!children.some(([u])=>x.href===u)).map(({label,href})=><a href={href}>{service?kurz(href,label):label}<span>↗</span></a>)}</div></section>}
 </div>
 <aside>{forms.length?<Projektanfrage {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
 <div class="linklist">{tel && <a href={"tel:"+tel}>{b.telefon}<span>↗</span></a>}{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
