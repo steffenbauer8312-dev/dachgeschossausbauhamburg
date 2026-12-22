@@ -25,7 +25,7 @@ export const AUTHOR_PRIMARY: AuthorPerson = {
   jobTitle: 'Geschäftsführer & Projektleiter Dachgeschossausbau Hamburg',
   description:
     'Steffen Bauer leitet seit über einem Jahrzehnt Dachgeschossausbau-Projekte in Hamburg. Er koordiniert die Hamburger GU-Teams, prüft Genehmigungsfragen nach HBauO 2026 und ist verantwortlich für die Kalkulation komplexer Bestandsausbauten in Erhaltungssatzungs- und Denkmalschutzgebieten.',
-  url: `${SITE_URL}/ueber-uns/`,
+  url: `${SITE_URL}/`,
   image: `${SITE_URL}/team/steffen-bauer.jpg`,
   knowsAbout: [
     'Hamburger Bauordnung (HBauO 2026)',
@@ -45,7 +45,7 @@ export const AUTHOR_ARCHITEKT: AuthorPerson = {
   jobTitle: 'Architektin für Dachgeschossausbau & Bestandsbau',
   description:
     'Anna Reinhardt ist verantwortliche Architektin für unsere DG-Projekte. Mitglied der Hamburgischen Architektenkammer, Spezialisierung auf Altbau-Dachgeschossausbau und Erhaltungssatzungsgebiete in Eppendorf, Eimsbüttel und Altona.',
-  url: `${SITE_URL}/ueber-uns/team/`,
+  url: `${SITE_URL}/`,
   knowsAbout: [
     'Bauantrag Hamburg',
     'Bebauungspläne Hamburg',
@@ -62,7 +62,7 @@ export const AUTHOR_STATIKER: AuthorPerson = {
   jobTitle: 'Tragwerksplaner & Bauleiter',
   description:
     'Markus Lehmann ist verantwortlicher Statiker für unsere Dachgeschossausbau-Projekte. Spezialisiert auf Holzbau, Bestandssanierung und Umnutzung von Dachgeschossen in Hamburger Gründerzeit- und Nachkriegsbauten.',
-  url: `${SITE_URL}/ueber-uns/team/`,
+  url: `${SITE_URL}/`,
   knowsAbout: [
     'Statik Holzbau',
     'Sparrenverstärkung',
@@ -384,7 +384,7 @@ export function generateArticleSchema(input: ArticleInput) {
     '@type': 'Person',
     name: input.author.name,
     jobTitle: input.author.jobTitle,
-    url: input.author.url || `${SITE_URL}/ueber-uns/`,
+    url: input.author.url || `${SITE_URL}/`,
     worksFor: {
       '@type': 'Organization',
       name: SITE_NAME,
@@ -413,7 +413,7 @@ export function generateArticleSchema(input: ArticleInput) {
           '@type': 'Person',
           name: input.reviewer.name,
           jobTitle: input.reviewer.jobTitle,
-          url: input.reviewer.url || `${SITE_URL}/ueber-uns/team/`,
+          url: input.reviewer.url || `${SITE_URL}/`,
         }
       : authorSchema,
     mainEntityOfPage: {

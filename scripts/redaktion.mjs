@@ -60,7 +60,20 @@ if(process.argv.includes('--test')){
     }
   }
   for(const path of files){
-    const {issues,warnings}=inspect(await readFile(path,'utf8'));
+    const html=await readFile(path,'utf8');
+    const {issues,warnings}=inspect(html);
+    const route=path.slice(dist.length).replaceAll('\\','/');
+    if(/^(?:prozess|ueber-uns)\/index\.html$/.test(route) || /href=["']\/(?:prozess|ueber-uns)\/?(?:["'#?])/.test(html))
+      issues.push('Entfernte Seite oder Verweis auf eine entfernte Seite');
+    if(!route.startsWith('holzbau-lexikon/')){
+      const body=html.match(/<main\b[^>]*>([^]*?)<\/main>/i)?.[1]??'';
+      if(/<(?:h[1-6]|summary|strong)\b[^>]*>\s*(?:Auf dieser Seite|Weiterplanen)\s*<\//iu.test(body))
+        issues.push('Pauschale Navigationsliste im Inhalt');
+      for(const [,raw] of body.matchAll(/<p\b[^>]*>([^]*?)<\/p>/gi)){
+        if(/^(?:Stellen Sie sich vor,|Gehen Sie den geplanten Weg einmal im Dunkeln|Eine Familie möchte|Nehmen wir ein Einfamilienhaus)/iu.test(clean(raw).trim()))
+          issues.push('Austauschbare Beispielsituation: '+clean(raw).slice(0,70));
+      }
+    }
     for(const issue of issues) console.error(path.slice(dist.length),issue);
     for(const hint of warnings) console.warn(path.slice(dist.length),hint);
     count+=issues.length;review+=warnings.length;

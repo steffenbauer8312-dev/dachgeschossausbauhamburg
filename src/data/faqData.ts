@@ -38,7 +38,6 @@ export const FAQ_DATA: FaqItem[] = [
     question: "Wie lange dauert ein Dachgeschossausbau in Hamburg?",
     answer: "Der Zeitplan hängt vor allem von der Bauvorbereitung und den Eingriffen ins Dach ab. Lassen Sie Planung, behördliche Klärung, Lieferzeiten und Bauphase getrennt terminieren. Für bewohnte Häuser sind die Tage mit gesperrtem Treppenraum besonders wichtig.",
     links: [
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
       { label: "Genehmigung in Hamburg", href: "/genehmigung/" },
     ],
   },
@@ -63,7 +62,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "Dafür sind unter anderem die Gebäudehöhe und der Umfang des Umbaus wichtig. Lassen Sie im Gebäudeschnitt die Fußbodenhöhen eintragen und prüfen, welche Bestandsregelungen greifen.",
     links: [
       { label: "Genehmigung in Hamburg", href: "/genehmigung/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -162,7 +160,6 @@ export const FAQ_DATA: FaqItem[] = [
     question: "Was ist der Unterschied zwischen DG-Ausbau und Aufstockung?",
     answer: "Beim Ausbau nutzen Sie den vorhandenen Dachraum. Eine Aufstockung schafft ein zusätzliches Geschoss. Vergleichen Sie zunächst, ob sich der gewünschte Grundriss bereits unter den vorhandenen Schrägen unterbringen lässt.",
     links: [
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -198,7 +195,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "Ein praktischer Unterschied ist die Nummerierung. Das vereinfachte Baugenehmigungsverfahren steht nun in § 63 statt § 61. § 61 betrifft heute verfahrensfreie Bauvorhaben und die Beseitigung von Anlagen. Prüfen Sie bei älteren Bescheiden die zugrunde liegende Fassung.",
     links: [
       { label: "Genehmigung in Hamburg", href: "/genehmigung/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -220,7 +216,6 @@ export const FAQ_DATA: FaqItem[] = [
     question: "Kann ich ein Dachgeschoss selbst ausbauen?",
     answer: "Eigenleistungen wie Malerarbeiten können Sie in den Bauablauf einplanen. Stimmen Sie vorher ab, welche Vorarbeiten abgenommen sein müssen und wer Material und Werkzeug bereitstellt. Überlassen Sie sicherheitsrelevante Arbeiten geeigneten Fachbetrieben.",
     links: [
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
       { label: "Leistungen", href: "/leistungen/" },
     ],
   },
@@ -259,7 +254,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "In dicht bebauten Straßen lässt sich im Dachraum unter Umständen eine Wohnung ergänzen, ohne zusätzliche Grundstücksfläche zu bebauen. Ob das an Ihrer Adresse gelingt, hängt auch von Zugang, Tragwerk und Rettungswegen ab.",
     links: [
       { label: "Vermietung", href: "/ratgeber/vermieter/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -267,7 +261,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "Lassen Sie prüfen, an welcher Stelle die Last nicht aufgenommen werden kann. Je nach Befund kommen leichtere Aufbauten, verstärkte Bauteile oder ein anderer Grundriss infrage.",
     links: [
       { label: "Genehmigung in Hamburg", href: "/genehmigung/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -306,7 +299,6 @@ export const FAQ_DATA: FaqItem[] = [
     question: "Brauche ich eine neue Heizung für mein Dachgeschoss?",
     answer: "Nicht zwangsläufig. Lassen Sie die Heizlast nach dem Ausbau mit der verfügbaren Leistung vergleichen. Prüfen Sie auch die Leitungswege und den Platz für Heizflächen unter den Schrägen.",
     links: [
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -314,7 +306,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "Ein Generalunternehmer koordiniert die vertraglich vereinbarten Gewerke. Prüfen Sie in der Leistungsbeschreibung, welche Planungsaufgaben und Eigenleistungen bei Ihnen bleiben.",
     links: [
       { label: "Leistungen", href: "/leistungen/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
   {
@@ -353,7 +344,6 @@ export const FAQ_DATA: FaqItem[] = [
     answer: "Eine Neueindeckung ohne Eingriff ins Tragwerk hat einen anderen Zeitplan als eine Sanierung mit Holzreparaturen. Klären Sie vorab, in welchen Abschnitten das Dach geöffnet und wie es bei Regen geschützt wird.",
     links: [
       { label: "Genehmigung in Hamburg", href: "/genehmigung/" },
-      { label: "Ablauf", href: "/ratgeber/prozess/" },
     ],
   },
 ];

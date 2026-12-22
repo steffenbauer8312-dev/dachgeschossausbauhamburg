@@ -214,7 +214,7 @@
   ],
   "/": [
     {
-      "start": "Auf dem Papier passt ein Bett unter jede S",
+      "start": "Im Gebäudeschnitt messen wir vom fertigen",
       "href": "/holzbau-lexikon/dachkonstruktionen/",
       "label": "3D-Modellen der Dachkonstruktionen",
       "before": "Wie viel Platz Stützen und Querbalken beanspruchen, sehen Sie in den ",
@@ -250,7 +250,7 @@
   ],
   "/leistungen/dachstuhl/dachstuhlverstärkung/": [
     {
-      "start": "Zeichnen Sie in Plan A die vorhandene Stüt",
+      "start": "Eine seitliche Verstärkung verbreitert den Balk",
       "href": "/holzbau-lexikon/dachkonstruktionen/pfettendach/",
       "label": "Pfettendach",
       "before": "Das ",
@@ -278,54 +278,19 @@
   ],
   "/leistungen/holzbau/": [
     {
-      "start": "Für eine Sitzbank in der Fensternische bra",
+      "start": "Bei sichtbaren Balken",
       "href": "/holzbau-lexikon/holzverbindungen/",
       "label": "Holzverbindungen",
       "before": "Die Übersicht der ",
       "after": " zeigt, wie sich Zapfen, Blätter und Versätze unterscheiden."
     },
     {
-      "start": "Eine Holzterrasse kann vom Wohnzimmer bis zur Gartenmau",
-      "label": "Holzterrasse",
-      "href": "/leistungen/holzbau/holzterrassenbau/"
-    },
-    {
-      "start": "Eine Holzterrasse kann vom Wohnzimmer bis zur Gartenmau",
-      "label": "Pergola",
-      "href": "/leistungen/holzbau/pergola/"
-    },
-    {
-      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
-      "label": "Gartenhaus",
-      "href": "/leistungen/holzbau/gartenhaus/"
-    },
-    {
-      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
-      "label": "Holzzaun",
-      "href": "/leistungen/holzbau/holzzaun/"
-    },
-    {
-      "start": "Für ein Gartenhaus mit breiter Doppeltür lohnt sich ein",
-      "label": "Fahrradunterstand",
-      "href": "/leistungen/holzbau/fahrradunterstand/"
-    },
-    {
-      "start": "Ein Beispiel für Holzrahmenbau ist der Anbau einer Küch",
+      "start": "Ein Anbau braucht",
       "label": "Holzrahmenbau",
       "href": "/leistungen/holzbau/holzrahmenbau/"
     },
     {
-      "start": "Bei einem Saunahaus bestimmen Ofen, Bänke und Vorrau",
-      "label": "Saunahaus",
-      "href": "/leistungen/holzbau/saunahaus/"
-    },
-    {
-      "start": "Bei einem Saunahaus bestimmen Ofen, Bänke und Vorrau",
-      "label": "Holzpavillons",
-      "href": "/leistungen/holzbau/holzpavillon/"
-    },
-    {
-      "start": "Für ein neues Holzhaus legen Sie vor dem Angebotsv",
+      "start": "Beim Holzhaus legt",
       "label": "Holzhaus",
       "href": "/leistungen/holzbau/holzhaus/"
     }
@@ -645,29 +610,11 @@
   ],
   "/glossar/": [
     {
-      "start": "Was ist ein Kniestock und was zeigt der U-Wert? Die ",
+      "start": "Hier finden Sie Erklärungen zu Bauteilen",
       "href": "/holzbau-lexikon/",
       "label": "Holzbau-Lexikon",
       "before": "Drehbare Modelle von Dachstühlen und Holzverbindungen finden Sie im ",
       "after": "."
-    }
-  ],
-  "/ratgeber/": [
-    {
-      "start": "Zeichnen Sie im Schnitt die Positionen von Schreibti",
-      "href": "/holzbau-lexikon/",
-      "label": "Holzbau-Lexikon",
-      "before": "Im ",
-      "after": " können Sie Dachformen und Tragwerke direkt vergleichen."
-    }
-  ],
-  "/prozess/": [
-    {
-      "start": "Wir grenzen die vereinbarten Arbeiten von Eigenleist",
-      "href": "/ueber-uns/",
-      "label": "Zuständigkeiten während des Ausbaus",
-      "before": "Mehr zu den ",
-      "after": " erfahren Sie auf unserer Unternehmensseite."
     }
   ],
   "/leistungen/daemmung/zwischensparren/": [
@@ -681,7 +628,7 @@
   ],
   "/leistungen/innenausbau/": [
     {
-      "start": "Tragen Sie zuerst hohe Möbel und Türen in den Plan e",
+      "start": "Die Stellung der Innenwände richtet sich auch n",
       "href": "/leistungen/instandsetzung/holzbalkendecke-sanieren/",
       "label": "Sanierung der Holzbalkendecke",
       "before": "Gibt der Boden unter den Möbeln nach, lohnt es sich, vor der Wahl des Belags den Bedarf für eine ",
@@ -748,7 +695,7 @@
       "href": "/leistungen/fassade/holzfassadenbau/"
     },
     {
-      "start": "Wenn morgens zuerst die Räder herausmüssen, kann ein",
+      "start": "Ein seitlich angebauter Fahrradunterstand hält ",
       "label": "Fahrradunterstand",
       "href": "/leistungen/holzbau/fahrradunterstand/"
     },
@@ -760,7 +707,7 @@
   ],
   "/leistungen/holzbau/holzzaun/": [
     {
-      "start": "Setzen Sie sich an Ihren üblichen Platz auf der Holzter",
+      "start": "Auf der Holzterrasse genügt oft ein kurzes gesc",
       "label": "Holzterrasse",
       "href": "/leistungen/holzbau/holzterrassenbau/"
     },
@@ -851,7 +798,7 @@
       "href": "/leistungen/holzbau/gartenhaus/"
     },
     {
-      "start": "Für einen geschützten Platz zum Abkühlen reicht mitu",
+      "start": "Ein seitlicher Sichtschutz",
       "label": "Sichtschutz aus Holz",
       "href": "/leistungen/holzbau/holzzaun/"
     }

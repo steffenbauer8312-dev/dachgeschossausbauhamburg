@@ -507,12 +507,12 @@
     },
     {
       "source": "/faq/wie-lange-dauert-ein-dachgeschossausbau-in-hamburg/",
-      "destination": "/prozess/",
+      "destination": "/faq/#thema-53",
       "statusCode": 301
     },
     {
       "source": "/faq/wie-lange-dauert-ein-dachgeschossausbau-in-hamburg",
-      "destination": "/prozess/",
+      "destination": "/faq/#thema-53",
       "statusCode": 301
     },
     {
@@ -837,22 +837,22 @@
     },
     {
       "source": "/faq/was-ist-der-vorteil-eines-generalunternehmers-beim-dg-ausbau/",
-      "destination": "/ueber-uns/",
+      "destination": "/faq/#thema-34",
       "statusCode": 301
     },
     {
       "source": "/faq/was-ist-der-vorteil-eines-generalunternehmers-beim-dg-ausbau",
-      "destination": "/ueber-uns/",
+      "destination": "/faq/#thema-34",
       "statusCode": 301
     },
     {
       "source": "/faq/wie-finde-ich-einen-guten-dachgeschoss-ausbauer-in-hamburg/",
-      "destination": "/ueber-uns/",
+      "destination": "/faq/#thema-50",
       "statusCode": 301
     },
     {
       "source": "/faq/wie-finde-ich-einen-guten-dachgeschoss-ausbauer-in-hamburg",
-      "destination": "/ueber-uns/",
+      "destination": "/faq/#thema-50",
       "statusCode": 301
     },
     {
@@ -1037,12 +1037,12 @@
     },
     {
       "source": "/partner/",
-      "destination": "/prozess/",
+      "destination": "/kontakt/",
       "statusCode": 301
     },
     {
       "source": "/partner",
-      "destination": "/prozess/",
+      "destination": "/kontakt/",
       "statusCode": 301
     },
     {
@@ -1266,11 +1266,6 @@
       "statusCode": 301
     },
     {
-      "source": "/prozess",
-      "destination": "/prozess/",
-      "statusCode": 301
-    },
-    {
       "source": "/rechner/kosten/",
       "destination": "/rechner/#kosten",
       "statusCode": 301
@@ -1322,12 +1317,12 @@
     },
     {
       "source": "/standorte/wandsbek/",
-      "destination": "/bezirke/#thema-9",
+      "destination": "/bezirke/",
       "statusCode": 301
     },
     {
       "source": "/standorte/wandsbek",
-      "destination": "/bezirke/#thema-9",
+      "destination": "/bezirke/",
       "statusCode": 301
     },
     {
@@ -1613,11 +1608,6 @@
     {
       "source": "/rechner",
       "destination": "/rechner/",
-      "statusCode": 301
-    },
-    {
-      "source": "/ueber-uns",
-      "destination": "/ueber-uns/",
       "statusCode": 301
     }
   ]

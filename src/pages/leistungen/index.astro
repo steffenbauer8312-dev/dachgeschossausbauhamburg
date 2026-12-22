@@ -10,7 +10,7 @@ const groups = [
  'Aufstockung|dachaufstockung','Dach anheben|dachausbau/dachanhebung','Kniestock erhöhen|dachstuhl/kniestockerhöhung','Anbau aus Holz|holzbau/anbau-holzbauweise','Wintergarten|holzbau/wintergarten']],
  ['dach','Dach und Tragwerk','Für einen unbeheizten Speicher kommt eine Dämmung der obersten Geschossdecke infrage. Bei einem bewohnten Dachgeschoss gehören die Schrägen zur wärmegedämmten Hülle.',[
  'Dachstuhl|dachstuhl','Neubau des Dachstuhls|dachstuhl/dachstuhlbau','Dachstuhl verstärken|dachstuhl/dachstuhlverstärkung','Dachstuhl sanieren|dachstuhl/dachstuhlsanierung','Dachdämmung im Vergleich|daemmung','Aufsparrendämmung|daemmung/aufsparrendaemmung','Zwischensparrendämmung|daemmung/zwischensparren','Dachboden dämmen|daemmung/dachboden-daemmen']],
- ['bestand','Fassade und Sanierung','Verfärbt sich die Holzschalung unter einem Fenster? Ein Foto der ganzen Wand und eine Nahaufnahme helfen uns, die betroffene Stelle einzuordnen.',[
+ ['bestand','Fassade und Sanierung','Bei einer schadhaften Fassade unterscheiden wir zwischen der äußeren Schalung und der tragenden Konstruktion dahinter.',[
  'Fassaden im Überblick|fassade','Neue Holzfassade|fassade/holzfassadenbau','Holzfassade sanieren|fassade/holzfassadensanierung','Fachwerk erhalten|fassade/fachwerksanierung','Instandsetzung|instandsetzung','Dachsanierung|instandsetzung/dachsanierung','Dachüberstand|instandsetzung/dachueberstand','Holzbalkendecke sanieren|instandsetzung/holzbalkendecke-sanieren']],
  ['neubau','Häuser und Hallen','Beim Wohnhaus bestimmt der Grundriss, wo tragende Wände stehen können. In einer Werkhalle geben oft die Maschinen und Fahrwege vor, wo der Raum frei bleiben muss.',[
  'Holzbau im Überblick|holzbau','Holzhaus|holzbau/holzhaus','Holzrahmenbau|holzbau/holzrahmenbau','Hallenbau|holzbau/hallenbau','Ingenieurholzbau|holzbau/ingenieurholzbau']],
@@ -27,7 +27,7 @@ const crumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemLis
 <div>
 <nav aria-label="Brotkrumen"><a href="/">Startseite</a> / Leistungen</nav>
 <h1>Dachausbau und Holzbau in Hamburg</h1>
-<p>Was haben Sie vor?</p>
+<p>Leistungen nach Vorhaben</p>
 <nav class="sprung" aria-label="Zum Arbeitsbereich">
 {groups.map(([id,title])=><a href={'#'+id}>{title}<span aria-hidden="true">↓</span></a>)}
 </nav>
@@ -38,7 +38,7 @@ const crumbs = {'@context':'https://schema.org','@type':'BreadcrumbList',itemLis
 <div><h2>{title}</h2><p>{intro}</p></div>
 <ul>{items.map(item=>{const [label,slug]=item.split('|');return <li><a href={path+slug+'/'}>{label}<span aria-hidden="true">→</span></a></li>})}</ul>
 </section>)}
-<footer><div><h2>Was möchten Sie bauen?</h2>
+<footer><div><h2>Ihr Vorhaben anfragen</h2>
 <p>Schreiben Sie uns, wo das Haus steht und was sich ändern soll. Ungefähre Maße und ein Foto helfen uns beim ersten Gespräch.</p></div>
 <a class="action" href="/kontakt/">Projekt anfragen ↗</a></footer>
 <p class="hilfe">Zur Vorbereitung <a href="/kosten/">Kosten einschätzen</a> · <a href="/genehmigung/">Genehmigung klären</a></p>

@@ -1,4 +1,33 @@
 ---
 import Story from '@/components/Story.astro';
+const gruppen=[
+ ['Platz unter dem Dach',[
+ ['kniestock','Kniestock und Stehhöhe','Den Abstand zur Dachschräge am Schreibtisch oder neben dem Bett ermitteln.'],
+ ['gauben','Gaubenformen im Vergleich','Welche Form schafft über die gewünschte Breite mehr Kopffreiheit?']]],
+ ['Sanierung und Finanzierung',[
+ ['dachsanierung','Dach erneuern und ausbauen','Kosten und Reihenfolge bei einer gemeinsamen oder schrittweisen Sanierung.'],
+ ['foerdermittel','Förderung für die Sanierung','Förderfähige Arbeiten im Angebot vom übrigen Innenausbau trennen.'],
+ ['vermieter','Ausbau im vermieteten Haus','Zugang zu Leitungen, Bauzeiten und Abstimmung mit den Mietern.']]],
+ ['Wärme, Schall und Brandschutz',[
+ ['hitzeschutz','Sommerlicher Wärmeschutz','Wie wirken Fensterlage, Sonnenschutz und nächtliches Lüften zusammen?'],
+ ['schallschutz','Schallschutz im Dachgeschoss','Wie sich Trittschall, Leitungsgeräusche und Regen im Gebäude ausbreiten.'],
+ ['brandschutz','Brandschutz im Dachgeschoss','Wie beeinflussen Treppenraum und Rettungswege den Grundriss?']]],
+ ['Geschützte Gebäude',[
+ ['denkmalschutz','Dachausbau im Denkmal','Dachansichten und Bauteildetails für das Gespräch mit der Denkmalpflege vorbereiten.']]]
+] as const;
 ---
-<Story />
+<Story>
+ <div slot="vergleich" class="themen">
+ {gruppen.map(([titel,artikel])=><section>
+  <h2>{titel}</h2>
+  {artikel.map(([url,name,text])=><a href={'/ratgeber/'+url+'/'}><strong>{name} <span aria-hidden="true">→</span></strong>{text}</a>)}
+ </section>)}
+ <p>Im <a class="underline" href="/holzbau-lexikon/">Holzbaulexikon</a> können Sie Dachformen und Tragwerke in 3D vergleichen.</p>
+ </div>
+</Story>
+<style>
+.themen section+section{margin-top:clamp(2rem,4vw,3rem)}
+.themen section>a{display:block;color:var(--ink);padding:1.15rem 0;border-top:1px solid var(--rule);line-height:1.6}
+.themen strong{display:flex;justify-content:space-between;gap:1rem;font-size:1.13rem;color:#85391f;margin-bottom:.3rem}
+.themen a:hover strong{text-decoration:underline;text-underline-offset:.2em}
+</style>

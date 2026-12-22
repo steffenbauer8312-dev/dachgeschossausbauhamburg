@@ -99,7 +99,6 @@ export const titelbilder: Partial<Record<string, Bild>> = {
   '/ratgeber/kniestock/': bilder.stauraum,
   '/ratgeber/dachsanierung/': bilder.sanierung,
   '/ratgeber/hitzeschutz/': bilder.schutz,
-  '/prozess/': bilder.modell,
   '/projekte/': bilder.fenster,
 };
 
