@@ -1,0 +1,612 @@
+---
+interface Props {
+  variant?: 'eigentuemer' | 'investor' | 'default';
+  showExtraFields?: boolean;
+  service?: string;
+  source?: string;
+}
+const {
+  variant = 'default',
+  showExtraFields = true,
+  service = 'Dachgeschossausbau',
+  source = 'Website Formular',
+} = Astro.props;
+
+const rawPath = decodeURI(Astro.url.pathname).replace(/\/?$/, '/');
+
+type GroupKey = 'dach' | 'balkon' | 'fassade' | 'holzbau' | 'sonstiges';
+
+interface OptionItem {
+  value: string;
+  label: string;
+}
+
+const optionGroups: Record<GroupKey, { label: string; options: OptionItem[] }> = {
+  dach: {
+    label: 'Dachausbau & Dacharbeiten',
+    options: [
+      { value: 'eigentuemer-dachgeschoss', label: 'Dachgeschossausbau (Wohnung im Dach)' },
+      { value: 'eigentuemer-aufstockung', label: 'Dachaufstockung (neues Vollgeschoss)' },
+      { value: 'eigentuemer-gaube', label: 'Dachgaube / Dachaufbau' },
+      { value: 'eigentuemer-daemmung', label: 'Dachdämmung / Dachsanierung' },
+      { value: 'eigentuemer-innenausbau', label: 'Innenausbau / Komplettausbau' },
+      { value: 'eigentuemer-dachstuhl', label: 'Dachstuhl (Neubau, Sanierung, Verstärkung, Kniestock)' },
+      { value: 'eigentuemer-dachfenster', label: 'Dachfenster, Dachloggia oder Dachterrasse' },
+    ],
+  },
+  balkon: {
+    label: 'Balkon, Carport & Überdachung',
+    options: [
+      { value: 'balkon-holz', label: 'Holzbalkon (Neubau oder Sanierung)' },
+      { value: 'carport-holzgarage', label: 'Carport oder Holzgarage' },
+      { value: 'terrassenueberdachung-vordach', label: 'Terrassenüberdachung oder Vordach' },
+    ],
+  },
+  fassade: {
+    label: 'Fassade & Fachwerk',
+    options: [
+      { value: 'holzfassade', label: 'Holzfassade (Neubau oder Sanierung)' },
+      { value: 'fachwerksanierung', label: 'Fachwerksanierung' },
+    ],
+  },
+  holzbau: {
+    label: 'Holzbau, Zimmerei & Garten',
+    options: [
+      { value: 'holzbau-anbau', label: 'Anbau, Holzhaus oder Holzrahmenbau' },
+      { value: 'holzbau-wintergarten', label: 'Wintergarten aus Holz' },
+      { value: 'holzbau-terrasse-pergola', label: 'Holzterrasse, Pergola oder Pavillon' },
+      { value: 'holzbau-garten-zaun', label: 'Gartenhaus, Saunahaus, Zaun oder Fahrradunterstand' },
+      { value: 'holzbau-treppe', label: 'Holztreppe (Innen- oder Außentreppe)' },
+      { value: 'holzbau-halle-ingenieur', label: 'Ingenieurholzbau / Hallenbau (Gewerbe)' },
+    ],
+  },
+  sonstiges: {
+    label: 'Investoren, Denkmal & Sonstiges',
+    options: [
+      { value: 'investor-mehrfamilien', label: 'Investor: Mehrfamilienhaus-Dachgeschoss' },
+      { value: 'investor-aufstockung', label: 'Investor: Mehrere Wohneinheiten / Aufstockung' },
+      { value: 'investor-gewerbe', label: 'Investor: Gewerbeumwandlung' },
+      { value: 'denkmal', label: 'Denkmalgeschütztes Gebäude' },
+      { value: 'sonstiges', label: 'Sonstiges / Beratung' },
+    ],
+  },
+};
+
+interface FormContext {
+  primaryGroup: GroupKey;
+  defaultProjectType: string;
+  heading: string;
+  intro: string;
+  placeholder: string;
+}
+
+const defaultPromise = 'Wir melden uns innerhalb von 24 Stunden mit einem konkreten Vorschlag.';
+
+function resolveContext(path: string, formVariant: string): FormContext {
+  if (formVariant === 'investor' || path === '/fuer-investoren/') {
+    return {
+      primaryGroup: 'sonstiges',
+      defaultProjectType: 'investor-mehrfamilien',
+      heading: 'Ihr Investment-Projekt in Hamburg besprechen',
+      intro: `Nennen Sie kurz Bestandstyp, geplante Wohneinheiten und Zeitrahmen. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Objekt (z. B. Mehrfamilienhaus, geplante Einheiten, Dachfläche, Zeitraum)…',
+    };
+  }
+
+  // Balkone, Carports & Überdachungen
+  if (path.startsWith('/leistungen/balkone/')) {
+    if (path.includes('/carportbau/') || path.includes('/holzgaragenbau/')) {
+      return {
+        primaryGroup: 'balkon',
+        defaultProjectType: 'carport-holzgarage',
+        heading: path.includes('/holzgaragenbau/') ? 'Holzgarage in Hamburg anfragen' : 'Carport in Hamburg anfragen',
+        intro: `Nennen Sie kurz Stellplatzanzahl, Maße und ob ein Abstellraum geplant ist. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Einzel-/Doppelstellplatz, ca. Maße, freistehend oder angebaut, Zeitraum)…',
+      };
+    }
+    if (path.includes('/balkonbau-holz/') || path.includes('/balkonsanierung/')) {
+      return {
+        primaryGroup: 'balkon',
+        defaultProjectType: 'balkon-holz',
+        heading: path.includes('/balkonsanierung/') ? 'Balkonsanierung in Hamburg anfragen' : 'Holzbalkon in Hamburg anfragen',
+        intro: `Nennen Sie kurz Geschoss, ungefähre Maße und die Einbausituation. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Maße, Etage, Stützen/Anschluss oder Schadensbild, Zeitraum)…',
+      };
+    }
+    if (path.includes('/terrassenueberdachung/') || path.includes('/vordachbau/')) {
+      return {
+        primaryGroup: 'balkon',
+        defaultProjectType: 'terrassenueberdachung-vordach',
+        heading: path.includes('/vordachbau/') ? 'Vordach aus Holz anfragen' : 'Terrassenüberdachung in Hamburg anfragen',
+        intro: `Nennen Sie kurz Breite, Ausladung und den gewünschten Wandanschluss. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Breite und Tiefe, Eindeckung, Hausanschluss, Zeitraum)…',
+      };
+    }
+    return {
+      primaryGroup: 'balkon',
+      defaultProjectType: '',
+      heading: 'Balkon, Carport oder Überdachung anfragen',
+      intro: `Nennen Sie kurz Bauart, ungefähre Maße und Standort am Gebäude. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Carport, Balkon oder Überdachung, ca. Maße, Zeitraum)…',
+    };
+  }
+
+  // Fassade & Fachwerk
+  if (path.startsWith('/leistungen/fassade/')) {
+    if (path.includes('/fachwerksanierung/')) {
+      return {
+        primaryGroup: 'fassade',
+        defaultProjectType: 'fachwerksanierung',
+        heading: 'Fachwerksanierung in Hamburg anfragen',
+        intro: `Nennen Sie kurz Baujahr, betroffene Fassadenseite und sichtbare Schäden. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Gebäude (z. B. betroffene Seite, Gefache/Schwellen, Denkmalschutz, Zeitraum)…',
+      };
+    }
+    if (path.includes('/holzfassadenbau/') || path.includes('/holzfassadensanierung/')) {
+      return {
+        primaryGroup: 'fassade',
+        defaultProjectType: 'holzfassade',
+        heading: path.includes('/holzfassadensanierung/') ? 'Holzfassade sanieren lassen' : 'Holzfassade in Hamburg anfragen',
+        intro: `Nennen Sie kurz Wandfläche, Gebäudetyp und gewünschte Arbeiten. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Fassadenfläche, Schalungsart oder Schadensbild, Zeitraum)…',
+      };
+    }
+    return {
+      primaryGroup: 'fassade',
+      defaultProjectType: '',
+      heading: 'Fassaden- oder Fachwerkarbeiten anfragen',
+      intro: `Nennen Sie kurz Gebäudetyp, betroffene Wandfläche und Anlass der Anfrage. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. neue Bekleidung, Reparatur oder Fachwerk, ca. Fläche, Zeitraum)…',
+    };
+  }
+
+  // Holzbau, Zimmerei & Garten
+  if (path.startsWith('/leistungen/holzbau/')) {
+    if (path.includes('/holztreppen/')) {
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-treppe',
+        heading: 'Holztreppe in Hamburg anfragen',
+        intro: `Nennen Sie kurz, ob eine Innen- oder Außentreppe geplant ist, sowie die Geschosshöhe. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Innen-/Außentreppe, Deckenöffnung, Geschosshöhe, Zeitraum)…',
+      };
+    }
+    if (path.includes('/wintergarten/')) {
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-wintergarten',
+        heading: 'Wintergarten aus Holz anfragen',
+        intro: `Nennen Sie kurz gewünschte Nutzung (kalt oder beheizt), Maße und Hausanschluss. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Fläche, kalt/beheizt, Ausrichtung am Haus, Zeitraum)…',
+      };
+    }
+    if (path.includes('/hallenbau/') || path.includes('/ingenieurholzbau/')) {
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-halle-ingenieur',
+        heading: path.includes('/hallenbau/') ? 'Hallenbau aus Holz anfragen' : 'Ingenieurholzbau in Hamburg anfragen',
+        intro: `Nennen Sie kurz Nutzung, Spannweite bzw. Grundfläche und den Zeitrahmen. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Projekt (z. B. Spannweite/Grundfläche, Nutzung, Zufahrt/Torhöhe, Zeitraum)…',
+      };
+    }
+    if (path.includes('/anbau-holzbauweise/') || path.includes('/holzhaus/') || path.includes('/holzrahmenbau/')) {
+      const titles: Record<string, string> = {
+        '/leistungen/holzbau/anbau-holzbauweise/': 'Anbau in Holzbauweise anfragen',
+        '/leistungen/holzbau/holzhaus/': 'Holzhaus in Hamburg anfragen',
+        '/leistungen/holzbau/holzrahmenbau/': 'Holzrahmenbau in Hamburg anfragen',
+      };
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-anbau',
+        heading: titles[path] || 'Holzbau-Projekt anfragen',
+        intro: `Nennen Sie kurz geplante Grundfläche, Ausbaustufe und ob bereits Pläne vorliegen. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Grundfläche, Geschosse, Planungsstand, Zeitraum)…',
+      };
+    }
+    if (path.includes('/holzterrassenbau/') || path.includes('/pergola/') || path.includes('/holzpavillon/')) {
+      const titles: Record<string, string> = {
+        '/leistungen/holzbau/holzterrassenbau/': 'Holzterrasse in Hamburg anfragen',
+        '/leistungen/holzbau/pergola/': 'Pergola aus Holz anfragen',
+        '/leistungen/holzbau/holzpavillon/': 'Holzpavillon in Hamburg anfragen',
+      };
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-terrasse-pergola',
+        heading: titles[path] || 'Außenbereich aus Holz anfragen',
+        intro: `Nennen Sie kurz Fläche oder Maße, Untergrund und gewünschte Ausführung. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. ca. Maße, Untergrund/Zugang zum Garten, Zeitraum)…',
+      };
+    }
+    if (path.includes('/gartenhaus/') || path.includes('/saunahaus/') || path.includes('/holzzaun/') || path.includes('/fahrradunterstand/')) {
+      const titles: Record<string, string> = {
+        '/leistungen/holzbau/gartenhaus/': 'Gartenhaus nach Maß anfragen',
+        '/leistungen/holzbau/saunahaus/': 'Saunahaus in Hamburg anfragen',
+        '/leistungen/holzbau/holzzaun/': 'Holzzaun & Sichtschutz anfragen',
+        '/leistungen/holzbau/fahrradunterstand/': 'Fahrradunterstand in Hamburg anfragen',
+      };
+      return {
+        primaryGroup: 'holzbau',
+        defaultProjectType: 'holzbau-garten-zaun',
+        heading: titles[path] || 'Gartenbau aus Holz anfragen',
+        intro: `Nennen Sie kurz gewünschte Maße, Aufstellort und Zugänglichkeit des Grundstücks. ${defaultPromise}`,
+        placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Maße/Stellplätze oder Zaunlänge, Grundstückszugang, Zeitraum)…',
+      };
+    }
+    return {
+      primaryGroup: 'holzbau',
+      defaultProjectType: '',
+      heading: 'Zimmerei- und Holzbauprojekt anfragen',
+      intro: `Nennen Sie kurz Art des Vorhabens, ungefähre Maße und den gewünschten Zeitrahmen. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Gewerk, ungefähre Maße, Grundstück/Zugang, Zeitraum)…',
+    };
+  }
+
+  // Dachstuhl & Kniestock
+  if (path.startsWith('/leistungen/dachstuhl/')) {
+    const titles: Record<string, string> = {
+      '/leistungen/dachstuhl/dachstuhlbau/': 'Neuen Dachstuhl in Hamburg anfragen',
+      '/leistungen/dachstuhl/dachstuhlsanierung/': 'Dachstuhlsanierung in Hamburg anfragen',
+      '/leistungen/dachstuhl/dachstuhlverstärkung/': 'Dachstuhlverstärkung in Hamburg anfragen',
+      '/leistungen/dachstuhl/kniestockerhöhung/': 'Kniestockerhöhung in Hamburg anfragen',
+    };
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-dachstuhl',
+      heading: titles[path] || 'Dachstuhlarbeiten in Hamburg anfragen',
+      intro: `Nennen Sie kurz Dachform, Anlass (Umbau oder Schaden) und das ungefähre Baujahr. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Dachform, Umbauziel oder Schadensbild, Baujahr, Zeitraum)…',
+    };
+  }
+
+  // Instandsetzung
+  if (path.startsWith('/leistungen/instandsetzung/')) {
+    const titles: Record<string, string> = {
+      '/leistungen/instandsetzung/dachsanierung/': 'Dachsanierung in Hamburg anfragen',
+      '/leistungen/instandsetzung/dachueberstand/': 'Arbeiten am Dachüberstand anfragen',
+      '/leistungen/instandsetzung/holzbalkendecke-sanieren/': 'Holzbalkendecke prüfen lassen',
+    };
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: path.includes('/holzbalkendecke-sanieren/') ? 'eigentuemer-dachstuhl' : 'eigentuemer-daemmung',
+      heading: titles[path] || 'Schaden an Dach oder Decke prüfen lassen',
+      intro: `Nennen Sie kurz Schadensbild, betroffene Fläche und das ungefähre Baujahr. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz den Befund (z. B. Feuchte, Deckung/Balken, Baujahr, gewünschter Zeitraum)…',
+    };
+  }
+
+  // Dämmung
+  if (path.startsWith('/leistungen/daemmung/')) {
+    const titles: Record<string, string> = {
+      '/leistungen/daemmung/aufsparrendaemmung/': 'Aufsparrendämmung in Hamburg anfragen',
+      '/leistungen/daemmung/zwischensparren/': 'Zwischensparrendämmung anfragen',
+      '/leistungen/daemmung/dachboden-daemmen/': 'Dachbodendämmung in Hamburg anfragen',
+    };
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-daemmung',
+      heading: titles[path] || 'Dachdämmung in Hamburg anfragen',
+      intro: `Nennen Sie kurz Dachfläche, derzeitigen Dämmzustand und ob Fördermittel geprüft werden sollen. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Dach (z. B. ungefähre Fläche, bisheriger Aufbau, Förderwunsch, Zeitraum)…',
+    };
+  }
+
+  // Spezifische Dachausbau-Leistungsseiten
+  if (path === '/leistungen/dachgauben/' || path === '/ratgeber/gauben/') {
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-gaube',
+      heading: 'Dachgaube in Hamburg anfragen',
+      intro: `Nennen Sie kurz Dachneigung, gewünschte Gaubenform oder Breite und die Raumnutzung. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Gaubenart, geplante Breite, Dachform, Zeitraum)…',
+    };
+  }
+  if (path === '/leistungen/dachaufstockung/') {
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-aufstockung',
+      heading: 'Dachaufstockung in Hamburg anfragen',
+      intro: `Nennen Sie kurz Gebäudetyp, Grundfläche des Bestandsgeschosses und gewünschte Nutzung. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Gebäude (z. B. Grundfläche, geplante Wohneinheiten, Planungsstand, Zeitraum)…',
+    };
+  }
+  if (path === '/leistungen/dachgeschossausbau/' || path === '/leistungen/dachausbau/dachbodenausbau/' || path === '/leistungen/dachausbau/dachanhebung/') {
+    const titles: Record<string, string> = {
+      '/leistungen/dachgeschossausbau/': 'Dachgeschossausbau in Hamburg anfragen',
+      '/leistungen/dachausbau/dachbodenausbau/': 'Dachbodenausbau in Hamburg anfragen',
+      '/leistungen/dachausbau/dachanhebung/': 'Dachanhebung in Hamburg anfragen',
+    };
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-dachgeschoss',
+      heading: titles[path] || 'Dachausbau in Hamburg anfragen',
+      intro: `Nennen Sie kurz Gebäudetyp, ungefähre Dachfläche und die geplante Nutzung. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Projekt (z. B. Dachfläche, Zugang/Treppe, geplante Räume, Zeitraum)…',
+    };
+  }
+  if (path === '/leistungen/dachausbau/dachfenstereinbau/' || path === '/leistungen/dachausbau/dachbalkonbau/' || path === '/leistungen/dachausbau/dachterrassenbau/') {
+    const titles: Record<string, string> = {
+      '/leistungen/dachausbau/dachfenstereinbau/': 'Dachfenster in Hamburg anfragen',
+      '/leistungen/dachausbau/dachbalkonbau/': 'Dachloggia in Hamburg anfragen',
+      '/leistungen/dachausbau/dachterrassenbau/': 'Dachterrasse in Hamburg anfragen',
+    };
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-dachfenster',
+      heading: titles[path] || 'Dachöffnung in Hamburg anfragen',
+      intro: `Nennen Sie kurz Anzahl oder Fläche, Dachform und den gewünschten Einbauzeitraum. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Austausch oder Neueinbau, ca. Maße/Anzahl, Zeitraum)…',
+    };
+  }
+  if (path === '/leistungen/innenausbau/') {
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: 'eigentuemer-innenausbau',
+      heading: 'Innenausbau im Dachgeschoss anfragen',
+      intro: `Nennen Sie kurz Ausbaufläche, benötigte Gewerke (Trockenbau, Bad, Boden) und den Zustand des Dachs. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Vorhaben (z. B. Fläche, gewünschte Räume/Bad, aktueller Zustand, Zeitraum)…',
+    };
+  }
+  if (path === '/ratgeber/denkmalschutz/') {
+    return {
+      primaryGroup: 'sonstiges',
+      defaultProjectType: 'denkmal',
+      heading: 'Ausbau im Denkmal unverbindlich anfragen',
+      intro: `Nennen Sie kurz Denkmalstatus, geplante Änderungen am Dach und den Bezirk. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Gebäude (z. B. Einzeldenkmal/Ensemble, geplante Maßnahmen, Zeitraum)…',
+    };
+  }
+  if (path === '/kontakt/') {
+    return {
+      primaryGroup: 'dach',
+      defaultProjectType: '',
+      heading: 'Projekt in Hamburg unverbindlich anfragen',
+      intro: `Nennen Sie kurz Gewerk, ungefähre Maße und den Hamburger Bezirk. ${defaultPromise}`,
+      placeholder: 'Beschreiben Sie kurz Ihr Projekt (z. B. Gewerk, ungefähre Maße, geplante Nutzung, Zeitraum)…',
+    };
+  }
+
+  // Startseite, Rechner, Kosten, Genehmigung, Bezirke, Ratgeber, Glossar
+  const headingLabels: Record<string, string> = {
+    eigentuemer: 'Ihren Dachausbau in Hamburg unverbindlich anfragen',
+    investor: 'Ihr Investment-Projekt in Hamburg besprechen',
+    default: path === '/' ? 'Dachausbau in Hamburg anfragen' : 'Kostenlose Beratung anfordern',
+  };
+  return {
+    primaryGroup: 'dach',
+    defaultProjectType: '',
+    heading: headingLabels[formVariant] || headingLabels.default,
+    intro: `Nennen Sie kurz Gebäudetyp, ungefähre Fläche und geplante Nutzung. ${defaultPromise}`,
+    placeholder: 'Beschreiben Sie kurz Ihr Projekt (z. B. Dachfläche, geplante Nutzung, Zeitraum)…',
+  };
+}
+
+const ctx = resolveContext(rawPath, variant);
+
+const groupOrder: GroupKey[] = [
+  ctx.primaryGroup,
+  ...(['dach', 'balkon', 'fassade', 'holzbau', 'sonstiges'] as GroupKey[]).filter(k => k !== ctx.primaryGroup),
+];
+
+const hamburgDistricts = [
+  'Hamburg-Mitte',
+  'Altona',
+  'Eimsbüttel',
+  'Hamburg-Nord (Winterhude, Eppendorf, Uhlenhorst)',
+  'Wandsbek',
+  'Bergedorf',
+  'Harburg',
+  'Hamburg-Umland (Stormarn, Pinneberg, Harburg-Umland)',
+  'Andere Region',
+];
+
+const ctaLabels = {
+  eigentuemer: 'Kostenlose Erstberatung anfragen',
+  investor: 'Projekt besprechen – kostenlose Beratung',
+  default: 'Unverbindliches Angebot anfordern',
+};
+const cta = ctaLabels[variant] || ctaLabels.default;
+---
+
+<section id="kontakt-formular" class="bg-primary text-white rounded-2xl p-5 lg:p-6">
+  <h2 class="text-lg lg:text-xl font-bold mb-1">{ctx.heading}</h2>
+  <p class="text-white/70 mb-5 text-xs">
+    {ctx.intro}
+  </p>
+
+  <form
+    action="/api/lead"
+    method="POST"
+    id="projektanfrage"
+    class="space-y-3"
+  >
+    <!-- Hidden Fields (Worker-Kontext) -->
+    <input type="hidden" name="service" value={service} />
+    <input type="hidden" name="city" value="Hamburg" />
+    <input type="hidden" name="source" value={source} />
+    <input type="hidden" name="domain" value="dachgeschossausbauhamburg.de" />
+    <input type="hidden" name="redirect" value="/danke/" />
+    <input type="hidden" name="variant" value={variant} />
+    <input type="hidden" name="reply_to" id="reply_to" value="" />
+    <!-- Honeypot (Spamschutz) -->
+    <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true" />
+
+    <!-- Name -->
+    <div>
+      <label for="name" class="block text-xs font-medium mb-1">Name *</label>
+      <input
+        type="text" id="name" name="name" required
+        placeholder="Max Mustermann"
+        class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary"
+      />
+    </div>
+
+    <!-- Email -->
+    <div>
+      <label for="email" class="block text-xs font-medium mb-1">E-Mail *</label>
+      <input
+        type="email" id="email" name="email" required
+        placeholder="ihre@email.de"
+        class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary"
+      />
+    </div>
+
+    <!-- Telefon -->
+    <div>
+      <label for="phone" class="block text-xs font-medium mb-1">Telefon *</label>
+      <input
+        type="tel" id="phone" name="phone" required
+        placeholder="+49 40 12345678"
+        class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary"
+      />
+    </div>
+
+    {showExtraFields && (
+      <>
+        <!-- Projekttyp -->
+        <div>
+          <label for="project_type" class="block text-xs font-medium mb-1">Projekttyp *</label>
+          <select
+            id="project_type" name="project_type" required
+            class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary"
+          >
+            <option value="" selected={ctx.defaultProjectType === ''} class="bg-primary text-white">Bitte wählen…</option>
+            {groupOrder.map(gKey => (
+              <optgroup label={optionGroups[gKey].label} class="bg-white text-text-primary font-semibold">
+                {optionGroups[gKey].options.map(p => (
+                  <option
+                    value={p.value}
+                    selected={p.value === ctx.defaultProjectType}
+                    class="bg-white text-text-primary font-normal"
+                  >
+                    {p.label}
+                  </option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
+        </div>
+
+        <!-- Standort -->
+        <div>
+          <label for="district" class="block text-xs font-medium mb-1">Hamburger Bezirk / Region</label>
+          <select
+            id="district" name="district"
+            class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary"
+          >
+            <option value="" class="bg-primary text-white">Bitte wählen…</option>
+            {hamburgDistricts.map(d => <option value={d} class="bg-white text-text-primary">{d}</option>)}
+          </select>
+        </div>
+      </>
+    )}
+
+    <!-- Nachricht -->
+    <div>
+      <label for="message" class="block text-xs font-medium mb-1">Ihre Nachricht</label>
+      <textarea
+        id="message" name="message" rows="2"
+        placeholder={ctx.placeholder}
+        class="w-full bg-white/10 border border-white/20 rounded-lg px-3 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-secondary/50 focus:border-secondary resize-none"
+      ></textarea>
+    </div>
+
+    <!-- Datenschutz -->
+    <p class="text-xs text-white/50">
+      Mit dem Absenden stimmen Sie unserer
+      <a href="/datenschutz" class="underline hover:text-white/70">Datenschutzerklärung</a> zu.
+    </p>
+
+    <!-- Submit -->
+    <button
+      type="submit"
+      class="cta-primary w-full text-sm"
+      id="form-submit"
+    >
+      <span id="btn-text">{cta}</span>
+      <span id="btn-loading" class="hidden items-center gap-2">
+        <svg class="animate-spin h-5 w-5" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+        </svg>
+        Wird gesendet…
+      </span>
+    </button>
+
+    <!-- Success -->
+    <div id="form-success" class="hidden text-center py-6">
+      <svg class="w-12 h-12 text-secondary mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+      </svg>
+      <p class="font-semibold text-lg">Danke für Ihre Anfrage!</p>
+      <p class="text-white/70 text-sm mt-2">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+    </div>
+
+    <!-- Error -->
+    <div id="form-error" class="hidden text-center py-4 text-sm text-red-300">
+      Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt.
+    </div>
+  </form>
+</section>
+
+<script>
+  const form = document.getElementById('projektanfrage') as HTMLFormElement | null;
+  const submitBtn = document.getElementById('form-submit') as HTMLButtonElement | null;
+  const btnText = document.getElementById('btn-text') as HTMLElement | null;
+  const btnLoading = document.getElementById('btn-loading') as HTMLElement | null;
+  const successEl = document.getElementById('form-success') as HTMLElement | null;
+  const errorEl = document.getElementById('form-error') as HTMLElement | null;
+
+  if (form && submitBtn && btnText && btnLoading && successEl && errorEl) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (submitBtn.disabled) return;
+      btnText.classList.add('hidden');
+      btnLoading.classList.remove('hidden');
+      btnLoading.classList.add('flex');
+      submitBtn.disabled = true;
+
+      // reply_to setzen
+      const emailInput = document.getElementById('email') as HTMLInputElement | null;
+      const replyToField = document.getElementById('reply_to') as HTMLInputElement | null;
+      if (emailInput && replyToField) {
+        replyToField.value = emailInput.value;
+      }
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          redirect: 'follow',
+        });
+
+        if (res.ok) {
+          // Worker schickt 303 → /danke/ (wenn redirect field gesetzt)
+          if (res.redirected) {
+            window.location.href = res.url;
+            return;
+          }
+          // Fallback: JSON {ok:true} → inline success
+          form.after(successEl);
+          form.classList.add('hidden');
+          successEl.classList.remove('hidden');
+          return;
+        }
+
+        // 4xx/5xx – versuche Fehlermeldung auszulesen
+        let detail = '';
+        try {
+          const data = await res.json();
+          detail = data?.error || '';
+        } catch { /* ignore */ }
+        throw new Error(detail || `HTTP ${res.status}`);
+      } catch (err) {
+        errorEl.classList.remove('hidden');
+        btnText.classList.remove('hidden');
+        btnLoading.classList.add('hidden');
+        submitBtn.disabled = false;
+        // eslint-disable-next-line no-console
+        console.error('[kontakt] submit failed', err);
+      }
+    });
+  }
+</script>

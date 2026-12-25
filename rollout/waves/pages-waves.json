@@ -1,0 +1,436 @@
+{
+  "1": {
+    "meta": {},
+    "sections": {
+      "/ratgeber/foerdermittel/": {
+        "id": "jahreswechsel-2027",
+        "heading": "Förderkonditionen zum Jahreswechsel 2026/2027 prüfen",
+        "paragraphs": [
+          "Förderrichtlinien, förderfähige Höchstbeträge und Fördersätze bei IFB Hamburg, BAFA und KfW können sich zum Jahreswechsel oder bei neuen Haushaltsbeschlüssen ändern. Die Rechenbeispiele auf dieser Website bilden den Stand Ende 2026 ab und ersetzen keine tagesaktuelle Förderprüfung.",
+          "Vor einer Auftragsvergabe sollte die Energieeffizienz-Expertin oder der Energieeffizienz-Experte den jeweils gültigen Programmstand für 2027 schriftlich bestätigen und die Reihenfolge von Antrag, Vertrag und Baubeginn festlegen."
+        ],
+        "references": [
+          { "href": "/foerderrechner/", "label": "Förderrechner mit eigenen Werten prüfen" },
+          { "href": "/faq/", "label": "Häufige Fragen zum Dachausbau" }
+        ]
+      }
+    }
+  },
+  "3": {
+    "meta": {},
+    "sections": {
+      "/leistungen/dachgeschossausbau/": {
+        "id": "kostenrahmen-hamburg",
+        "heading": "Kostenorientierung und Hamburger Rahmenbedingungen",
+        "paragraphs": [
+          "Die Kosten eines Dachgeschossausbaus in Hamburg richten sich vor allem nach dem Zustand des Dachstuhls, dem Aufwand für Treppe und Leitungswege sowie der Frage, ob Dachöffnungen oder ein neues Bad entstehen. Die folgenden Werte sind unverbindliche Orientierungsrahmen für typische Ausbaustufen im Bestand und ersetzen kein objektbezogenes Angebot.",
+          "In Hamburg spielen bei Bestandsgebäuden der Gründerzeit und der Nachkriegszeit häufig die Tragfähigkeit älterer Holzbalkendecken, der zweite Rettungsweg nach Hamburgischer Bauordnung (HBauO) sowie Erhaltungsverordnungen in einzelnen Stadtteilen eine entscheidende Rolle. Schnittstellen zu Tragwerksplanung, Bauvorlage, Elektro und Sanitär werden im Angebot klar von den Zimmerei- und Trockenbauarbeiten getrennt."
+        ],
+        "table": {
+          "columns": ["Ausbaustufe (Beispiel)", "Orientierungsrahmen (ca. €/m² Bodenfläche)", "Typische Kostentreiber"],
+          "rows": [
+            ["Einfacher Ausbau im Bestand (ohne Dachänderung, ohne Bad)", "1.100 – 1.600 €/m²", "Trockenbau, Dämmung, Bodenaufbau, vorhandene Treppe"],
+            ["Wohnraumausbau mit Gaube oder Dachfenstern und neuem Bad", "1.600 – 2.300 €/m²", "Treppenöffnung, Gaubenbau, Sanitär-/Abwasserstränge, Gerüst"],
+            ["Eigenständige Dachwohnung mit separatem Zugang", "2.200 – 3.000+ €/m²", "Brandschutz zum Treppenraum, neue Zähler, Statik und Bauantrag"]
+          ]
+        },
+        "references": [
+          { "href": "/kosten/", "label": "Angebotsvergleich und Beispielrechnung für 60 m²" },
+          { "href": "/rechner/#kosten", "label": "Eigenes Ausbaubudget berechnen" },
+          { "href": "/genehmigung/", "label": "Genehmigung nach HBauO klären" },
+          { "href": "/faq/", "label": "45 häufige Fragen zum Dachausbau" }
+        ]
+      },
+      "/leistungen/dachgauben/": {
+        "id": "kosten-hamburg-gaube",
+        "heading": "Kostenrahmen und Anforderungen für Gauben in Hamburg",
+        "paragraphs": [
+          "Für den Preisvergleich zählt, ob das Angebot lediglich den vorgefertigten Gaubenkörper abdeckt oder den kompletten Einbau samt Dachöffnung, Sparrenwechsel, Gerüst, Verblechung, Dämmung und Innenlaibung. Die folgende Übersicht nennt unverbindliche Orientierungsrahmen pro Gaube bei üblichen Einzelgauben im Bestand.",
+          "In Hamburg sind für Planung und Ausführung neben der HBauO und möglichen Bebauungsplänen oder Erhaltungsverordnungen auch die norddeutschen Wind- und Schlagregenbelastungen (Windlastzone 3/4) maßgeblich. Dichte Anschlüsse an Wangen, Kehle und Fensterbänken sowie eine frühe Klärung der Kran- oder Gerüststellung in engen Wohnstraßen verhindern Nachträge auf der Baustelle."
+        ],
+        "table": {
+          "columns": ["Leistungsumfang (Beispiel)", "Orientierungsrahmen (ca. € je Gaube)", "Abgrenzung im Angebot"],
+          "rows": [
+            ["Rohbau-Einbau (Ausschnitt, Wechsel, Gaubenkonstruktion wetterdicht)", "9.000 – 16.000 €", "Ohne Innenbekleidung, Maler und oft ohne Bauantrag/Statik"],
+            ["Kompletteinbau inkl. Fenster, Dämmung, Klempnerarbeit und Innenlaibung", "15.000 – 26.000+ €", "Abhängig von Gaubenbreite, Gaubenform, Gerüst und Dachdeckung"]
+          ]
+        },
+        "references": [
+          { "href": "/ratgeber/gauben/", "label": "Vier Gaubenformen im Vergleich" },
+          { "href": "/kosten/", "label": "Gerüst- und Angebotspositionen vergleichen" },
+          { "href": "/genehmigung/", "label": "Prüfen, ob die Gaube genehmigungspflichtig ist" }
+        ]
+      },
+      "/leistungen/dachaufstockung/": {
+        "id": "hamburg-aufstockung-kosten",
+        "heading": "Hamburger Bauvorgaben, PV-Pflicht und Kostenorientierung",
+        "paragraphs": [
+          "Eine Dachaufstockung greift in Kubatur, Gebäudehöhe und Lastabtragung ein und erfordert in Hamburg regelmäßig ein Genehmigungsverfahren nach HBauO. Geprüft werden unter anderem Bebauungsplan, Abstandsflächen, Staffelgeschoss-Regelungen, Brandschutz der Gebäudeklasse sowie die Tragfähigkeit der bestehenden Wände und Fundamente. Bei einem neuen Dachaufbau ist in Hamburg zudem die Photovoltaikpflicht nach dem Hamburgischen Klimaschutzgesetz (HmbKliSchG) frühzeitig einzuplanen.",
+          "Durch vorgefertigte Elemente im Holzrahmenbau bleibt die Rohbauzeit auf der Baustelle kurz, was besonders bei bewohnten Hamburger Bestandsgebäuden wichtig ist. Die genannten Spannen sind unverbindliche Orientierungsrahmen für typische Projekte und hängen stark von Statik, Erschließung und Ausbaustandard ab."
+        ],
+        "table": {
+          "columns": ["Umfang der Aufstockung (Beispiel)", "Orientierungsrahmen (ca. €/m² Fläche)", "Wichtige Einflussfaktoren"],
+          "rows": [
+            ["Erweiterter Rohbau im Holzrahmenbau (wetterdichte Hülle)", "1.400 – 2.100 €/m²", "Rückbau Altdach, Tragwerksverstärkung, Kranstellung, Dachdeckung"],
+            ["Schlüsselfertiger Ausbau der neuen Etage", "2.600 – 3.800+ €/m²", "Treppenverlängerung, Haustechnik, Bäder, Brandschutz, Baunebenkosten"]
+          ]
+        },
+        "references": [
+          { "href": "/genehmigung/", "label": "Genehmigungsweg in Hamburg prüfen" },
+          { "href": "/kosten/", "label": "Kostenpositionen im Angebot vergleichen" },
+          { "href": "/rechner/#kosten", "label": "Budget im Kostenrechner überschlagen" }
+        ]
+      }
+    }
+  },
+  "4": {
+    "meta": {
+      "/kosten/": {
+        "description": "Was kostet ein Dachgeschossausbau in Hamburg? Angebotspositionen, Gerüstkosten, Ausbaustufen und Rechenbeispiele transparent vergleichen."
+      },
+      "/leistungen/daemmung/": {
+        "description": "Dachschrägen oder oberste Geschossdecke dämmen? Verfahren, Luftdichtheit und Hamburger Förderwege für Ihren Dachaufbau im Vergleich."
+      }
+    },
+    "sections": {
+      "/leistungen/daemmung/": {
+        "id": "kosten-foerderung-hamburg",
+        "heading": "Kostenorientierung und Förderwege in Hamburg",
+        "paragraphs": [
+          "Die Kosten einer Dachdämmung hängen davon ab, ob die Dachfläche von innen, von außen im Zuge einer Neueindeckung oder als oberste Geschossdecke gedämmt wird. Die folgenden Werte dienen als unverbindliche Orientierung je Quadratmeter gedämmter Fläche (ohne eventuelle Zusatzarbeiten an Dachstuhl oder Fenstern).",
+          "Für Hamburger Bestandsgebäude kommen bei energetischen Einzelmaßnahmen Zuschüsse über BAFA (BEG EM) sowie Programme der IFB Hamburg (Wärmeschutz im Gebäudebestand) infrage — entscheidend ist jedoch, ob ein bereits beheiztes Dach saniert oder neuer Wohnraum geschaffen wird. Die technische Förderfähigkeit sollte vor Auftragserteilung mit einer Energieberatung geklärt werden."
+        ],
+        "table": {
+          "columns": ["Dämmverfahren", "Orientierungsrahmen (ca. €/m²)", "Eingriff & Förderhinweis"],
+          "rows": [
+            ["Oberste Geschossdecke dämmen", "50 – 110 €/m²", "Geringer Eingriff bei kaltem Speicher; ggf. begehbarer Belag extra"],
+            ["Zwischensparrendämmung inkl. Luftdichtheitsebene", "90 – 170 €/m²", "Arbeiten von innen; bei geringer Sparrentiefe oft mit Untersparrenlage"],
+            ["Aufsparrendämmung (bei Neueindeckung)", "180 – 320 €/m²", "Wärmebrückenarmer Aufbau von außen; Gerüst und Deckung mitrechnen"]
+          ]
+        },
+        "references": [
+          { "href": "/foerderrechner/", "label": "IFB Hamburg, BAFA & KfW im Förderrechner vergleichen" },
+          { "href": "/ratgeber/foerdermittel/", "label": "Förderbedingungen und Unterlagen prüfen" },
+          { "href": "/rechner/#u-wert", "label": "Zwei Dämmschichten im U-Wert-Rechner vergleichen" },
+          { "href": "/glossar/", "label": "Fachbegriffe zur Dachdämmung im Glossar" }
+        ]
+      },
+      "/leistungen/instandsetzung/dachsanierung/": {
+        "id": "kostenrahmen-dachsanierung",
+        "heading": "Kostenrahmen und Ablauf einer Dachsanierung in Hamburg",
+        "paragraphs": [
+          "Bei einer Dachsanierung unterscheiden sich reine Reparaturen einzelner Anschlüsse erheblich von einer kompletten Neueindeckung mit Dämmung. Die folgende Tabelle gibt einen unverbindlichen Orientierungsrahmen je Quadratmeter Dachfläche, damit Angebote mit unterschiedlichem Leistungsumfang sauber verglichen werden können.",
+          "In Hamburg sind neben der bereits genannten Photovoltaikpflicht bei wesentlichen Dachumbauten auch die Anforderungen an Windsogsicherung und Schlagregendichtheit (Windlastzone 3/4) sowie Entsorgungsnachweise für alte Dachbaustoffe in die Kalkulation einzubeziehen."
+        ],
+        "table": {
+          "columns": ["Sanierungsumfang (Beispiel)", "Orientierungsrahmen (ca. €/m² Dachfläche)", "Typische Zusatzpositionen"],
+          "rows": [
+            ["Örtliche Reparatur / Anschluss- und Kehlenerneuerung", "nach Befund (pauschal / Regie)", "Zugang, Prüfung der Unterdeckung, Austausch einzelner Hölzer"],
+            ["Neueindeckung inkl. Unterdeckbahn und Lattung", "140 – 230 €/m²", "Gerüst, Rückbau und Entsorgung, Dachrinnen und Blechanschlüsse"],
+            ["Energetische Komplettsanierung inkl. Aufsparrendämmung", "260 – 420 €/m²", "Dachfenster, Sparrenausgleich, Energieberatung und PV-Vorbereitung"]
+          ]
+        },
+        "references": [
+          { "href": "/foerderrechner/", "label": "Förderwege für die Dachsanierung prüfen" },
+          { "href": "/faq/wie-lange-dauert-eine-dachsanierung-in-hamburg/", "label": "Typische Bauzeit einer Dachsanierung in Hamburg" },
+          { "href": "/kosten/", "label": "Gerüstkosten und Angebote vergleichen" }
+        ]
+      },
+      "/leistungen/innenausbau/": {
+        "id": "hamburg-innenausbau-kosten",
+        "heading": "Kostenorientierung und Bestandsschnittstellen in Hamburg",
+        "paragraphs": [
+          "Im Hamburger Altbaubestand — etwa bei Gründerzeit-Mehrfamilienhäusern oder älteren Reihenhäusern — bestimmen oft unebene Holzbalkendecken, vorhandene Fallstränge und Anforderungen an den Trittschallschutz zur Wohnung darunter den tatsächlichen Ausbauaufwand. Eine frühe Abstimmung zwischen Trockenbau, Sanitär, Heizung und Elektro verhindert nachträgliche Öffnungen bereits geschlossener Wände.",
+          "Die genannten Spannen bieten einen unverbindlichen Orientierungsrahmen je Quadratmeter Ausbaufläche für den reinen Innenausbau bei bereits dichter und zugänglicher Dachhülle."
+        ],
+        "table": {
+          "columns": ["Ausbaustufe im Innenraum (Beispiel)", "Orientierungsrahmen (ca. €/m²)", "Enthaltene Schwerpunkte"],
+          "rows": [
+            ["Trockenbau-Ausbau (Wände, Schrägen, Bodenausgleich)", "550 – 950 €/m²", "Ständerwände, Beplankung, Spachtelung (Q2/Q3), Trockenestrich"],
+            ["Kompletter Innenausbau inkl. Bad, Elektro, Heizung und Böden", "1.100 – 1.800 €/m²", "Koordination der Haustechnik-Gewerke, Abdichtung im Bad, Türen"]
+          ]
+        },
+        "references": [
+          { "href": "/kosten/", "label": "Kostenpositionen beim Dachausbau vergleichen" },
+          { "href": "/ratgeber/schallschutz/", "label": "Schallschutz bei Holzbalkendecken planen" },
+          { "href": "/rechner/#kosten", "label": "Eigenes Budget berechnen" }
+        ]
+      }
+    }
+  },
+  "5": {
+    "meta": {},
+    "sections": {
+      "/leistungen/dachausbau/dachfenstereinbau/": {
+        "id": "kosten-hamburg-dachfenster",
+        "heading": "Kostenrahmen und norddeutsche Anforderungen an Dachfenster",
+        "paragraphs": [
+          "Ein 1:1-Austausch im vorhandenen Dachöffnungsmaß ist deutlich schneller und günstiger als ein Neueinbau mit Sparrenwechsel, neuer Innenlaibung und Anpassung der Luftdichtheitsebene. Die Tabelle nennt unverbindliche Orientierungsrahmen pro Fenster inklusive fachgerechtem Anschluss.",
+          "In Hamburg lohnt sich neben der Wärmeschutzverglasung ein genauer Blick auf Schlagregensicherheit der Eindeckrahmen sowie auf außenliegenden Sonnenschutz (Rollladen oder Markise), um Aufheizung im Sommer zu begrenzen. Bei einem energetischen Fenstertausch im bewohnten Bestand können zudem Förderzuschüsse prüfenswert sein."
+        ],
+        "table": {
+          "columns": ["Einbaufall (Beispiel)", "Orientierungsrahmen (ca. € je Fenster)", "Wichtige Kostentreiber"],
+          "rows": [
+            ["1:1-Austausch im vorhandenen Ausschnitt", "1.400 – 2.600 €", "Fenstergröße, Verglasung, Anschluss an Dampfbremse, Außenrollladen"],
+            ["Neueinbau mit Dachöffnung, Wechsel und neuer Laibung", "2.500 – 4.500+ €", "Eingriff in Sparrenlage, Dämmanschluss, Innenfutter, Gerüst/Absturzsicherung"]
+          ]
+        },
+        "references": [
+          { "href": "/ratgeber/hitzeschutz/", "label": "Sommerlicher Hitzeschutz und Außenverschattung" },
+          { "href": "/foerderrechner/", "label": "Förderfähigkeit beim Fenstertausch prüfen" },
+          { "href": "/kosten/", "label": "Angebote für Dacharbeiten vergleichen" }
+        ]
+      },
+      "/leistungen/dachstuhl/kniestockerhöhung/": {
+        "id": "kosten-hamburg-kniestock",
+        "heading": "Hamburger Bauprüfung und Kostenorientierung bei der Kniestockerhöhung",
+        "paragraphs": [
+          "Eine Kniestockerhöhung verändert Traufhöhe und Gebäudekubatur. In Hamburg ist deshalb vorab zu klären, ob Bebauungsplan, Abstandsflächen nach HBauO oder städtebauliche Erhaltungsverordnungen die zusätzliche Höhe zulassen. Ein statischer Nachweis für den neuen Wandaufbau, Ringanker und Dachanschluss gehört regelmäßig zu den ersten Planungsschritten.",
+          "Da das Dach für die Maßnahme geöffnet oder angehoben werden muss, fallen die Kosten deutlich höher aus als bei einem reinen Innenausbau. Die genannten Werte sind unverbindliche Orientierungsrahmen für ein typisches Einfamilienhaus und hängen stark davon ab, ob der vorhandene Dachstuhl erhalten bleibt oder neu errichtet wird."
+        ],
+        "table": {
+          "columns": ["Ausführungsvariante (Beispiel)", "Orientierungsrahmen (ca. € gesamt)", "Hauptkostentreiber"],
+          "rows": [
+            ["Dachanhebung mit Erhalt des Dachstuhls und neuem Kniestock", "35.000 – 65.000 €", "Kran-/Hubtechnik, Ringanker, neue Anschlüsse an Traufe und Giebel, Gerüst"],
+            ["Kniestockerhöhung mit neuem Dachstuhl und neuer Dacheindeckung", "65.000 – 115.000+ €", "Rückbau Altdach, neuer Abbund, Dämmung, ggf. PV-Pflicht nach HmbKliSchG"]
+          ]
+        },
+        "references": [
+          { "href": "/genehmigung/", "label": "Genehmigungsbedarf in Hamburg prüfen" },
+          { "href": "/ratgeber/kniestock/", "label": "Stehhöhe und Möblierung unter der Schräge berechnen" },
+          { "href": "/rechner/#kniestock", "label": "Wandabstand im Kniestock-Rechner ermitteln" },
+          { "href": "/kosten/", "label": "Angebotspositionen vergleichen" }
+        ]
+      },
+      "/leistungen/dachstuhl/dachstuhlbau/": {
+        "id": "dachstuhl-hamburg-vergleich",
+        "heading": "Dachstuhlformen im Vergleich und Vorgaben in Hamburg",
+        "paragraphs": [
+          "Die Wahl zwischen Sparrendach, Kehlbalkendach und Pfettendach bestimmt unmittelbar, wie frei sich der spätere Dachraum ohne Zwischenstützen einteilen lässt. Bei einem neuen Dachstuhl in Hamburg werden Windlastzone 3/4, geplante Gauben oder Dachfenster sowie die Vorbereitung für Photovoltaik (HmbKliSchG) direkt in die Tragwerksplanung und den Abbund aufgenommen."
+        ],
+        "table": {
+          "columns": ["Dachstuhltyp", "Typische Eigenschaft im Innenraum", "Wichtige Planungsfrage"],
+          "rows": [
+            ["Sparrendach", "Meist ohne Mittelstützen bei moderaten Spannweiten", "Horizontalschub am Sparrenfuß und Kniestockhöhe klären"],
+            ["Kehlbalkendach", "Zusätzliche Aussteifung auf Ebene der Kehlbalken", "Lichte Raumhöhe unter den Kehlbalken festlegen"],
+            ["Pfettendach", "Geeignet für größere Spannweiten, Gauben und Dachöffnungen", "Lage möglicher Stützen früh im Grundriss abstimmen"]
+          ]
+        },
+        "references": [
+          { "href": "/kosten/", "label": "Kostenpositionen beim Dachausbau vergleichen" },
+          { "href": "/genehmigung/", "label": "Genehmigungsbedarf für neuen Dachstuhl klären" }
+        ]
+      },
+      "/leistungen/dachstuhl/dachstuhlsanierung/": {
+        "id": "befund-hamburg-dachstuhl",
+        "heading": "Typische Schadensbilder im Hamburger Bestand und Maßnahmen",
+        "paragraphs": [
+          "Bei älteren Hamburger Satteldächern treten Holzschäden besonders häufig an schlecht belüfteten Traufpunkten, undichten Kehlen, Schornsteinanschlüssen oder historischen Gaubenwangen auf. Vor dem Angebot wird zwischen örtlichem Erhalt (Anlaschen/Teilersatz) und dem Austausch ganzer Hölzer unterschieden — bei statisch relevanten Eingriffen in Abstimmung mit der Tragwerksplanung."
+        ],
+        "table": {
+          "columns": ["Befund am Tragwerk", "Mögliche Zimmereimaßnahme", "Voraussetzung vor Beginn"],
+          "rows": [
+            ["Örtliche Feuchte am Sparrenfuß oder Traufbereich", "Gesundschneiden und fachgerechtes Anlaschen / Anschäften", "Ursache der Undichtigkeit beseitigen, Auflager prüfen"],
+            ["Durchfeuchtete oder geschwächte Pfette", "Abstützen, Verstärken oder Austausch des betroffenen Abschnitts", "Statische Prüfung der Lastabtragung und Abfangung"],
+            ["Großflächiger Befall oder starke Verformung", "Abschnittsweise Erneuerung bis zum Teilneubau des Dachstuhls", "Umfassende Holzschutz- und Tragwerksbeurteilung"]
+          ]
+        },
+        "references": [
+          { "href": "/leistungen/instandsetzung/dachsanierung/", "label": "Dachsanierung mit Dämmung kombinieren" },
+          { "href": "/leistungen/dachstuhl/dachstuhlverstärkung/", "label": "Dachstuhl für Umbauten verstärken" }
+        ]
+      },
+      "/leistungen/dachstuhl/dachstuhlverstärkung/": {
+        "id": "verstaerkung-hamburg-ueberblick",
+        "heading": "Anlässe für eine Dachstuhlverstärkung in Hamburg",
+        "paragraphs": [
+          "Eine Verstärkung wird im Hamburger Bestand vor allem dann notwendig, wenn ein früher reiner Kaltdachboden zu Wohnraum ausgebaut wird, eine Gaube Sparren unterbricht oder zusätzliche Lasten durch Dämmung, Innenbekleidung und Photovoltaikanlagen hinzukommen. Grundlage jeder Ausführung ist die statische Bemessung durch eine Tragwerksplanerin oder einen Tragwerksplaner."
+        ],
+        "table": {
+          "columns": ["Umbauanlass", "Typische Maßnahme am Holztragwerk", "Auswirkung auf den Raum"],
+          "rows": [
+            ["Einbau einer Gaube oder eines großen Dachfensters", "Wechselkonstruktion und Verstärkung der Nachbarsparren", "Kaum Flächenverlust, saubere Laibung planbar"],
+            ["Zusätzliche Dachlast (Dämmung, schwere Deckung, PV)", "Seitliches Aufdoppeln oder Aufsatteln vorhandener Sparren", "Bautiefe wächst nach innen oder außen; Raumhöhe prüfen"],
+            ["Entfernen einer störenden Stütze im Grundriss", "Einbau eines tragfähigen Unterzugs oder Abfangträgers", "Durchgangshöhe unter dem neuen Träger beachten"]
+          ]
+        },
+        "references": [
+          { "href": "/leistungen/dachgauben/", "label": "Dachgaube planen und einbauen lassen" },
+          { "href": "/leistungen/dachstuhl/", "label": "Alle Arbeiten am Dachstuhl im Überblick" }
+        ]
+      }
+    }
+  },
+  "6": {
+    "meta": {
+      "/genehmigung/": {
+        "description": "Wann braucht ein Dachausbau in Hamburg eine Baugenehmigung? HBauO-Verfahren, Freistellung, Bauakte und digitalen Bauantrag Schritt für Schritt klären."
+      },
+      "/ratgeber/denkmalschutz/": {
+        "description": "Dachausbau im Hamburger Denkmal: Zuständigkeit des Denkmalschutzamtes, erhaltenswerte Bauteile, Gauben und Dachfenster frühzeitig abstimmen."
+      },
+      "/ratgeber/vermieter/": {
+        "description": "Dachausbau im vermieteten Mehrfamilienhaus in Hamburg: Leitungswege, Treppenhaus, Ersatzflächen und Abstimmung im bewohnten Bestand planen."
+      }
+    },
+    "sections": {
+      "/genehmigung/": {
+        "id": "verfahrensmatrix-hamburg",
+        "heading": "Entscheidungsmatrix: Welcher Weg gilt in Hamburg?",
+        "paragraphs": [
+          "Die folgende Übersicht hilft bei der ersten Einordnung, welches Verfahren nach der Hamburgischen Bauordnung (HBauO) voraussichtlich greift. Maßgeblich für die verbindliche Einstufung bleiben immer der genehmigte Bestand laut Bauakte und die Festsetzungen für das konkrete Grundstück."
+        ],
+        "table": {
+          "columns": ["Geplantes Vorhaben", "Typischer Prüfweg in Hamburg", "Erste benötigte Unterlagen"],
+          "rows": [
+            ["Speicher als unbeheizter Stauraum (ohne Nutzungsänderung)", "Meist verfahrensfrei, sofern Tragwerk und Brandschutz unverändert bleiben", "Bestandsaufnahme, Prüfung Tragfähigkeit der Decke"],
+            ["Renovierung eines bereits genehmigten Dachzimmers", "In der Regel verfahrensfrei bei gleichbleibender Nutzung und Kubatur", "Genehmigter Grundriss / alter Baubescheid aus der Bauakte"],
+            ["Neue Dachwohnung oder Umnutzung vom Speicher zum Wohnraum", "Genehmigungs- oder Freistellungsverfahren nach HBauO (Nutzungsänderung)", "Bauakte, Grundriss/Schnitt, Nachweis Rettungsweg & Brandschutz"],
+            ["Dachgaube, Kniestockerhöhung oder Dachaufstockung", "Regelmäßig bauantragspflichtig (Kubatur, Abstandsflächen, B-Plan)", "Lageplan, Ansichten, Statik/Standsicherheit, ggf. Erhaltungsprüfung"]
+          ]
+        },
+        "references": [
+          { "href": "/bezirke/", "label": "Zuständige Hamburger Bauprüfung finden" },
+          { "href": "/ratgeber/brandschutz/", "label": "Brandschutz und Rettungswege klären" },
+          { "href": "/glossar/hbauo/", "label": "Alte Hamburger Baubescheide und HBauO zuordnen" },
+          { "href": "/faq/", "label": "Häufige Fragen zum Genehmigungsverfahren" }
+        ]
+      },
+      "/bezirke/": {
+        "id": "bezirksaemter-uebersicht",
+        "heading": "Die sieben Hamburger Bezirke im Überblick",
+        "paragraphs": [
+          "In Hamburg liegt die Zuständigkeit für Bauberatung, Bauakteneinsicht und Bauanträge bei den Bauprüfabteilungen der sieben Bezirksämter (Ausnahmen gelten für einzelne Sondernutzungs- oder Entwicklungsgebiete). Unabhängig vom Bezirk erleichtern Flurstücksnummer, Adresse und ein kurzer Entwurf mit Schnitten die erste Auskunft."
+        ],
+        "table": {
+          "columns": ["Hamburger Bezirk", "Typische Bestandsfragen beim Dachausbau", "Sinnvoller erster Prüfschritt"],
+          "rows": [
+            ["Hamburg-Mitte", "Mehrfamilienhäuser, dichte Blockrandbebauung, teilweise soziale Erhaltungsverordnungen", "Bauakte prüfen und Erhaltungsgebiet klären"],
+            ["Altona", "Gründerzeit-Altbauten, Fachwerk-/Denkmalensembles, Elbvororte mit strengen B-Plänen", "Denkmalliste und Bebauungsplan vor Entwurf abgleichen"],
+            ["Eimsbüttel", "Hoher Altbaubestand mit Holzbalkendecken, Erhaltungsverordnungen, enge Hofflächen", "Rettungsweg, Statik und Baustellenlogistik früh prüfen"],
+            ["Hamburg-Nord", "Etagenhäuser und Stadthäuser (z. B. Eppendorf, Winterhude, Barmbek), oft Gestaltungsregeln", "Dachform-Vorgaben und zweiten Rettungsweg klären"],
+            ["Wandsbek", "Viele Einfamilien-, Doppel- und Reihenhäuser der Nachkriegszeit mit knappem Kniestock", "First-/Traufhöhe im B-Plan und Treppenlage prüfen"],
+            ["Bergedorf", "Siedlungshäuser, Reihenhäuser sowie historischer Altbaubestand mit Denkmalschutz", "Bauakte einsehen und Abstandsflächen klären"],
+            ["Harburg", "Gemischter Bestand aus Einfamilienhäusern, Geschosswohnungsbau und Hanglagen", "Grundstücksdaten, B-Plan und Statikbestand zusammenstellen"]
+          ]
+        },
+        "references": [
+          { "href": "/genehmigung/", "label": "Verfahrensweg nach HBauO einordnen" },
+          { "href": "/glossar/digitaler-bauantrag/", "label": "Digitalen Bauantrag in Hamburg vorbereiten" },
+          { "href": "/materialien/", "label": "Checkliste und Messblatt für die Besichtigung" }
+        ]
+      },
+      "/ratgeber/denkmalschutz/": {
+        "id": "pruefschritte-denkmal",
+        "heading": "Bauteile und typische Prüffragen im Hamburger Denkmal",
+        "paragraphs": [
+          "Bei Einzeldenkmälern und geschützten Ensembles in Hamburg — etwa in Teilen von Altona, Eimsbüttel, Hamburg-Nord oder Bergedorf — ist vor baulichen Veränderungen eine denkmalschutzrechtliche Genehmigung beim Denkmalschutzamt Hamburg erforderlich. Die Tabelle zeigt, welche Bauteile typischerweise im Fokus der Vorabstimmung stehen."
+        ],
+        "table": {
+          "columns": ["Bauteil / Maßnahme", "Typische Prüffrage im Denkmalschutz", "Hilfreiche Unterlagen für die Vorabstimmung"],
+          "rows": [
+            ["Dacheindeckung und Dachform", "Erhalt von Material, Farbe, Deckungsbild und First-/Traufkante", "Bestandsfotos der Straßen- und Hofseite, Musterziegel"],
+            ["Dachfenster und Gauben", "Lage (oft Hofseite statt Straßenseite), Format, Teilung und Einbauebene", "Ansichtszeichnung vorher/nachher in zwei Varianten"],
+            ["Wärmedämmung im Bestand", "Verträglichkeit mit historischem Gefüge, ggf. Innendämmung statt Außenaufbau", "Bauphysikalischer Feuchtenachweis, Schnittzeichnung"],
+            ["Historischer Dachstuhl", "Substanzerhaltende zimmermannsmäßige Reparatur vor Komplettaustausch", "Dokumentierter Holzbefund mit Lageplan der Schadstellen"]
+          ]
+        },
+        "references": [
+          { "href": "/genehmigung/", "label": "Genehmigungsverfahren nach HBauO einordnen" },
+          { "href": "/bezirke/", "label": "Zuständiges Hamburger Bezirksamt finden" }
+        ]
+      },
+      "/ratgeber/vermieter/": {
+        "id": "organisation-bestand-tabelle",
+        "heading": "Ablauf-Check für den Ausbau im bewohnten Hamburger Mehrfamilienhaus",
+        "paragraphs": [
+          "In vermieteten Hamburger Etagenhäusern entscheidet eine frühzeitige Organisation über Bauzeit, Nachbarschaftsfrieden und Kostenkontrolle. Die Übersicht bündelt die wichtigsten Klärungspunkte noch vor dem ersten Baustellentermin."
+        ],
+        "table": {
+          "columns": ["Organisationsbereich", "Typische Klärungsfrage im Bestand", "Sinnvoller Zeitpunkt"],
+          "rows": [
+            ["Treppenhaus & Baustellenlogistik", "Staubschutz, Schutz der Treppenstufen, Materialtransport über Außenaufzug statt Hausflur", "Vor der Ausschreibung und Angebotskalkulation"],
+            ["Leitungswege in Mietwohnungen", "Zugang zu Steigsträngen für Wasser, Abwasser, Heizung und Elektro abstimmen", "Früh in der Entwurfs- und Ausführungsplanung"],
+            ["Bisherige Dachboden-Abstellflächen", "Ersatzflächen im Keller oder Hof rechtzeitig klären und Räumungsfristen setzen", "Spätestens mit der schriftlichen Ankündigung"],
+            ["Lärm, Bauzeiten & Ansprechperson", "Verbindliche Arbeitszeiten, Aushänge bei lauten Phasen und feste Kontaktadresse", "Vor Baustellenstart laufend fortschreiben"]
+          ]
+        },
+        "references": [
+          { "href": "/fuer-investoren/", "label": "Wirtschaftlichkeit und Rendite für Investoren prüfen" },
+          { "href": "/rechner/#miete", "label": "Monatsmiete und Rendite im Rechner überschlagen" },
+          { "href": "/ratgeber/schallschutz/", "label": "Schallschutz zu darunterliegenden Wohnungen planen" }
+        ]
+      }
+    }
+  },
+  "7": {
+    "meta": {
+      "/leistungen/instandsetzung/holzbalkendecke-sanieren/": {
+        "title": "Holzbalkendecke sanieren Hamburg | Von oben oder unten?",
+        "description": "Schiefer Boden, Trittschall oder feuchte Balkenköpfe? Wir klären Ursache, Zugangsweg und Sanierungsaufbau für Altbaudecken in Hamburg."
+      },
+      "/leistungen/fassade/holzfassadensanierung/": {
+        "title": "Holzfassade sanieren Hamburg | Austauschen oder pflegen",
+        "description": "Vergrautes Holz oder tiefere Feuchteschäden? Prüfen Sie Schadensbild, Hinterlüftung und Reparaturumfang für Holzfassaden in Hamburg."
+      },
+      "/leistungen/holzbau/anbau-holzbauweise/": {
+        "title": "Anbau in Holzbauweise Hamburg | Übergang und Anschluss"
+      },
+      "/leistungen/fassade/fachwerksanierung/": {
+        "description": "Offene Fugen, feuchte Schwellen oder schadhafte Gefache? Befund, Musterfeld und Erhalt historischer Hölzer bei der Fachwerksanierung in Hamburg."
+      },
+      "/leistungen/holzbau/holzrahmenbau/": {
+        "description": "Vorgefertigte Holzrahmenwände für Hamburg: Lieferzustände, Leitungswege, Baustellenmaße und Schnittstellen vor der Montage sauber abgrenzen."
+      }
+    },
+    "sections": {
+      "/leistungen/": {
+        "id": "einsatzgebiet-hamburg",
+        "heading": "Einsatzgebiet Hamburg und klare Abgrenzung der Gewerke",
+        "paragraphs": [
+          "Alle aufgeführten Zimmerei-, Dachausbau- und Holzbauleistungen planen und koordinieren wir für Bestandsgebäude und Neubauten in allen sieben Hamburger Bezirken sowie im direkten Hamburger Umland. Maßgeblich für Ausführung und Genehmigung sind die jeweils geltenden Hamburger Bauvorgaben (HBauO) und die norddeutschen Witterungs- und Windlastbedingungen.",
+          "Wenn Sie vor der Auswahl einer konkreten Einzelleistung zunächst Budget, Fördermöglichkeiten oder Genehmigungsfragen klären möchten, führen die folgenden Seiten direkt zur passenden Entscheidungshilfe."
+        ],
+        "references": [
+          { "href": "/kosten/", "label": "Kosten und Angebote vergleichen" },
+          { "href": "/rechner/", "label": "Ausbaukosten, Kniestock und U-Wert berechnen" },
+          { "href": "/genehmigung/", "label": "Genehmigung in Hamburg klären" },
+          { "href": "/faq/", "label": "45 häufige Fragen im Überblick" }
+        ]
+      },
+      "/leistungen/balkone/": {
+        "id": "hamburg-balkone-hinweis",
+        "heading": "Worauf es bei Außenkonstruktionen in Hamburg ankommt",
+        "paragraphs": [
+          "Carports, Holzbalkone, Vordächer und Terrassenüberdachungen stehen in Hamburg unter erhöhter Wind- und Schlagregenbelastung (Windlastzone 3/4). Entscheidend für eine dauerhafte Konstruktion sind konstruktiver Holzschutz, frostsichere Punktfundamente, sichere Wasserableitung sowie die frühzeitige Prüfung von Grenzabständen und Genehmigungspflichten nach HBauO."
+        ],
+        "references": [
+          { "href": "/genehmigung/", "label": "Genehmigungsfragen nach HBauO prüfen" },
+          { "href": "/bezirke/", "label": "Zuständige Bauprüfung in Hamburg finden" }
+        ]
+      },
+      "/leistungen/fassade/": {
+        "id": "hamburg-fassade-hinweis",
+        "heading": "Holzfassaden und Fachwerk im Hamburger Klima",
+        "paragraphs": [
+          "Die norddeutsche Witterung mit häufigem Schlagregen aus West- und Südwestrichtung stellt besondere Anforderungen an Hinterlüftung, Tropfkanten, Sockelabstand und Anschlüsse an Fensterbänken. Bei historischen Fachwerkhäusern oder Gebäuden in Hamburger Erhaltungsgebieten stimmen wir Profilierung und Materialwahl frühzeitig auf den Bestand ab."
+        ],
+        "references": [
+          { "href": "/ratgeber/denkmalschutz/", "label": "Hinweise für denkmalgeschützte Gebäude in Hamburg" },
+          { "href": "/leistungen/instandsetzung/dachueberstand/", "label": "Dachüberstand nach Fassadendämmung prüfen" }
+        ]
+      },
+      "/leistungen/holzbau/": {
+        "id": "hamburg-holzbau-hinweis",
+        "heading": "Vorfertigung und Baustellenlogistik in Hamburg",
+        "paragraphs": [
+          "Auf schmalen Hamburger Stadtgrundstücken oder in gewachsenen Wohngebieten bestimmen Zufahrtsbreite, Kranstandplatz und mögliche Lagerflächen maßgeblich den Ablauf. Durch passgenauen Abbund und Vorfertigung in der Werkstatt lassen sich Montagezeiten vor Ort deutlich verkürzen — vom Gartenbau bis zum Holzrahmenbau und Hallenbau."
+        ],
+        "references": [
+          { "href": "/holzbau-lexikon/", "label": "Holzverbindungen und Konstruktionen in 3D ansehen" },
+          { "href": "/kosten/", "label": "Angebotspositionen sauber vergleichen" }
+        ]
+      }
+    }
+  }
+}

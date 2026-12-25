@@ -1,0 +1,89 @@
+name: Organischer Content-Rollout (28 Einzelschritte)
+
+on:
+  schedule:
+    # Prüft stündlich zur Minute :17, ob in rollout/state.json der nächste Einzelschritt fällig ist.
+    # Pro Lauf wird maximal EIN Schritt mit eigenem, variierendem Zeitstempel (über 14 Tage) veröffentlicht.
+    # 09:xx UTC (= 10:xx MEZ) wird bewusst ausgespart, um Abstand zur täglichen 10-Uhr-Lexikon-Automatisierung zu halten.
+    - cron: '17 7,8,10,11,12,13,14,15,16,17,18,19 * * *'
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'Optional: Bestimmte Schritt-Nummer (1–28) sofort ausführen (leer = nächster fälliger Schritt)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Nur prüfen, nichts committen oder pushen'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: staged-content-rollout-master
+  cancel-in-progress: false
+
+jobs:
+  rollout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Aktuellen master auschecken
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 1
+
+      - name: Node.js einrichten
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Prüfen, ob der nächste Einzelschritt fällig ist
+        id: check
+        run: |
+          ARGS="--check"
+          if [ -n "${{ inputs.step }}" ]; then
+            ARGS="--check --step ${{ inputs.step }}"
+          fi
+          OUT=$(node rollout/apply-wave.mjs $ARGS)
+          echo "$OUT"
+          if echo "$OUT" | grep -q '^STEP_DUE='; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+            echo "step=$(echo "$OUT" | sed -n 's/^STEP_DUE=//p')" >> "$GITHUB_OUTPUT"
+            echo "msg=$(echo "$OUT" | sed -n 's/^STEP_COMMIT_MSG=//p')" >> "$GITHUB_OUTPUT"
+          else
+            echo "due=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Genau einen Einzelschritt anwenden
+        if: steps.check.outputs.due == 'true'
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node rollout/apply-wave.mjs --step "${{ steps.check.outputs.step }}" --dry-run
+          else
+            node rollout/apply-wave.mjs --step "${{ steps.check.outputs.step }}"
+          fi
+
+      - name: Build und Redaktionsprüfung ausführen
+        if: steps.check.outputs.due == 'true' && inputs.dry_run != true
+        run: |
+          npm ci
+          npm run build
+
+      - name: Einzelschritt auf master committen und pushen
+        if: steps.check.outputs.due == 'true' && inputs.dry_run != true
+        run: |
+          git config user.name "steffenbauer8312-dev"
+          git config user.email "steffenbauer8312@icloud.com"
+          git status --short
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen zum Committen."
+            exit 0
+          fi
+          git commit -m "${{ steps.check.outputs.msg }}"
+          git pull --rebase origin master
+          git push origin master

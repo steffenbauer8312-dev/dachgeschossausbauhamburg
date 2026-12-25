@@ -1,0 +1,258 @@
+{
+  "timezone": "Europe/Berlin",
+  "cadence": "randomized-single-file-over-14-days",
+  "steps": [
+    {
+      "id": 1,
+      "slug": "step-01-erklaervideo-alt-schema",
+      "releaseAfter": "2026-12-26T11:15:00+01:00",
+      "target": "src/components/Erklaervideo.astro",
+      "commitMessage": "Erklärvideos: beschreibende Alt-Texte und VideoObject-Schema ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 2,
+      "slug": "step-02-dachgeschossausbau-kosten-hamburg",
+      "releaseAfter": "2026-12-26T17:40:00+01:00",
+      "target": "/leistungen/dachgeschossausbau/",
+      "commitMessage": "Leistungsseite Dachgeschossausbau: Kostenrahmen und Hamburger Vorgaben ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 3,
+      "slug": "step-03-fachwahl-alt",
+      "releaseAfter": "2026-12-27T13:10:00+01:00",
+      "target": "src/components/Fachwahl.astro",
+      "commitMessage": "Holzbau-Lexikon Kacheln: aussagekräftige Alt-Texte ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 4,
+      "slug": "step-04-bezirke-tabelle",
+      "releaseAfter": "2026-12-27T19:05:00+01:00",
+      "target": "/bezirke/",
+      "commitMessage": "Bezirke: Übersichtstabelle für alle sieben Hamburger Bezirksämter ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 5,
+      "slug": "step-05-foerderrechner-2027-schema",
+      "releaseAfter": "2026-12-28T08:15:00+01:00",
+      "target": "src/pages/foerderrechner.astro",
+      "commitMessage": "Förderrechner: Stand 2026/2027 aktualisieren und WebApplication-Schema ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 6,
+      "slug": "step-06-dachgauben-kosten-hamburg",
+      "releaseAfter": "2026-12-28T15:30:00+01:00",
+      "target": "/leistungen/dachgauben/",
+      "commitMessage": "Leistungsseite Dachgauben: Kostenrahmen und Hamburger Anforderungen ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 7,
+      "slug": "step-07-ratgeber-foerdermittel-2027",
+      "releaseAfter": "2026-12-29T12:10:00+01:00",
+      "target": "/ratgeber/foerdermittel/",
+      "commitMessage": "Ratgeber Fördermittel: Prüfhinweis zum Jahreswechsel 2026/2027 ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 8,
+      "slug": "step-08-projektanfrage-formular",
+      "releaseAfter": "2026-12-29T18:10:00+01:00",
+      "target": "src/components/forms/Projektanfrage.astro",
+      "commitMessage": "Kontaktformular: gewerkspezifische Projekttypen, Vorauswahl und Platzhalter",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 9,
+      "slug": "step-09-genehmigung-matrix",
+      "releaseAfter": "2026-12-30T11:10:00+01:00",
+      "target": "/genehmigung/",
+      "commitMessage": "Genehmigung: HBauO-Entscheidungsmatrix und Meta-Description überarbeiten",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 10,
+      "slug": "step-10-rechner-schema",
+      "releaseAfter": "2026-12-30T16:10:00+01:00",
+      "target": "src/pages/rechner/index.astro",
+      "commitMessage": "Rechner-Seite: WebApplication-Schema ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 11,
+      "slug": "step-11-dachaufstockung-hamburg",
+      "releaseAfter": "2026-12-31T14:10:00+01:00",
+      "target": "/leistungen/dachaufstockung/",
+      "commitMessage": "Leistungsseite Dachaufstockung: HBauO, PV-Pflicht und Kostenorientierung ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 12,
+      "slug": "step-12-story-faq-schema-aside",
+      "releaseAfter": "2027-01-01T15:10:00+01:00",
+      "target": "src/components/Story.astro (FAQPage & Aside)",
+      "commitMessage": "Story-Template: FAQPage-Schema und gewerkübergreifenden Hinweis auf /leistungen/ ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 13,
+      "slug": "step-13-daemmung-kosten-foerderung",
+      "releaseAfter": "2027-01-02T08:15:00+01:00",
+      "target": "/leistungen/daemmung/",
+      "commitMessage": "Leistungsseite Dachdämmung: Kostenorientierung, Förderwege und Description anpassen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 14,
+      "slug": "step-14-denkmalschutz-matrix",
+      "releaseAfter": "2027-01-02T14:10:00+01:00",
+      "target": "/ratgeber/denkmalschutz/",
+      "commitMessage": "Ratgeber Denkmalschutz: Bauteil-Prüfmatrix und Meta-Description erweitern",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 15,
+      "slug": "step-15-startseite-ablauf",
+      "releaseAfter": "2027-01-02T19:10:00+01:00",
+      "target": "src/pages/index.astro",
+      "commitMessage": "Startseite: Ablauf- und Schnittstellenblock sowie Links zu Rechner, FAQ und Glossar",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 16,
+      "slug": "step-16-dachsanierung-kosten",
+      "releaseAfter": "2027-01-03T12:10:00+01:00",
+      "target": "/leistungen/instandsetzung/dachsanierung/",
+      "commitMessage": "Leistungsseite Dachsanierung: Kostenrahmen und Hamburger Anforderungen ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 17,
+      "slug": "step-17-kosten-meta",
+      "releaseAfter": "2027-01-03T17:10:00+01:00",
+      "target": "/kosten/",
+      "commitMessage": "Kosten-Seite: Meta-Description straffen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 18,
+      "slug": "step-18-innenausbau-hamburg",
+      "releaseAfter": "2027-01-04T08:15:00+01:00",
+      "target": "/leistungen/innenausbau/",
+      "commitMessage": "Leistungsseite Innenausbau: Kostenorientierung und Hamburger Altbau-Schnittstellen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 19,
+      "slug": "step-19-story-3d-verknuepfung",
+      "releaseAfter": "2027-01-04T15:10:00+01:00",
+      "target": "src/components/Story.astro (3D-Lexikon)",
+      "commitMessage": "Story-Template: passende 3D-Modelle des Holzbau-Lexikons auf Dachseiten verknüpfen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 20,
+      "slug": "step-20-dachfenster-kosten",
+      "releaseAfter": "2027-01-05T11:10:00+01:00",
+      "target": "/leistungen/dachausbau/dachfenstereinbau/",
+      "commitMessage": "Leistungsseite Dachfenster: Kostenrahmen und norddeutsche Anforderungen ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 21,
+      "slug": "step-21-ratgeber-vermieter",
+      "releaseAfter": "2027-01-05T18:10:00+01:00",
+      "target": "/ratgeber/vermieter/",
+      "commitMessage": "Ratgeber Vermieter: Ablauf-Check im bewohnten Bestand und Description anpassen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 22,
+      "slug": "step-22-kniestockerhoehung-hamburg",
+      "releaseAfter": "2027-01-06T08:15:00+01:00",
+      "target": "/leistungen/dachstuhl/kniestockerhöhung/",
+      "commitMessage": "Leistungsseite Kniestockerhöhung: Bauprüfung und Kostenorientierung in Hamburg",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 23,
+      "slug": "step-23-dachstuhlbau-vergleich",
+      "releaseAfter": "2027-01-06T14:10:00+01:00",
+      "target": "/leistungen/dachstuhl/dachstuhlbau/",
+      "commitMessage": "Leistungsseite Dachstuhlbau: Dachstuhlformen-Vergleich und Hamburger Vorgaben",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 24,
+      "slug": "step-24-dachstuhlsanierung-befund",
+      "releaseAfter": "2027-01-06T19:10:00+01:00",
+      "target": "/leistungen/dachstuhl/dachstuhlsanierung/",
+      "commitMessage": "Leistungsseite Dachstuhlsanierung: Schadensbilder und Maßnahmen im Bestand",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 25,
+      "slug": "step-25-dachstuhlverstaerkung-anlaesse",
+      "releaseAfter": "2027-01-07T11:10:00+01:00",
+      "target": "/leistungen/dachstuhl/dachstuhlverstärkung/",
+      "commitMessage": "Leistungsseite Dachstuhlverstärkung: Anlässe und Maßnahmen-Übersicht ergänzen",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 26,
+      "slug": "step-26-uebersicht-leistungen-balkone",
+      "releaseAfter": "2027-01-07T16:10:00+01:00",
+      "target": "/leistungen/ & /leistungen/balkone/",
+      "commitMessage": "Übersichtsseiten Leistungen & Balkone: Einsatzgebiet Hamburg und Windlast-Hinweise",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 27,
+      "slug": "step-27-uebersicht-fassade-holzbau",
+      "releaseAfter": "2027-01-08T11:10:00+01:00",
+      "target": "/leistungen/fassade/ & /leistungen/holzbau/",
+      "commitMessage": "Übersichtsseiten Fassade & Holzbau: Klimahinweise und Baustellenlogistik in Hamburg",
+      "status": "pending",
+      "appliedAt": null
+    },
+    {
+      "id": 28,
+      "slug": "step-28-meta-feinschliff-fassade-holzbau",
+      "releaseAfter": "2027-01-08T17:10:00+01:00",
+      "target": "5 Detailseiten (Fassade, Holzbau, Holzbalkendecke)",
+      "commitMessage": "Meta-Feinschliff: Title- und Description-Längen für Fassade, Holzbau und Decke",
+      "status": "pending",
+      "appliedAt": null
+    }
+  ]
+}
