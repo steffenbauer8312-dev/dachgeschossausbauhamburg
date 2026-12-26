@@ -14,11 +14,27 @@ interface Props { film: keyof typeof videos }
 const {film} = Astro.props;
 const [id,title,duration] = videos[film];
 const poster = film==='foerdercheck' ? '/foerdercheck.jpg' : '/videos/'+film+'.webp';
+const [mins,secs] = duration.split(':').map(Number);
+const isoDuration = `PT${mins ? mins + 'M' : ''}${secs}S`;
+const base = 'https://www.dachgeschossausbauhamburg.de';
+const videoSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: title,
+  description: `${title} – kurzes Erklärvideo zum Dachgeschossausbau in Hamburg.`,
+  thumbnailUrl: `${base}${poster}`,
+  uploadDate: '2026-12-21T09:00:00+01:00',
+  duration: isoDuration,
+  embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
+  ...(film==='foerdercheck' ? { contentUrl: `${base}/foerdercheck.mp4` } : {}),
+  inLanguage: 'de-DE',
+};
 ---
+<script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />
 <div class="film" data-film={id}>
   <strong>{title}</strong>
   <div class="screen">
-    <img src={poster} width="960" height="540" loading="lazy" decoding="async" alt=""/>
+    <img src={poster} width="960" height="540" loading="lazy" decoding="async" alt={'Vorschaubild zum Erklärvideo: ' + title}/>
     <button class="play" type="button" aria-label={'YouTube-Video laden und abspielen: '+title} aria-describedby={'yt-'+film} data-title={title} hidden>
       <span><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2v16l13-8Z"/></svg>YouTube laden · {duration}</span>
     </button>
