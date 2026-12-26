@@ -2274,6 +2274,56 @@
           "Für ein helleres Arbeitszimmer mit Platz zum Stehen kann ein Dachfenster genügen. Fehlt vor dem Schreibtisch Kopfhöhe, lohnt der Vergleich mit einer Gaube. Ist fast die gesamte Etage zu niedrig, kommt eine Anhebung des Dachs ins Gespräch."
         ],
         "id": "thema-112"
+      },
+      {
+        "id": "kostenrahmen-hamburg",
+        "heading": "Kostenorientierung und Hamburger Rahmenbedingungen",
+        "paragraphs": [
+          "Die Kosten eines Dachgeschossausbaus in Hamburg richten sich vor allem nach dem Zustand des Dachstuhls, dem Aufwand für Treppe und Leitungswege sowie der Frage, ob Dachöffnungen oder ein neues Bad entstehen. Die folgenden Werte sind unverbindliche Orientierungsrahmen für typische Ausbaustufen im Bestand und ersetzen kein objektbezogenes Angebot.",
+          "In Hamburg spielen bei Bestandsgebäuden der Gründerzeit und der Nachkriegszeit häufig die Tragfähigkeit älterer Holzbalkendecken, der zweite Rettungsweg nach Hamburgischer Bauordnung (HBauO) sowie Erhaltungsverordnungen in einzelnen Stadtteilen eine entscheidende Rolle. Schnittstellen zu Tragwerksplanung, Bauvorlage, Elektro und Sanitär werden im Angebot klar von den Zimmerei- und Trockenbauarbeiten getrennt."
+        ],
+        "table": {
+          "columns": [
+            "Ausbaustufe (Beispiel)",
+            "Orientierungsrahmen (ca. €/m² Bodenfläche)",
+            "Typische Kostentreiber"
+          ],
+          "rows": [
+            [
+              "Einfacher Ausbau im Bestand (ohne Dachänderung, ohne Bad)",
+              "1.100 – 1.600 €/m²",
+              "Trockenbau, Dämmung, Bodenaufbau, vorhandene Treppe"
+            ],
+            [
+              "Wohnraumausbau mit Gaube oder Dachfenstern und neuem Bad",
+              "1.600 – 2.300 €/m²",
+              "Treppenöffnung, Gaubenbau, Sanitär-/Abwasserstränge, Gerüst"
+            ],
+            [
+              "Eigenständige Dachwohnung mit separatem Zugang",
+              "2.200 – 3.000+ €/m²",
+              "Brandschutz zum Treppenraum, neue Zähler, Statik und Bauantrag"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/kosten/",
+            "label": "Angebotsvergleich und Beispielrechnung für 60 m²"
+          },
+          {
+            "href": "/rechner/#kosten",
+            "label": "Eigenes Ausbaubudget berechnen"
+          },
+          {
+            "href": "/genehmigung/",
+            "label": "Genehmigung nach HBauO klären"
+          },
+          {
+            "href": "/faq/",
+            "label": "45 häufige Fragen zum Dachausbau"
+          }
+        ]
       }
     ],
     "faq": [

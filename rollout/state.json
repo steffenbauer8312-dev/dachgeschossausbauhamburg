@@ -17,8 +17,8 @@
       "releaseAfter": "2026-12-26T17:40:00+01:00",
       "target": "/leistungen/dachgeschossausbau/",
       "commitMessage": "Leistungsseite Dachgeschossausbau: Kostenrahmen und Hamburger Vorgaben ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-26T18:53:17.354Z"
     },
     {
       "id": 3,
