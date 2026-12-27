@@ -26,8 +26,8 @@
       "releaseAfter": "2026-12-27T13:10:00+01:00",
       "target": "src/components/Fachwahl.astro",
       "commitMessage": "Holzbau-Lexikon Kacheln: aussagekräftige Alt-Texte ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-27T14:36:42.186Z"
     },
     {
       "id": 4,

@@ -17,7 +17,7 @@ const Heading=start?'h3':'h2'
  const entry=all.find(x=>x.id===id)!
  const image=entry.service?entry.images[0]:entry.images.at(-1)!
  return <a href={home+entry.category+'/'}>
- <img loading={start?"lazy":"eager"} src={media+image.file+'-960.webp'} width={image.w} height={image.h} alt=""/>
+ <img loading={start?"lazy":"eager"} src={media+image.file+'-960.webp'} width={image.w} height={image.h} alt={'3D-Modell aus dem Bereich ' + labels[entry.category] + ': ' + entry.title}/>
  <div><Heading class="fachname">{labels[entry.category]}</Heading><p>{text}</p></div>
  <strong>{all.filter(x=>x.category===entry.category).length} Modelle ansehen <span aria-hidden="true">→</span></strong>
  </a>
