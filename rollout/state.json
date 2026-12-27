@@ -35,8 +35,8 @@
       "releaseAfter": "2026-12-27T19:05:00+01:00",
       "target": "/bezirke/",
       "commitMessage": "Bezirke: Übersichtstabelle für alle sieben Hamburger Bezirksämter ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-27T19:49:03.932Z"
     },
     {
       "id": 5,

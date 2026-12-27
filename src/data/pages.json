@@ -68,6 +68,71 @@
             "href": "https://hh.digitalebaugenehmigung.de/hamburg/"
           }
         ]
+      },
+      {
+        "id": "bezirksaemter-uebersicht",
+        "heading": "Die sieben Hamburger Bezirke im Überblick",
+        "paragraphs": [
+          "In Hamburg liegt die Zuständigkeit für Bauberatung, Bauakteneinsicht und Bauanträge bei den Bauprüfabteilungen der sieben Bezirksämter (Ausnahmen gelten für einzelne Sondernutzungs- oder Entwicklungsgebiete). Unabhängig vom Bezirk erleichtern Flurstücksnummer, Adresse und ein kurzer Entwurf mit Schnitten die erste Auskunft."
+        ],
+        "table": {
+          "columns": [
+            "Hamburger Bezirk",
+            "Typische Bestandsfragen beim Dachausbau",
+            "Sinnvoller erster Prüfschritt"
+          ],
+          "rows": [
+            [
+              "Hamburg-Mitte",
+              "Mehrfamilienhäuser, dichte Blockrandbebauung, teilweise soziale Erhaltungsverordnungen",
+              "Bauakte prüfen und Erhaltungsgebiet klären"
+            ],
+            [
+              "Altona",
+              "Gründerzeit-Altbauten, Fachwerk-/Denkmalensembles, Elbvororte mit strengen B-Plänen",
+              "Denkmalliste und Bebauungsplan vor Entwurf abgleichen"
+            ],
+            [
+              "Eimsbüttel",
+              "Hoher Altbaubestand mit Holzbalkendecken, Erhaltungsverordnungen, enge Hofflächen",
+              "Rettungsweg, Statik und Baustellenlogistik früh prüfen"
+            ],
+            [
+              "Hamburg-Nord",
+              "Etagenhäuser und Stadthäuser (z. B. Eppendorf, Winterhude, Barmbek), oft Gestaltungsregeln",
+              "Dachform-Vorgaben und zweiten Rettungsweg klären"
+            ],
+            [
+              "Wandsbek",
+              "Viele Einfamilien-, Doppel- und Reihenhäuser der Nachkriegszeit mit knappem Kniestock",
+              "First-/Traufhöhe im B-Plan und Treppenlage prüfen"
+            ],
+            [
+              "Bergedorf",
+              "Siedlungshäuser, Reihenhäuser sowie historischer Altbaubestand mit Denkmalschutz",
+              "Bauakte einsehen und Abstandsflächen klären"
+            ],
+            [
+              "Harburg",
+              "Gemischter Bestand aus Einfamilienhäusern, Geschosswohnungsbau und Hanglagen",
+              "Grundstücksdaten, B-Plan und Statikbestand zusammenstellen"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/genehmigung/",
+            "label": "Verfahrensweg nach HBauO einordnen"
+          },
+          {
+            "href": "/glossar/digitaler-bauantrag/",
+            "label": "Digitalen Bauantrag in Hamburg vorbereiten"
+          },
+          {
+            "href": "/materialien/",
+            "label": "Checkliste und Messblatt für die Besichtigung"
+          }
+        ]
       }
     ],
     "forms": [
