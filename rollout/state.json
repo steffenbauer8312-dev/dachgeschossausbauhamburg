@@ -44,8 +44,8 @@
       "releaseAfter": "2026-12-28T08:15:00+01:00",
       "target": "src/pages/foerderrechner.astro",
       "commitMessage": "Förderrechner: Stand 2026/2027 aktualisieren und WebApplication-Schema ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-28T17:51:37.105Z"
     },
     {
       "id": 6,

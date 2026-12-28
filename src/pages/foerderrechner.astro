@@ -14,11 +14,22 @@ const breadcrumbItems = [
 ---
 
 <BaseLayout
-  title="Förderrechner Dachgeschossausbau Hamburg – BAFA, KfW & IFB 2026"
+  title="Förderrechner Dachgeschossausbau Hamburg – BAFA, KfW & IFB"
   description="Interaktiver Förderrechner für Dachgeschossausbau in Hamburg: BAFA BEG EM, KfW 261, IFB WSG im Modellvergleich. Eigene Annahmen einsetzen."
   canonical="/foerderrechner/"
   currentPath={currentPath}
 >
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Förderrechner Dachgeschossausbau Hamburg',
+    url: 'https://www.dachgeschossausbauhamburg.de/foerderrechner/',
+    description: 'Interaktiver Modellvergleich für IFB Hamburg, BAFA BEG EM und KfW 261 beim Dachausbau und der Dachsanierung in Hamburg.',
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Web',
+    inLanguage: 'de-DE',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  })} />
 
 
   <BreadcrumbList items={breadcrumbItems} />
@@ -41,7 +52,7 @@ const breadcrumbItems = [
 
 <section id="foerderung" class="frame" aria-label="Förderung berechnen">
   <div class="panel">
-    <div class="top"><strong>Fördercheck Hamburg</strong><small>Rechenbeispiel · Stand 20. Dezember 2026</small></div>
+    <div class="top"><strong>Fördercheck Hamburg</strong><small>Rechenbeispiel · Stand Ende 2026 (Konditionen für 2027 vor Antrag prüfen)</small></div>
     <label>Was planen Sie?
       <select id="vorhaben"><option value="bestand">Dach im Bestand sanieren</option><option value="ausbau">Dachboden zu Wohnraum ausbauen</option><option value="aufstockung">Gebäude aufstocken</option></select>
     </label>
