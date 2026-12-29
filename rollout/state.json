@@ -62,8 +62,8 @@
       "releaseAfter": "2026-12-29T12:10:00+01:00",
       "target": "/ratgeber/foerdermittel/",
       "commitMessage": "Ratgeber Fördermittel: Prüfhinweis zum Jahreswechsel 2026/2027 ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-29T15:48:02.759Z"
     },
     {
       "id": 8,

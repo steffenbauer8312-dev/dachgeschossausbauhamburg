@@ -5180,6 +5180,24 @@
           "Bitten Sie um die Restschuld zum Ende der Bindung. Ein niedrigerer Monatsbetrag kann auf eine längere Rückzahlung zurückgehen."
         ],
         "id": "thema-157"
+      },
+      {
+        "id": "jahreswechsel-2027",
+        "heading": "Förderkonditionen zum Jahreswechsel 2026/2027 prüfen",
+        "paragraphs": [
+          "Förderrichtlinien, förderfähige Höchstbeträge und Fördersätze bei IFB Hamburg, BAFA und KfW können sich zum Jahreswechsel oder bei neuen Haushaltsbeschlüssen ändern. Die Rechenbeispiele auf dieser Website bilden den Stand Ende 2026 ab und ersetzen keine tagesaktuelle Förderprüfung.",
+          "Vor einer Auftragsvergabe sollte die Energieeffizienz-Expertin oder der Energieeffizienz-Experte den jeweils gültigen Programmstand für 2027 schriftlich bestätigen und die Reihenfolge von Antrag, Vertrag und Baubeginn festlegen."
+        ],
+        "references": [
+          {
+            "href": "/foerderrechner/",
+            "label": "Förderrechner mit eigenen Werten prüfen"
+          },
+          {
+            "href": "/faq/",
+            "label": "Häufige Fragen zum Dachausbau"
+          }
+        ]
       }
     ],
     "forms": [
