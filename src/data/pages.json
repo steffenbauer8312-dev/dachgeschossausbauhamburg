@@ -2192,6 +2192,47 @@
           "Zum Rohbau der Gaube gehören die Anpassung der Sparren und die Anschlüsse ans Hauptdach. Im Angebot sollte separat erkennbar sein, ob Dämmung, Fensterlaibungen und Malerarbeiten enthalten sind."
         ],
         "id": "thema-111"
+      },
+      {
+        "id": "kosten-hamburg-gaube",
+        "heading": "Kostenrahmen und Anforderungen für Gauben in Hamburg",
+        "paragraphs": [
+          "Für den Preisvergleich zählt, ob das Angebot lediglich den vorgefertigten Gaubenkörper abdeckt oder den kompletten Einbau samt Dachöffnung, Sparrenwechsel, Gerüst, Verblechung, Dämmung und Innenlaibung. Die folgende Übersicht nennt unverbindliche Orientierungsrahmen pro Gaube bei üblichen Einzelgauben im Bestand.",
+          "In Hamburg sind für Planung und Ausführung neben der HBauO und möglichen Bebauungsplänen oder Erhaltungsverordnungen auch die norddeutschen Wind- und Schlagregenbelastungen (Windlastzone 3/4) maßgeblich. Dichte Anschlüsse an Wangen, Kehle und Fensterbänken sowie eine frühe Klärung der Kran- oder Gerüststellung in engen Wohnstraßen verhindern Nachträge auf der Baustelle."
+        ],
+        "table": {
+          "columns": [
+            "Leistungsumfang (Beispiel)",
+            "Orientierungsrahmen (ca. € je Gaube)",
+            "Abgrenzung im Angebot"
+          ],
+          "rows": [
+            [
+              "Rohbau-Einbau (Ausschnitt, Wechsel, Gaubenkonstruktion wetterdicht)",
+              "9.000 – 16.000 €",
+              "Ohne Innenbekleidung, Maler und oft ohne Bauantrag/Statik"
+            ],
+            [
+              "Kompletteinbau inkl. Fenster, Dämmung, Klempnerarbeit und Innenlaibung",
+              "15.000 – 26.000+ €",
+              "Abhängig von Gaubenbreite, Gaubenform, Gerüst und Dachdeckung"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/ratgeber/gauben/",
+            "label": "Vier Gaubenformen im Vergleich"
+          },
+          {
+            "href": "/kosten/",
+            "label": "Gerüst- und Angebotspositionen vergleichen"
+          },
+          {
+            "href": "/genehmigung/",
+            "label": "Prüfen, ob die Gaube genehmigungspflichtig ist"
+          }
+        ]
       }
     ],
     "faq": [

@@ -53,8 +53,8 @@
       "releaseAfter": "2026-12-28T15:30:00+01:00",
       "target": "/leistungen/dachgauben/",
       "commitMessage": "Leistungsseite Dachgauben: Kostenrahmen und Hamburger Anforderungen ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-29T01:56:18.720Z"
     },
     {
       "id": 7,
