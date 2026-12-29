@@ -71,8 +71,8 @@
       "releaseAfter": "2026-12-29T18:10:00+01:00",
       "target": "src/components/forms/Projektanfrage.astro",
       "commitMessage": "Kontaktformular: gewerkspezifische Projekttypen, Vorauswahl und Platzhalter",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-29T22:15:00.785Z"
     },
     {
       "id": 9,
