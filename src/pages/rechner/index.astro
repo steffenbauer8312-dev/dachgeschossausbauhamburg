@@ -19,6 +19,17 @@ const tools = [
 ];
 ---
 <BaseLayout currentPath="/rechner/" canonical="/rechner/" title="Dachausbau berechnen – Kosten, Miete, Rendite und Dachschrägen" description="Berechnen Sie mit eigenen Werten das Ausbaubudget, die Monatsmiete, die Bruttorendite und den Platz unter der Schräge. Vergleichen Sie zwei Dämmschichten.">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Rechner für den Dachausbau in Hamburg',
+    url: 'https://www.dachgeschossausbauhamburg.de/rechner/',
+    description: 'Interaktive Rechner für Ausbaukosten, Monatsmiete, Bruttorendite, Kniestock-Abstand und zweischichtigen U-Wert beim Dachgeschossausbau.',
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Web',
+    inLanguage: 'de-DE',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' },
+  })} />
   <section class="frame blockspace calc">
     <h1>Rechner für den Dachausbau</h1>
     <p>Ändern Sie Fläche, Kosten oder Miete direkt im jeweiligen Rechner. Das Ergebnis aktualisiert sich bei jeder Eingabe.</p>
