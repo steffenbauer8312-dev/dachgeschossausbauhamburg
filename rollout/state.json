@@ -80,8 +80,8 @@
       "releaseAfter": "2026-12-30T11:10:00+01:00",
       "target": "/genehmigung/",
       "commitMessage": "Genehmigung: HBauO-Entscheidungsmatrix und Meta-Description überarbeiten",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-30T15:13:38.905Z"
     },
     {
       "id": 10,

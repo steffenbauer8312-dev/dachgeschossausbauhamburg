@@ -377,7 +377,7 @@
   "/genehmigung/": {
     "h1": "Brauche ich für den Dachausbau in Hamburg eine Genehmigung?",
     "title": "Dachausbau in Hamburg | Genehmigung und Bauantrag",
-    "description": "Prüfen Sie zuerst, welche Nutzung für das Dachgeschoss genehmigt ist. Ein Abstellboden, ein bestehendes Zimmer und eine neue Wohnung werfen unterschiedliche Fragen auf.",
+    "description": "Wann braucht ein Dachausbau in Hamburg eine Baugenehmigung? HBauO-Verfahren, Freistellung, Bauakte und digitalen Bauantrag Schritt für Schritt klären.",
     "intro": "Prüfen Sie zuerst, welche Nutzung für das Dachgeschoss genehmigt ist. Ein Abstellboden, ein bestehendes Zimmer und eine neue Wohnung werfen unterschiedliche Fragen auf.",
     "sections": [
       {
@@ -441,6 +441,60 @@
           "Fragen Sie beim Bezirk, welche Erhaltungsverordnung gilt und ob ein gesondertes Verfahren nötig ist."
         ],
         "id": "thema-153"
+      },
+      {
+        "id": "verfahrensmatrix-hamburg",
+        "heading": "Entscheidungsmatrix: Welcher Weg gilt in Hamburg?",
+        "paragraphs": [
+          "Die folgende Übersicht hilft bei der ersten Einordnung, welches Verfahren nach der Hamburgischen Bauordnung (HBauO) voraussichtlich greift. Maßgeblich für die verbindliche Einstufung bleiben immer der genehmigte Bestand laut Bauakte und die Festsetzungen für das konkrete Grundstück."
+        ],
+        "table": {
+          "columns": [
+            "Geplantes Vorhaben",
+            "Typischer Prüfweg in Hamburg",
+            "Erste benötigte Unterlagen"
+          ],
+          "rows": [
+            [
+              "Speicher als unbeheizter Stauraum (ohne Nutzungsänderung)",
+              "Meist verfahrensfrei, sofern Tragwerk und Brandschutz unverändert bleiben",
+              "Bestandsaufnahme, Prüfung Tragfähigkeit der Decke"
+            ],
+            [
+              "Renovierung eines bereits genehmigten Dachzimmers",
+              "In der Regel verfahrensfrei bei gleichbleibender Nutzung und Kubatur",
+              "Genehmigter Grundriss / alter Baubescheid aus der Bauakte"
+            ],
+            [
+              "Neue Dachwohnung oder Umnutzung vom Speicher zum Wohnraum",
+              "Genehmigungs- oder Freistellungsverfahren nach HBauO (Nutzungsänderung)",
+              "Bauakte, Grundriss/Schnitt, Nachweis Rettungsweg & Brandschutz"
+            ],
+            [
+              "Dachgaube, Kniestockerhöhung oder Dachaufstockung",
+              "Regelmäßig bauantragspflichtig (Kubatur, Abstandsflächen, B-Plan)",
+              "Lageplan, Ansichten, Statik/Standsicherheit, ggf. Erhaltungsprüfung"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/bezirke/",
+            "label": "Zuständige Hamburger Bauprüfung finden"
+          },
+          {
+            "href": "/ratgeber/brandschutz/",
+            "label": "Brandschutz und Rettungswege klären"
+          },
+          {
+            "href": "/glossar/hbauo/",
+            "label": "Alte Hamburger Baubescheide und HBauO zuordnen"
+          },
+          {
+            "href": "/faq/",
+            "label": "Häufige Fragen zum Genehmigungsverfahren"
+          }
+        ]
       }
     ],
     "links": [
