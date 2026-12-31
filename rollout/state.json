@@ -98,8 +98,8 @@
       "releaseAfter": "2026-12-31T14:10:00+01:00",
       "target": "/leistungen/dachaufstockung/",
       "commitMessage": "Leistungsseite Dachaufstockung: HBauO, PV-Pflicht und Kostenorientierung ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2026-12-31T15:19:14.638Z"
     },
     {
       "id": 12,

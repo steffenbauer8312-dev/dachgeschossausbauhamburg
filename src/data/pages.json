@@ -1640,6 +1640,47 @@
           "Fehlt vor allem Stellfläche an den Außenwänden, lässt sich als Alternative prüfen, ob wir den Kniestock erhöhen können."
         ],
         "id": "thema-188"
+      },
+      {
+        "id": "hamburg-aufstockung-kosten",
+        "heading": "Hamburger Bauvorgaben, PV-Pflicht und Kostenorientierung",
+        "paragraphs": [
+          "Eine Dachaufstockung greift in Kubatur, Gebäudehöhe und Lastabtragung ein und erfordert in Hamburg regelmäßig ein Genehmigungsverfahren nach HBauO. Geprüft werden unter anderem Bebauungsplan, Abstandsflächen, Staffelgeschoss-Regelungen, Brandschutz der Gebäudeklasse sowie die Tragfähigkeit der bestehenden Wände und Fundamente. Bei einem neuen Dachaufbau ist in Hamburg zudem die Photovoltaikpflicht nach dem Hamburgischen Klimaschutzgesetz (HmbKliSchG) frühzeitig einzuplanen.",
+          "Durch vorgefertigte Elemente im Holzrahmenbau bleibt die Rohbauzeit auf der Baustelle kurz, was besonders bei bewohnten Hamburger Bestandsgebäuden wichtig ist. Die genannten Spannen sind unverbindliche Orientierungsrahmen für typische Projekte und hängen stark von Statik, Erschließung und Ausbaustandard ab."
+        ],
+        "table": {
+          "columns": [
+            "Umfang der Aufstockung (Beispiel)",
+            "Orientierungsrahmen (ca. €/m² Fläche)",
+            "Wichtige Einflussfaktoren"
+          ],
+          "rows": [
+            [
+              "Erweiterter Rohbau im Holzrahmenbau (wetterdichte Hülle)",
+              "1.400 – 2.100 €/m²",
+              "Rückbau Altdach, Tragwerksverstärkung, Kranstellung, Dachdeckung"
+            ],
+            [
+              "Schlüsselfertiger Ausbau der neuen Etage",
+              "2.600 – 3.800+ €/m²",
+              "Treppenverlängerung, Haustechnik, Bäder, Brandschutz, Baunebenkosten"
+            ]
+          ]
+        },
+        "references": [
+          {
+            "href": "/genehmigung/",
+            "label": "Genehmigungsweg in Hamburg prüfen"
+          },
+          {
+            "href": "/kosten/",
+            "label": "Kostenpositionen im Angebot vergleichen"
+          },
+          {
+            "href": "/rechner/#kosten",
+            "label": "Budget im Kostenrechner überschlagen"
+          }
+        ]
       }
     ],
     "faq": [
