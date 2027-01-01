@@ -19,7 +19,9 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, ogImage, canonical, currentPath = '/', noindex = false } = Astro.props;
-const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':'https://www.dachgeschossausbauhamburg.de/#betrieb',name:betrieb,url:'https://www.dachgeschossausbauhamburg.de/',areaServed:'Hamburg',telephone:tel||undefined,email:b.email||undefined,sameAs:[b.facebook,b.instagram].filter(Boolean)});
+const googleMapsCidUrl = 'https://www.google.com/maps?cid=172894086219545648';
+const googleMapsPlaceUrl = 'https://www.google.com/maps/place/Dachgeschossausbau+Hamburg/@53.6799585,9.3692336,9z/data=!3m1!4b1!4m6!3m5!1s0x5aec74469897655:0x2663e4160e1bc30!8m2!3d53.6799585!4d9.3692336!16s%2Fg%2F11_1b3v5kh';
+const publisherSchema = JSON.stringify({'@context':'https://schema.org','@type':'HomeAndConstructionBusiness','@id':'https://www.dachgeschossausbauhamburg.de/#betrieb',name:betrieb,url:'https://www.dachgeschossausbauhamburg.de/',areaServed:'Hamburg',hasMap:googleMapsCidUrl,telephone:tel||undefined,email:b.email||undefined,sameAs:[googleMapsPlaceUrl,b.facebook,b.instagram].filter(Boolean)});
 ---
 <!DOCTYPE html>
 <html lang="de">
