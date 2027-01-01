@@ -107,8 +107,8 @@
       "releaseAfter": "2027-01-01T15:10:00+01:00",
       "target": "src/components/Story.astro (FAQPage & Aside)",
       "commitMessage": "Story-Template: FAQPage-Schema und gewerkübergreifenden Hinweis auf /leistungen/ ergänzen",
-      "status": "pending",
-      "appliedAt": null
+      "status": "done",
+      "appliedAt": "2027-01-01T15:51:10.294Z"
     },
     {
       "id": 13,

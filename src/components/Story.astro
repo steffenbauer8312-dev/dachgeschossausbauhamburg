@@ -35,9 +35,17 @@ const gruppen=[
 ] as const
 const parentLabel=service?kurz(parent,pages[parent]?.h1):pages[parent]?.h1 || 'Startseite';
 const base='https://www.dachgeschossausbauhamburg.de';
+const faqEntries = directoryType === 'Fragen'
+  ? entries.map(e => ({ q: e.label, a: e.body }))
+  : [
+      ...(page.questions || []).map((q: { label: string; body: string }) => ({ q: q.label, a: q.body })),
+      ...faq.map((f: { question: string; answer: string }) => ({ q: f.question, a: f.answer })),
+    ];
+const stripTags = (s: string) => s.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 const schema=[
 {'@type':'BreadcrumbList',itemListElement:[{name:'Startseite',url:'/'},...(parent==='/'?[]:[{name:parentLabel,url:parent}]),{name:h1,url:path}].map(({name,url},i)=>({'@type':'ListItem',position:i+1,name,item:base+url}))},
-...(service?[{'@type':'Service',name:h1,description,url:base+path,provider:{'@id':base+'/#betrieb'},areaServed:'Hamburg'}]:[])
+...(service?[{'@type':'Service',name:h1,description,url:base+path,provider:{'@id':base+'/#betrieb'},areaServed:'Hamburg'}]:[]),
+...(faqEntries.length>0?[{'@type':'FAQPage',mainEntity:faqEntries.map(({q,a})=>({'@type':'Question',name:stripTags(q),acceptedAnswer:{'@type':'Answer',text:stripTags(a)}}))}]:[])
 ];
 ---
 <BaseLayout {title} {description} currentPath={path}>
@@ -99,7 +107,7 @@ const schema=[
 {beispiele.length>0&&<section><h2>Aufbau in 3D ansehen</h2><div class="linklist">{beispiele.map(x=><a href={x.url}>{x.title}<span>↗</span></a>)}</div></section>}
 {(faq.length>0||page.questions?.length>0)&&<section id={service?"fragen48":undefined}><h2>Häufige Fragen</h2>{page.questions?.map(q=><details id={q.id}><summary>{q.label}</summary><p>{q.body}</p></details>)}{faq.map(({question,answer})=><details><summary>{question}</summary><p>{answer}</p></details>)}</section>}
 </div>
-<aside>{forms.length?<Projektanfrage {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
+<aside>{forms.length?<Projektanfrage {...forms[0]}/>:<div class="paper p-8"><h2 class="text-3xl mb-5">Ihr Projekt in Hamburg</h2><p class="mb-6">{path==='/leistungen/'?'Beschreiben Sie kurz Ihr Bauvorhaben, die ungefähren Maße und den gewünschten Umfang.':'Beschreiben Sie Ihren Dachraum und Ihre Pläne für die Nutzung.'}</p><a class="action" href="/kontakt/">Projekt anfragen ↗</a></div>}
 <div class="linklist">{tel && <a href={"tel:"+tel}>{b.telefon}<span>↗</span></a>}{path!='/kosten/'&&<a href="/kosten/">Kosten planen<span>↗</span></a>}{path!='/genehmigung/'&&<a href="/genehmigung/">Verfahren klären<span>↗</span></a>}{path==="/materialien/"&&<button id="print-plan" class="action mt-6">Checkliste drucken</button>}</div></aside>
 </div>
 
